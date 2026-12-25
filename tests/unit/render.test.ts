@@ -46,6 +46,11 @@ describe('client page', () => {
   test('a project that only tags versions is not said to have no releases', () => {
     expect(text(client(row({}, { lastRelease: null })))).toMatch(/Last release no release entries in the repository/)
   })
+  test('a release older than the scale is not drawn at its edge', () => {
+    const page = client(row({}, { lastHumanCommit: '2026-04-30', lastRelease: '2024-05-17' }))
+    expect(page).not.toContain('mark-bar')
+    expect(text(page)).toContain('Last release 17 May 2024')
+  })
   test('a quiet project says since when', () => {
     expect(text(client(row({}, { lastHumanCommit: '2025-03-05' })))).toContain('no updates since 5 Mar 2025')
   })

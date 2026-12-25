@@ -50,7 +50,7 @@ export function scale(marks: { date: string; shape: 'dot' | 'ring' | 'bar' }[], 
   // Keep marks whole at both ends of the track.
   const x = (date: string) => `${Math.round((2 + position(date, today) * 0.96) * 10) / 10}%`
   const middle = x(monthsBefore(today, ACTIVE_MONTHS))
-  return html`<svg class="scale" height="14" aria-hidden="true" focusable="false"><line class="track-quiet" x1="2%" x2="${middle}" y1="7" y2="7"/><line class="track-active" x1="${middle}" x2="98%" y1="7" y2="7"/><line class="tick" x1="${middle}" x2="${middle}" y1="2" y2="12"/>${marks.map(m =>
+  return html`<svg class="scale" height="14" aria-hidden="true" focusable="false"><line class="track-quiet" x1="2%" x2="${middle}" y1="7" y2="7"/><line class="track-active" x1="${middle}" x2="98%" y1="7" y2="7"/><line class="tick" x1="${middle}" x2="${middle}" y1="2" y2="12"/>${marks.filter(m => m.date >= monthsBefore(today, QUIET_MONTHS)).map(m =>
     m.shape === 'bar'
       ? html`<line class="mark-bar" x1="${x(m.date)}" x2="${x(m.date)}" y1="1" y2="13"/>`
       : html`<circle class="mark-${m.shape}" cx="${x(m.date)}" cy="7" r="${m.shape === 'dot' ? '5' : '4'}"/>`)}</svg>`
