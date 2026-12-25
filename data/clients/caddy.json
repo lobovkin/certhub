@@ -1,0 +1,78 @@
+{
+  "slug": "caddy",
+  "name": "Caddy",
+  "kind": "server",
+  "summary": "Web server and reverse proxy written in Go that obtains and renews certificates by itself for every public hostname in its configuration. No separate ACME client or renewal job is needed, and HTTPS is on by default.",
+  "website": "https://caddyserver.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "caddyserver/caddy"
+  },
+  "docs": "https://caddyserver.com/docs/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/_/caddy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "traefik"
+  ],
+  "goodFor": "Sites where the web server itself should handle certificates.",
+  "limits": "The official packages contain only the standard modules, so DNS validation needs a build with a DNS provider module.",
+  "sources": [
+    {
+      "url": "https://caddyserver.com/docs/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://caddyserver.com/docs/automatic-https",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://caddyserver.com/docs/install",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://caddyserver.com/docs/caddyfile/directives/tls",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/caddyserver/caddy/blob/master/modules/caddytls/acmeissuer.go",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/maintain.go",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/caddyserver/caddy/releases/latest",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/caddyserver/caddy/blob/master/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

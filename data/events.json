@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "date": "2026-12-25",
+    "slug": "acme-sh",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "caddy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "cert-manager",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "certbot",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "dehydrated",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "getssl",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "lego",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "posh-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "simple-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "traefik",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "uacme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "win-acme",
+    "type": "added"
+  }
+]

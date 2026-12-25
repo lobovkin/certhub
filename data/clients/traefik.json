@@ -1,0 +1,81 @@
+{
+  "slug": "traefik",
+  "name": "Traefik Proxy",
+  "kind": "server",
+  "summary": "Reverse proxy and load balancer that finds its routes from sources such as Docker and Kubernetes. Its certificate resolvers request and renew certificates over ACME for the routed domains, using the lego library internally.",
+  "website": "https://traefik.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "traefik/traefik"
+  },
+  "docs": "https://doc.traefik.io/traefik/reference/install-configuration/tls/certificate-resolvers/acme/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/_/traefik"
+    },
+    {
+      "label": "Helm chart",
+      "url": "https://github.com/traefik/traefik-helm-chart"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "cert-manager"
+  ],
+  "goodFor": "Container platforms where routes and hostnames change often.",
+  "limits": "The documentation says several instances cannot share built-in Let's Encrypt support and points to cert-manager for high availability.",
+  "activityPath": "pkg/provider/acme",
+  "sources": [
+    {
+      "url": "https://doc.traefik.io/traefik/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://doc.traefik.io/traefik/getting-started/install-traefik/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://doc.traefik.io/traefik/reference/install-configuration/tls/certificate-resolvers/acme/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/traefik/traefik/blob/master/pkg/provider/acme/provider.go",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/traefik/traefik/issues/13808",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/traefik/traefik/releases/latest",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/traefik/traefik/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

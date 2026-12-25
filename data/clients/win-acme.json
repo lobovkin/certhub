@@ -1,0 +1,75 @@
+{
+  "slug": "win-acme",
+  "name": "win-acme",
+  "kind": "client",
+  "summary": "Windows client with an interactive text menu that requests certificates, binds them to IIS sites and creates a scheduled task for renewal. The project belongs to ZeroSSL, and releases since 2.4.1 are built from the simple-acme code base.",
+  "website": "https://www.win-acme.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "win-acme/win-acme"
+  },
+  "docs": "https://www.win-acme.com/manual/getting-started",
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/win-acme"
+    }
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "language": "C#",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "simple-acme",
+    "posh-acme"
+  ],
+  "goodFor": "IIS servers, including existing win-acme installations that need a compatible upgrade.",
+  "limits": "Runs on Windows only, and new installations use ZeroSSL by default.",
+  "sources": [
+    {
+      "url": "https://www.win-acme.com/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.win-acme.com/reference/cli",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.win-acme.com/reference/settings",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.win-acme.com/reference/plugins/validation/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.win-acme.com/manual/system-requirements",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/win-acme/win-acme/releases/tag/v2.4.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/manual/about/simple-acme",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/win-acme/win-acme/blob/master/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

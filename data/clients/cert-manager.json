@@ -1,0 +1,69 @@
+{
+  "slug": "cert-manager",
+  "name": "cert-manager",
+  "kind": "client",
+  "summary": "Kubernetes controller that treats certificates as cluster resources, stores the results in Secrets and renews them before expiry. ACME is one of several issuer types, next to Vault, CyberArk and private certificate authorities.",
+  "website": "https://cert-manager.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "cert-manager/cert-manager"
+  },
+  "docs": "https://cert-manager.io/docs/",
+  "packages": [
+    {
+      "label": "Helm chart",
+      "url": "https://artifacthub.io/packages/helm/cert-manager/cert-manager"
+    }
+  ],
+  "platforms": [
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "traefik"
+  ],
+  "goodFor": "Kubernetes and OpenShift clusters that need certificates for many workloads.",
+  "limits": "ACME Renewal Information is an alpha feature that must be switched on with the ACMEUseARI feature gate.",
+  "sources": [
+    {
+      "url": "https://cert-manager.io/docs/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://cert-manager.io/docs/configuration/acme/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://cert-manager.io/docs/tutorials/acme/dns-validation/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://cert-manager.io/docs/releases/release-notes/release-notes-1.21/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://cert-manager.io/docs/releases/release-notes/release-notes-1.22/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/cert-manager/cert-manager/blob/master/internal/controller/feature/features.go",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/cert-manager/cert-manager/blob/master/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

@@ -1,1 +1,98 @@
-{}
+{
+  "acme-sh": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-19",
+    "lastRelease": "2026-12-10",
+    "stars": 48088,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "caddy": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-24",
+    "lastRelease": "2026-11-05",
+    "stars": 80471,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "cert-manager": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-22",
+    "lastRelease": "2026-12-17",
+    "stars": 14224,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "certbot": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-22",
+    "lastRelease": "2026-12-17",
+    "stars": 33393,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "dehydrated": {
+    "archived": false,
+    "lastHumanCommit": "2026-04-30",
+    "lastRelease": "2025-05-17",
+    "stars": 6266,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "getssl": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-17",
+    "lastRelease": "2026-12-18",
+    "stars": 2238,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "lego": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-25",
+    "lastRelease": "2026-12-14",
+    "stars": 10132,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "posh-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-21",
+    "lastRelease": "2026-12-19",
+    "stars": 943,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "simple-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-25",
+    "lastRelease": "2026-12-25",
+    "stars": 724,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "traefik": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-15",
+    "lastRelease": "2026-12-17",
+    "stars": 66179,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "uacme": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-15",
+    "lastRelease": null,
+    "stars": 520,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  },
+  "win-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-06-09",
+    "lastRelease": "2026-12-25",
+    "stars": 5857,
+    "checkedAt": "2026-12-25",
+    "notFoundStreak": 0
+  }
+}

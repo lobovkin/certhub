@@ -1,0 +1,65 @@
+{
+  "slug": "acme-sh",
+  "name": "acme.sh",
+  "kind": "client",
+  "summary": "ACME client written entirely as a Unix shell script that runs under bash, dash or sh without Python or root access. It bundles a large set of DNS provider hooks and deploy scripts, and uses ZeroSSL as its default certificate authority.",
+  "website": "https://acme.sh",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "acmesh-official/acme.sh"
+  },
+  "docs": "https://github.com/acmesh-official/acme.sh/wiki",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/neilpang/acme.sh"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "getssl",
+    "certbot",
+    "lego"
+  ],
+  "goodFor": "Systems where only a shell is available and root access is not wanted.",
+  "limits": "On Windows it is tested under Cygwin rather than as a native program.",
+  "sources": [
+    {
+      "url": "https://zerossl.com/p/acme-sh",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/acmesh-official/acme.sh/blob/master/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/acmesh-official/acme.sh/blob/master/acme.sh",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/acmesh-official/acme.sh/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

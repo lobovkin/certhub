@@ -1,0 +1,56 @@
+{
+  "slug": "getssl",
+  "name": "GetSSL",
+  "kind": "client",
+  "summary": "Bash script designed to run on one machine and manage certificates for others: it can place challenge files and copy finished certificates to remote servers over SSH, SFTP or FTP, then check that the new certificate is in use.",
+  "website": "https://github.com/srvrco/getssl",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "srvrco/getssl"
+  },
+  "docs": "https://github.com/srvrco/getssl/wiki",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Windows"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "dehydrated",
+    "uacme"
+  ],
+  "goodFor": "Shared or remote servers where an ACME client cannot be installed.",
+  "limits": "External account binding is not connected to account registration, so authorities that require it cannot be used.",
+  "sources": [
+    {
+      "url": "https://github.com/srvrco/getssl/issues/790",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/srvrco/getssl/blob/master/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/srvrco/getssl/blob/master/getssl",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/srvrco/getssl/blob/master/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

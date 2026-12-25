@@ -1,0 +1,59 @@
+{
+  "slug": "uacme",
+  "name": "uacme",
+  "kind": "client",
+  "summary": "Small client written in plain C that depends on libcurl and one TLS library, which makes it suitable for embedded devices. Challenges are passed to an external hook program, and a companion tool, ualpn, answers tls-alpn-01.",
+  "website": "https://github.com/ndilieto/uacme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "ndilieto/uacme"
+  },
+  "docs": "https://ndilieto.github.io/uacme/uacme.html",
+  "platforms": [
+    "Linux",
+    "BSD"
+  ],
+  "language": "C",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "acme-sh",
+    "getssl"
+  ],
+  "goodFor": "Routers and other devices with little memory, such as those running OpenWrt.",
+  "limits": "It does not configure the web server to use the certificates it obtains.",
+  "sources": [
+    {
+      "url": "https://github.com/ndilieto/uacme/blob/master/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://ndilieto.github.io/uacme/uacme.html",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/ndilieto/uacme/blob/master/NEWS",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/ndilieto/uacme/blob/master/uacme.c",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/ndilieto/uacme/blob/master/COPYING",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

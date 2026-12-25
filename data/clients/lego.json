@@ -1,0 +1,75 @@
+{
+  "slug": "lego",
+  "name": "lego",
+  "kind": "client",
+  "summary": "Go project that is both a standalone command-line ACME client and a library that other Go programs can embed. It ships as a prebuilt binary for many platforms and includes integrations for more than 200 DNS providers.",
+  "website": "https://go-acme.github.io/lego/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "go-acme/lego"
+  },
+  "docs": "https://go-acme.github.io/lego/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/goacme/lego"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certbot",
+    "acme-sh",
+    "posh-acme"
+  ],
+  "goodFor": "DNS validation with many different providers, or adding ACME to a Go program.",
+  "sources": [
+    {
+      "url": "https://go-acme.github.io/lego/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://go-acme.github.io/lego/install/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://go-acme.github.io/lego/obtain/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/go-acme/lego/blob/main/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/go-acme/lego/blob/main/cmd/internal/flags/flags.go",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/go-acme/lego/releases/latest",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/go-acme/lego/blob/main/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

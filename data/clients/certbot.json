@@ -1,0 +1,78 @@
+{
+  "slug": "certbot",
+  "name": "Certbot",
+  "kind": "client",
+  "summary": "Command-line client maintained by the Electronic Frontier Foundation. Besides requesting certificates, its Apache and nginx plugins can edit the web server configuration to turn HTTPS on, and separate plugins handle DNS validation.",
+  "website": "https://certbot.eff.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "certbot/certbot"
+  },
+  "docs": "https://eff-certbot.readthedocs.io/en/stable/",
+  "packages": [
+    {
+      "label": "Snap",
+      "url": "https://snapcraft.io/certbot"
+    },
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/certbot/"
+    },
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/certbot/certbot"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "lego",
+    "dehydrated"
+  ],
+  "goodFor": "Administrators who manage their own Apache or nginx server from the command line.",
+  "limits": "The documented challenge types are http-01 and dns-01 only, and the beta Windows installer is no longer published.",
+  "sources": [
+    {
+      "url": "https://certbot.eff.org/instructions",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://certbot.eff.org/pages/about",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://eff-certbot.readthedocs.io/en/stable/using.html",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://eff-certbot.readthedocs.io/en/stable/install.html",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/certbot/certbot/blob/main/certbot/CHANGELOG.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/certbot/certbot/blob/main/LICENSE.txt",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

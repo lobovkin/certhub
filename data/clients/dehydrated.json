@@ -1,0 +1,64 @@
+{
+  "slug": "dehydrated",
+  "name": "dehydrated",
+  "kind": "client",
+  "summary": "Single-file client for bash and zsh that relies on openssl, cURL and common Unix tools. It reads the domains to sign from a text file and leaves DNS changes and deployment to hook scripts supplied by the user.",
+  "website": "https://dehydrated.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "dehydrated-io/dehydrated"
+  },
+  "docs": "https://github.com/dehydrated-io/dehydrated/tree/master/docs",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "getssl",
+    "uacme"
+  ],
+  "goodFor": "Setups that want a small script and their own hooks for DNS and deployment.",
+  "limits": "ACME Renewal Information is not implemented; the request for it is still open.",
+  "sources": [
+    {
+      "url": "https://dehydrated.io/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/dehydrated-io/dehydrated/blob/master/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/dehydrated-io/dehydrated/blob/master/CHANGELOG",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/dehydrated-io/dehydrated/blob/master/dehydrated",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/dehydrated-io/dehydrated/issues/957",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/dehydrated-io/dehydrated/blob/master/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "posh-acme",
+  "name": "Posh-ACME",
+  "kind": "client",
+  "summary": "PowerShell module that issues and renews certificates through cmdlets, so it fits into existing PowerShell scripts. It works in Windows PowerShell 5.1 and in current PowerShell on other systems, with plugins for DNS and HTTP validation.",
+  "website": "https://poshac.me/docs/latest/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "rmbolger/Posh-ACME"
+  },
+  "docs": "https://poshac.me/docs/latest/",
+  "packages": [
+    {
+      "label": "PowerShell Gallery",
+      "url": "https://www.powershellgallery.com/packages/Posh-ACME/"
+    }
+  ],
+  "platforms": [
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "language": "PowerShell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "simple-acme",
+    "win-acme",
+    "lego"
+  ],
+  "goodFor": "Certificate automation inside PowerShell scripts, without administrator rights for issuing.",
+  "limits": "The bundled validation plugins cover dns-01 and http-01, not tls-alpn-01.",
+  "sources": [
+    {
+      "url": "https://poshac.me/docs/latest/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://poshac.me/docs/latest/Plugins/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://poshac.me/docs/latest/Guides/External-Account-Binding/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://poshac.me/docs/latest/FAQ/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/rmbolger/Posh-ACME/blob/main/README.md",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/rmbolger/Posh-ACME/blob/main/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

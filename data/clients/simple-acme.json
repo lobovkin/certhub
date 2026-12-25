@@ -1,0 +1,76 @@
+{
+  "slug": "simple-acme",
+  "name": "simple-acme",
+  "kind": "client",
+  "summary": "Fork of win-acme by its long-time developer and now the shared code base for both programs. It keeps the menu-driven IIS workflow and scheduled renewal, stays compatible with win-acme, and adds builds for Linux.",
+  "website": "https://simple-acme.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "simple-acme/simple-acme"
+  },
+  "docs": "https://simple-acme.com/manual/getting-started",
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/simple-acme"
+    },
+    {
+      "label": "Chocolatey",
+      "url": "https://community.chocolatey.org/packages/simple-acme"
+    }
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "language": "C#",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "win-acme",
+    "posh-acme"
+  ],
+  "goodFor": "Windows servers with IIS, Apache or Exchange that need unattended renewal.",
+  "limits": "Linux support is in beta and has been tested only on Ubuntu 24.04.",
+  "sources": [
+    {
+      "url": "https://simple-acme.com/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/manual/about/simple-acme",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/manual/system-requirements",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/download",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/reference/cli",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://simple-acme.com/reference/settings",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/simple-acme/simple-acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}
