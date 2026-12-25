@@ -1,6 +1,6 @@
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byName, CHALLENGE_LABELS, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time, tri } from '../parts.ts'
+import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time, tri } from '../parts.ts'
 
 function repoUrl(r: Row): string | null {
   const repo = r.entry.repo
@@ -61,7 +61,7 @@ ${activityBlock(r, c)}
 <dl class="facts">
 ${fact('Type', html`${KIND_LABELS[e.kind]}`)}
 ${fact('Runs on', orUnknown(e.platforms))}
-${fact('Domain validation', orUnknown(e.challenges?.map(x => CHALLENGE_LABELS[x]) ?? null))}
+${fact('Domain validation', challenges(e.challenges))}
 ${fact('Wildcard certificates', tri(e.features.wildcard))}
 ${fact('External account binding (EAB)', tri(e.features.eab))}
 ${fact('Renewal information (ARI)', tri(e.features.ari))}

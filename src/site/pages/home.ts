@@ -1,7 +1,7 @@
 import { KINDS, CHALLENGES } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byName, CHALLENGE_LABELS, day, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time } from '../parts.ts'
+import { byName, CHALLENGE_LABELS, challenges, day, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time } from '../parts.ts'
 
 /** The catalogue table; topic and library pages reuse it. */
 export function table(rows: Row[], c: SiteConfig, caption: string): Html {
@@ -23,7 +23,7 @@ function tableRow(r: Row, c: SiteConfig): Html {
 <tr data-name="${e.name.toLowerCase()}" data-kind="${e.kind}" data-platform="${e.platforms.join('|')}" data-language="${e.language ?? ''}" data-challenge="${(e.challenges ?? []).join('|')}" data-activity="${last ?? ''}" data-stars="${r.activity?.stars ?? ''}">
 <th scope="row"><a href="/clients/${e.slug}/">${e.name}</a>${ourLabel(r)}<p>${e.summary}</p></th>
 <td data-label="Runs on">${orUnknown(e.platforms)}</td>
-<td data-label="Validation">${orUnknown(e.challenges?.map(x => CHALLENGE_LABELS[x]) ?? null)}</td>
+<td data-label="Validation">${challenges(e.challenges)}</td>
 <td class="activity" data-label="Last activity">${last ? html`${scale([{ date: last, shape: quiet ? 'ring' : 'dot' }], c.today)}<span class="when">${quiet ? 'No updates since ' : null}${time(last)}</span>` : orUnknown(null)}</td>
 </tr>`
 }

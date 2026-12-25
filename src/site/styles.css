@@ -89,7 +89,9 @@ main { overflow-x: clip; }
 .catalog .activity, .catalog .activity-head { padding-right: 0; }
 .when { display: block; margin-top: 0.1rem; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 
-.axis { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--soft); margin: 0.15rem 0 0; padding-inline: 1%; }
+.nowrap { white-space: nowrap; }
+.axis > :last-child { text-align: right; }
+.axis { display: grid; grid-template-columns: 1fr auto 1fr; font-size: 0.78rem; color: var(--soft); margin: 0.15rem 0 0; padding-inline: 1%; }
 .scale { display: block; width: 100%; overflow: visible; }
 .track-active { stroke: var(--mint); stroke-width: 8; }
 .track-quiet { stroke: var(--track); stroke-width: 3; }

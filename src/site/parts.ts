@@ -28,6 +28,10 @@ export function orUnknown(values: readonly string[] | string | null): Html {
   return text ? html`${text}` : tri(null)
 }
 
+export function challenges(values: readonly Challenge[] | null): Html {
+  return values === null ? tri(null) : html`${values.map((v, i) => html`${i ? ', ' : null}<span class="nowrap">${CHALLENGE_LABELS[v]}</span>`)}`
+}
+
 export function byName(a: Row, b: Row): number {
   return a.entry.name.localeCompare(b.entry.name, 'en', { sensitivity: 'base' }) || (a.entry.slug < b.entry.slug ? -1 : 1)
 }
