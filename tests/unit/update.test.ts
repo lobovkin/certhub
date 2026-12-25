@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import type { Collected } from '../../src/activity/http.ts'
-import { applyUpdate } from '../../src/activity/update.ts'
-import type { Activity, CatalogEvent, Entry } from '../../src/shared/types.ts'
+import { applyUpdate, type CatalogEvent } from '../../src/activity/update.ts'
+import type { Activity, Entry } from '../../src/shared/types.ts'
 import { activity, dataset, entry } from '../fixtures/data.ts'
 
 const today = '2026-12-25'
