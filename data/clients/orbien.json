@@ -1,0 +1,57 @@
+{
+  "slug": "orbien",
+  "name": "Orbien",
+  "kind": "server",
+  "summary": "Tunnel and reverse proxy platform for TCP, UDP, HTTP and SOCKS5, with a web console on the server. The console orders certificates through DNS validation, renews them and assigns them to the proxied domains.",
+  "website": "https://lxien.github.io/orbien/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "lxien/orbien"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Java",
+  "license": "Apache-2.0",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "narrowlink",
+    "sish",
+    "gately"
+  ],
+  "limits": "TXT records are created automatically only at Alibaba Cloud, Tencent Cloud and Cloudflare; elsewhere they are added by hand.",
+  "sources": [
+    {
+      "url": "https://github.com/lxien/orbien/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lxien/orbien/blob/main/console/src/main/java/io/github/lxien/orbien/server/web/service/acme/AcmeClientService.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lxien/orbien/blob/main/console/src/main/java/io/github/lxien/orbien/server/web/service/impl/AcmeOrderServiceImpl.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lxien/orbien/blob/main/console/src/main/java/io/github/lxien/orbien/server/web/enums/DnsProviderType.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lxien/orbien/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

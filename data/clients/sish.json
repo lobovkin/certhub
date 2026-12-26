@@ -1,0 +1,65 @@
+{
+  "slug": "sish",
+  "name": "sish",
+  "kind": "server",
+  "summary": "Tunnel server that publishes local HTTP and TCP services through an ordinary SSH client, so users install nothing extra. It can request a certificate on demand for each hostname that has an active tunnel.",
+  "website": "https://docs.ssi.sh/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "antoniomika/sish"
+  },
+  "docs": "https://docs.ssi.sh/cli",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/antoniomika/sish"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "chisel",
+    "boringproxy",
+    "narrowlink"
+  ],
+  "limits": "On-demand certificates are off by default, and a wildcard certificate has to come from another ACME client.",
+  "sources": [
+    {
+      "url": "https://github.com/antoniomika/sish/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/antoniomika/sish/blob/main/httpmuxer/httpmuxer.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/antoniomika/sish/blob/main/docs/posts/cli.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/antoniomika/sish/blob/main/docs/posts/getting-started.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/v0.25.6/config.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

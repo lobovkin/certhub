@@ -1,0 +1,67 @@
+{
+  "slug": "zoraxy",
+  "name": "Zoraxy",
+  "kind": "server",
+  "summary": "Reverse proxy for home servers that is configured in a web interface and includes network tools such as an IP scanner and a web SSH terminal. Certificates come from its ACME page, with DNS validation for providers known to lego.",
+  "website": "https://zoraxy.aroz.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tobychui/zoraxy"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/zoraxydocker/zoraxy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "godoxy",
+    "gately",
+    "caddy"
+  ],
+  "goodFor": "Home servers whose owner prefers a web interface to configuration files.",
+  "limits": "The project lists its ACME integration as looking for a maintainer.",
+  "activityPath": "src/mod/acme",
+  "sources": [
+    {
+      "url": "https://github.com/tobychui/zoraxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tobychui/zoraxy/blob/main/src/mod/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tobychui/zoraxy/blob/main/src/mod/acme/autorenew.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tobychui/zoraxy/blob/main/src/web/snippet/acme.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tobychui/zoraxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

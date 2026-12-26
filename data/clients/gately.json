@@ -1,0 +1,63 @@
+{
+  "slug": "gately",
+  "name": "Gately",
+  "kind": "server",
+  "summary": "Self-hosted network gateway with a web interface that covers reverse proxying, dynamic DNS, tunnels and a web application firewall. It can also copy issued certificates to other hosts over SSH and request certificates for public IP addresses.",
+  "website": "https://gately.cn/en/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "wangwanjie/gately"
+  },
+  "docs": "https://gately.cn/en/docs/modules/ssl",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/vanjayak/gately"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "dnet",
+    "zoraxy",
+    "corvus"
+  ],
+  "goodFor": "Home networks with a changing IP address, because DNS updates and certificates share the same provider settings.",
+  "activityPath": "internal/modules/ssl",
+  "sources": [
+    {
+      "url": "https://github.com/wangwanjie/gately/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/wangwanjie/gately/blob/main/website/en/docs/modules/ssl.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/wangwanjie/gately/blob/main/internal/modules/ssl/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gately.cn/en/docs/modules/ssl",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

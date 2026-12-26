@@ -1,0 +1,58 @@
+{
+  "slug": "pingclair",
+  "name": "Pingclair",
+  "kind": "server",
+  "summary": "Web server and reverse proxy based on Cloudflare's Pingora framework, configured with a subset of the Caddyfile syntax. Caddy options that it does not support are rejected when the configuration is loaded.",
+  "website": "https://pingclair.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "dorianverlaine/pingclair"
+  },
+  "docs": "https://pingclair.com/start/https/",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "pingap",
+    "rpxy"
+  ],
+  "limits": "The project is before version 1.0, so minor versions can contain breaking changes.",
+  "activityPath": "pingclair-tls",
+  "sources": [
+    {
+      "url": "https://github.com/dorianverlaine/pingclair/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/dorianverlaine/pingclair/blob/main/pingclair-tls/src/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/dorianverlaine/pingclair/blob/main/pingclair-config/src/caddyfile/adapter/tls.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pingclair.com/start/https/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/dorianverlaine/pingclair/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

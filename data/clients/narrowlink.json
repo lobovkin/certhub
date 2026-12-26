@@ -1,0 +1,58 @@
+{
+  "slug": "narrowlink",
+  "name": "Narrowlink",
+  "kind": "server",
+  "summary": "Self-hosted system for reaching devices behind NAT or a firewall, made of a gateway, agents and clients. The gateway requests certificates for web services that agents publish on their own domains.",
+  "website": "https://narrowlink.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "narrowlink/narrowlink"
+  },
+  "docs": "https://narrowlink.com/docs/intro",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0-only AND MPL-2.0",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "boringproxy",
+    "sish",
+    "orbien"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/narrowlink/narrowlink/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/narrowlink/narrowlink/blob/main/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/narrowlink/narrowlink/blob/main/gateway/src/service/certificate/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/narrowlink/narrowlink/blob/main/gateway/src/service/certificate/manager.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/narrowlink/narrowlink/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "uwas",
+  "name": "UWAS",
+  "kind": "server",
+  "summary": "Web server that also acts as a hosting control panel, with PHP support, .htaccess rules, caching and a dashboard. It contains its own ACME client and issues certificates for domains whose SSL mode is set to auto.",
+  "website": "https://uwaserver.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "uwaserver/uwas"
+  },
+  "docs": "https://uwaserver.com/docs/",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "pingclair",
+    "zoraxy"
+  ],
+  "goodFor": "Hosting several PHP sites with one program instead of a web server and a separate panel.",
+  "limits": "DNS validation works with Cloudflare, DigitalOcean, Hetzner and Route 53.",
+  "activityPath": "internal/tls",
+  "sources": [
+    {
+      "url": "https://github.com/uwaserver/uwas/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/uwaserver/uwas/blob/main/ARCHITECTURE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/uwaserver/uwas/blob/main/internal/tls/acme/client.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/uwaserver/uwas/blob/main/internal/config/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/uwaserver/uwas/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

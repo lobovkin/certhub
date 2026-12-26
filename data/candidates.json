@@ -608,8 +608,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It is a plain TCP tunnel, and neither its code nor its documentation contains any TLS or ACME function."
   },
   {
     "name": "boringproxy",
@@ -617,8 +617,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It obtains certificates with CertMagic; inactive since 2023 but has more than 100 stars.",
+    "slug": "boringproxy"
   },
   {
     "name": "bunkerweb",
@@ -851,8 +852,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway issues Let's Encrypt certificates automatically for its routes.",
+    "slug": "ceryx"
   },
   {
     "name": "chef-acme",
@@ -870,8 +872,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The server has built-in certificate issuance through its --tls-domain option.",
+    "slug": "chisel"
   },
   {
     "name": "cli",
@@ -924,8 +927,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway issues and renews certificates over ACME from its console.",
+    "slug": "corvus"
   },
   {
     "name": "Cosmos-Server",
@@ -1009,8 +1013,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It has its own ACME module for issuing and renewing certificates.",
+    "slug": "dnet"
   },
   {
     "name": "dnscontrol",
@@ -1104,8 +1109,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The forward proxy has native ACME support for its own TLS certificate.",
+    "slug": "dumbproxy"
   },
   {
     "name": "echo",
@@ -1234,8 +1240,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway has an ACME module that issues, renews and deploys certificates.",
+    "slug": "gately"
   },
   {
     "name": "GetCert2",
@@ -1292,8 +1299,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy issues and renews certificates over ACME with DNS validation.",
+    "slug": "godoxy"
   },
   {
     "name": "goma-gateway",
@@ -1301,8 +1309,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway has a certificate manager with ACME issuance and renewal.",
+    "slug": "goma-gateway"
   },
   {
     "name": "greenlock.js",
@@ -1463,8 +1472,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy obtains and renews certificates over ACME with the lego library.",
+    "slug": "j8a"
   },
   {
     "name": "janusec",
@@ -1472,8 +1482,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway has built-in automatic ACME certificates.",
+    "slug": "janusec"
   },
   {
     "name": "Jauth",
@@ -1481,8 +1492,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy issues certificates itself through the Go autocert package.",
+    "slug": "jauth"
   },
   {
     "name": "jetty.project",
@@ -1675,8 +1687,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a TLS proxy built around ACME issuance; inactive since April 2024 but has more than 100 stars.",
+    "slug": "lets-proxy2"
   },
   {
     "name": "LettuceEncrypt",
@@ -1871,8 +1884,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The gateway component issues and renews certificates over ACME.",
+    "slug": "narrowlink"
   },
   {
     "name": "Net::ACME2",
@@ -1998,8 +2012,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The server console issues and renews certificates over ACME.",
+    "slug": "orbien"
   },
   {
     "name": "Own-Mailbox",
@@ -2083,8 +2098,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy has its own ACME module that issues and renews certificates.",
+    "slug": "pingap"
   },
   {
     "name": "pingclair",
@@ -2092,8 +2108,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The web server issues and renews certificates over ACME.",
+    "slug": "pingclair"
   },
   {
     "name": "pingora",
@@ -2110,8 +2127,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The firewall agents issue and renew certificates over ACME.",
+    "slug": "pingwaf"
   },
   {
     "name": "PJAC",
@@ -2166,8 +2184,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy has built-in ACME issuance through its Autocert settings.",
+    "slug": "pomerium"
   },
   {
     "name": "Ponzu CMS",
@@ -2284,8 +2303,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy issues certificates over ACME with the CertMagic library.",
+    "slug": "reproxy"
   },
   {
     "name": "RunCloud",
@@ -2312,8 +2332,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy issues and renews certificates over ACME with the tls-alpn-01 challenge.",
+    "slug": "rpxy"
   },
   {
     "name": "ruxy",
@@ -2321,8 +2342,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The domain no longer resolves, and an archived copy shows a last version from September 2019 without confirming ACME v2."
   },
   {
     "name": "RW ACME client",
@@ -2427,8 +2448,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The tunnel server issues certificates on demand over ACME with CertMagic.",
+    "slug": "sish"
   },
   {
     "name": "site_encrypt",
@@ -2456,8 +2478,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The ACME command was removed in 2023, and its documentation lists ACME automation only as a plan for a later release."
   },
   {
     "name": "sslmgr",
@@ -2475,8 +2497,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy obtains Let's Encrypt certificates itself through the Go autocert package.",
+    "slug": "ssl-proxy"
   },
   {
     "name": "stalwart",
@@ -2572,8 +2595,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy requests and renews certificates over ACME v2.",
+    "slug": "taxy"
   },
   {
     "name": "TekCERT",
@@ -2619,8 +2643,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy obtains Let's Encrypt certificates automatically for its server names.",
+    "slug": "tlsproxy"
   },
   {
     "name": "tokentimer-core",
@@ -2648,8 +2673,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy issues and renews certificates over ACME with DNS validation.",
+    "slug": "torii"
   },
   {
     "name": "Traefik",
@@ -2746,8 +2772,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The web server contains its own ACME client with automatic renewal.",
+    "slug": "uwas"
   },
   {
     "name": "v2",
@@ -2764,8 +2791,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "ACME exists only in an unreleased rewrite and is switched off in the default build; the latest release has no ACME support."
   },
   {
     "name": "Vesta Control Panel",
@@ -2791,8 +2818,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It contains an ACME library for ASP.NET Core with automatic issuance and renewal.",
+    "slug": "vkproxy"
   },
   {
     "name": "webdav",
@@ -2914,7 +2942,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy has built-in ACME issuance and automatic renewal.",
+    "slug": "zoraxy"
   }
 ]

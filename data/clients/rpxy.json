@@ -1,0 +1,61 @@
+{
+  "slug": "rpxy",
+  "name": "rpxy",
+  "kind": "server",
+  "summary": "Reverse proxy that serves several domain names and terminates TLS for HTTP/1.1, HTTP/2 and HTTP/3. Issuance and renewal are switched on for each application and use the rustls-acme library.",
+  "website": "https://rpxy.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "junkurihara/rust-rpxy"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/jqtype/rpxy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "pingap",
+    "caddy",
+    "taxy"
+  ],
+  "limits": "ACME support is marked as experimental and handles only the tls-alpn-01 challenge.",
+  "sources": [
+    {
+      "url": "https://github.com/junkurihara/rust-rpxy/blob/develop/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/junkurihara/rust-rpxy/blob/develop/rpxy-acme/src/manager.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/junkurihara/rust-rpxy/blob/develop/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/junkurihara/rustls-acme/tree/82bb6a2fa85c0d00376b56559cab293b3109cff5",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/junkurihara/rust-rpxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

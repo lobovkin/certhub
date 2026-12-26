@@ -1,0 +1,50 @@
+{
+  "slug": "jauth",
+  "name": "Jauth",
+  "kind": "server",
+  "summary": "Reverse proxy that puts a login in front of self-hosted applications, using SSH keys or Telegram accounts instead of passwords. In autocert mode it requests one Let's Encrypt certificate for each configured domain.",
+  "website": "https://github.com/Jipok/Jauth",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Jipok/Jauth"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Go",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "tlsproxy",
+    "pomerium",
+    "caddy"
+  ],
+  "limits": "Certificates can only be issued when HTTPS is served on port 443.",
+  "sources": [
+    {
+      "url": "https://github.com/Jipok/Jauth/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Jipok/Jauth/blob/master/ssl-proxy.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Jipok/Jauth/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Jipok/Jauth/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

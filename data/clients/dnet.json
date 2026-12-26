@@ -1,0 +1,62 @@
+{
+  "slug": "dnet",
+  "name": "D-NET",
+  "kind": "server",
+  "summary": "Network tool with a web interface that combines dynamic DNS, updates of CDN origins, port forwarding and a reverse proxy. A separate module requests and renews certificates from Let's Encrypt or ZeroSSL. The documentation is in Chinese.",
+  "website": "https://github.com/cxbdasheng/dnet",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "cxbdasheng/dnet"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/cxbdasheng/dnet"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "gately",
+    "zoraxy",
+    "godoxy"
+  ],
+  "limits": "Only Let's Encrypt and ZeroSSL can be selected as certificate authority.",
+  "sources": [
+    {
+      "url": "https://github.com/cxbdasheng/dnet/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cxbdasheng/dnet/blob/main/certificates/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cxbdasheng/dnet/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cxbdasheng/dnet/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

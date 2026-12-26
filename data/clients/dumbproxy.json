@@ -1,0 +1,63 @@
+{
+  "slug": "dumbproxy",
+  "name": "dumbproxy",
+  "kind": "server",
+  "summary": "Forward proxy for HTTP and SOCKS5, with access rules that can be scripted in JavaScript. When clients connect to it over TLS, it can request its own certificate and keep it in a local directory or in Redis.",
+  "website": "https://github.com/SenseUnit/dumbproxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "SenseUnit/dumbproxy"
+  },
+  "docs": "https://github.com/SenseUnit/dumbproxy/wiki",
+  "packages": [
+    {
+      "label": "Snap",
+      "url": "https://snapcraft.io/dumbproxy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Android",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "chisel",
+    "caddy"
+  ],
+  "goodFor": "Running a forward proxy that clients reach over TLS.",
+  "limits": "It is a forward proxy and does not publish web sites.",
+  "sources": [
+    {
+      "url": "https://github.com/SenseUnit/dumbproxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/SenseUnit/dumbproxy/blob/master/main.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/SenseUnit/dumbproxy/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/SenseUnit/dumbproxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

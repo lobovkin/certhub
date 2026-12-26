@@ -823,5 +823,150 @@
     "date": "2026-12-26",
     "slug": "udm-le",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "boringproxy",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ceryx",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "chisel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "corvus",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "dnet",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "dumbproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gately",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "godoxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "goma-gateway",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "j8a",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "janusec",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "jauth",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lets-proxy2",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "narrowlink",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "orbien",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pingap",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pingclair",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pingwaf",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pomerium",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "reproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rpxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sish",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ssl-proxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "taxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "tlsproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "torii",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "uwas",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "vkproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "zoraxy",
+    "type": "added"
   }
 ]

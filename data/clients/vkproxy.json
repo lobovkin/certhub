@@ -1,0 +1,62 @@
+{
+  "slug": "vkproxy",
+  "name": "VKProxy",
+  "kind": "library",
+  "summary": "Proxy framework for TCP, UDP and HTTP built on the Kestrel server of ASP.NET Core. Its VKProxy.ACME packages let an ASP.NET Core application request and renew its own certificates, and the command-line tool has ACME commands.",
+  "website": "https://github.com/fs7744/VKProxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fs7744/VKProxy"
+  },
+  "docs": "https://fs7744.github.io/VKProxy.Doc/docs/introduction.html",
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/VKProxy.ACME.AspNetCore"
+    }
+  ],
+  "platforms": [
+    ".NET"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik"
+  ],
+  "limits": "For dns-01 the application must supply its own code that writes the DNS records.",
+  "sources": [
+    {
+      "url": "https://github.com/fs7744/VKProxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fs7744/VKProxy/blob/main/src/VKProxy.ACME.AspNetCore/AcmeChallengeOptions.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fs7744/VKProxy/blob/main/src/VKProxy.ACME.AspNetCore/AcmeServiceCollectionExtensions.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fs7744/VKProxy/blob/main/src/VKProxy.ACME.AspNetCore/NothingDnsChallengeStore.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fs7744/VKProxy/blob/main/src/VKProxy.Host/VKProxyHost.cs",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

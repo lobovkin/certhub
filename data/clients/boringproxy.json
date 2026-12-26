@@ -1,0 +1,58 @@
+{
+  "slug": "boringproxy",
+  "name": "boringproxy",
+  "kind": "server",
+  "summary": "Tunneling reverse proxy with a web interface for exposing a local web server under a public HTTPS address. Certificates are obtained through the CertMagic library, either on the server or on the client side of the tunnel.",
+  "website": "https://github.com/boringproxy/boringproxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "boringproxy/boringproxy"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "sish",
+    "chisel",
+    "narrowlink"
+  ],
+  "limits": "The server turns automatic certificates off when it does not use ports 80 and 443.",
+  "sources": [
+    {
+      "url": "https://github.com/boringproxy/boringproxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/boringproxy/boringproxy/blob/master/boringproxy.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/boringproxy/boringproxy/blob/master/client.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/boringproxy/boringproxy/blob/master/go.mod",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/boringproxy/boringproxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

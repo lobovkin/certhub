@@ -1,0 +1,57 @@
+{
+  "slug": "torii",
+  "name": "Torii",
+  "kind": "server",
+  "summary": "Reverse proxy for home servers with a dashboard that shows requests and blocked addresses as they happen. It requests certificates through DNS validation, either one for each route or a wildcard certificate for a whole domain.",
+  "website": "https://github.com/nunoOliveiraqwe/torii",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nunoOliveiraqwe/torii"
+  },
+  "docs": "https://github.com/nunoOliveiraqwe/torii/blob/main/docs/configuration.md",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "zoraxy",
+    "godoxy",
+    "corvus"
+  ],
+  "goodFor": "Small self-hosted setups, such as a Raspberry Pi that is open to the internet.",
+  "limits": "Cloudflare is the only supported DNS provider, and other challenge types are not available.",
+  "sources": [
+    {
+      "url": "https://github.com/nunoOliveiraqwe/torii/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nunoOliveiraqwe/torii/blob/main/docs/configuration.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nunoOliveiraqwe/torii/blob/main/internal/service/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nunoOliveiraqwe/torii/blob/main/internal/service/acme/dns_provider.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nunoOliveiraqwe/torii/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "ceryx",
+  "name": "Ceryx",
+  "kind": "server",
+  "summary": "HTTP gateway based on nginx and Lua in one container, with a JSON API for adding and changing routes at runtime. It requests a Let's Encrypt certificate for each routed hostname, using lua-resty-auto-ssl and a bundled copy of dehydrated.",
+  "website": "https://ceryx.dev/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "withlogicco/ceryx"
+  },
+  "docs": "https://ceryx.dev/docs/configuration",
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "reproxy"
+  ],
+  "goodFor": "Setups where another program adds hostnames through an API.",
+  "sources": [
+    {
+      "url": "https://github.com/withlogicco/ceryx/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/withlogicco/ceryx/blob/main/src/nginx/lualib/letsencrypt.lua",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/withlogicco/ceryx/blob/main/Dockerfile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://ceryx.dev/docs/configuration",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/auto-ssl/lua-resty-auto-ssl/blob/master/lib/resty/auto-ssl/ssl_providers/lets_encrypt.lua",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

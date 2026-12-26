@@ -1,0 +1,62 @@
+{
+  "slug": "j8a",
+  "name": "j8a",
+  "kind": "server",
+  "summary": "Reverse proxy meant as a small gateway for REST APIs, with JWT validation and request tracing. It can obtain its certificate from Let's Encrypt and exchange it during renewal without a restart.",
+  "website": "https://github.com/simonmittag/j8a",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "simonmittag/j8a"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/simonmittag/j8a"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "goma-gateway"
+  ],
+  "limits": "Let's Encrypt is the only supported certificate authority, and wildcard names are rejected.",
+  "sources": [
+    {
+      "url": "https://github.com/simonmittag/j8a/blob/master/ReadMe.Md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/simonmittag/j8a/blob/master/acmehandler.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/simonmittag/j8a/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/simonmittag/j8a/blob/master/tls.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/simonmittag/j8a/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

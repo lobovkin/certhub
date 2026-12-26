@@ -1,0 +1,59 @@
+{
+  "slug": "goma-gateway",
+  "name": "Goma Gateway",
+  "kind": "server",
+  "summary": "API gateway and reverse proxy configured with YAML files, which also reads routes from Docker, Kubernetes or an HTTP endpoint. Several certificate providers can be defined, using ACME or Vault, and each route selects one of them.",
+  "website": "https://goma.jkaninda.dev/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "jkaninda/goma-gateway"
+  },
+  "docs": "https://goma.jkaninda.dev/usermanual/tls/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/jkaninda/goma-gateway"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "traefik",
+    "caddy",
+    "reproxy"
+  ],
+  "limits": "Cloudflare is the only DNS provider supported for dns-01.",
+  "activityPath": "pkg/certmanager",
+  "sources": [
+    {
+      "url": "https://github.com/jkaninda/goma-gateway/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jkaninda/goma-gateway/blob/main/docs/docs/usermanual/tls.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jkaninda/goma-gateway/blob/main/pkg/certmanager/cert_manager.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

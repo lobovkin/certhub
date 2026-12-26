@@ -1,0 +1,55 @@
+{
+  "slug": "taxy",
+  "name": "Taxy",
+  "kind": "server",
+  "summary": "Reverse proxy for TCP, UDP, HTTP and TLS with an administration page included in the binary. Changes apply without a restart, and certificates can be imported, self-signed or requested from an ACME authority.",
+  "website": "https://taxy.dev/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "picoHz/taxy"
+  },
+  "docs": "https://taxy.dev/configuration/",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "rpxy",
+    "zoraxy",
+    "pingap"
+  ],
+  "limits": "Only the http-01 challenge is supported, and the project describes itself as early in development.",
+  "sources": [
+    {
+      "url": "https://github.com/picoHz/taxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/picoHz/taxy/blob/main/taxy/src/certs/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/picoHz/taxy/blob/main/docs/content/configuration.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/picoHz/taxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

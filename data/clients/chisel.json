@@ -1,0 +1,56 @@
+{
+  "slug": "chisel",
+  "name": "Chisel",
+  "kind": "server",
+  "summary": "TCP and UDP tunnel that runs over HTTP and is secured with SSH, with client and server in one binary. The server can get a Let's Encrypt certificate for the names given with its --tls-domain option.",
+  "website": "https://github.com/jpillora/chisel",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "jpillora/chisel"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/jpillora/chisel"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "sish",
+    "boringproxy",
+    "narrowlink"
+  ],
+  "limits": "Automatic certificates require the server to listen on port 443.",
+  "sources": [
+    {
+      "url": "https://github.com/jpillora/chisel/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jpillora/chisel/blob/master/server/server_listen.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jpillora/chisel/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

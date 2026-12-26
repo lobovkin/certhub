@@ -1,0 +1,61 @@
+{
+  "slug": "reproxy",
+  "name": "Reproxy",
+  "kind": "server",
+  "summary": "Reverse proxy whose rules come from the command line, a file, Docker containers or the Consul catalog. Certificates for newly discovered hostnames are requested without a restart, and configuring a DNS provider switches validation to DNS.",
+  "website": "https://reproxy.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "umputun/reproxy"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/umputun/reproxy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [
+    "docker"
+  ],
+  "alternatives": [
+    "traefik",
+    "caddy",
+    "godoxy"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/umputun/reproxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/umputun/reproxy/blob/master/app/proxy/ssl.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/umputun/reproxy/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/v0.25.6/config.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

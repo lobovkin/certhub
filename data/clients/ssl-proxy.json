@@ -1,0 +1,53 @@
+{
+  "slug": "ssl-proxy",
+  "name": "ssl-proxy",
+  "kind": "server",
+  "summary": "Command-line program that adds HTTPS in front of one existing HTTP service. Depending on its options it uses a Let's Encrypt certificate, a generated self-signed certificate or certificate files that you provide.",
+  "website": "https://github.com/suyashkumar/ssl-proxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "suyashkumar/ssl-proxy"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "reproxy",
+    "tlsproxy"
+  ],
+  "goodFor": "Putting HTTPS in front of a single service on one machine without a configuration file.",
+  "limits": "It handles one domain per process and must listen on port 443 to get a certificate.",
+  "sources": [
+    {
+      "url": "https://github.com/suyashkumar/ssl-proxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/suyashkumar/ssl-proxy/blob/master/main.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/suyashkumar/ssl-proxy/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/suyashkumar/ssl-proxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

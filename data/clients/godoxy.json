@@ -1,0 +1,60 @@
+{
+  "slug": "godoxy",
+  "name": "GoDoxy",
+  "kind": "server",
+  "summary": "Reverse proxy with a web interface that finds Docker and Podman containers and creates routes from their labels. It can stop idle containers and start them again on traffic. Certificates are requested through DNS validation only.",
+  "website": "https://docs.godoxy.dev/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "yusing/godoxy"
+  },
+  "docs": "https://docs.godoxy.dev/docs/godoxy/getting-started/DNS-01-Providers",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [
+    "docker"
+  ],
+  "alternatives": [
+    "traefik",
+    "reproxy",
+    "zoraxy"
+  ],
+  "goodFor": "Several Docker containers published under one wildcard domain.",
+  "limits": "The http-01 challenge is not supported, so access to a supported DNS provider is required.",
+  "activityPath": "internal/autocert",
+  "sources": [
+    {
+      "url": "https://github.com/yusing/godoxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yusing/godoxy/blob/main/internal/autocert/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yusing/godoxy/blob/main/internal/autocert/config.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yusing/godoxy/blob/main/internal/autocert/provider.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yusing/godoxy/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

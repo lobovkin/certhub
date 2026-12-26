@@ -1,0 +1,63 @@
+{
+  "slug": "tlsproxy",
+  "name": "TLSPROXY",
+  "kind": "server",
+  "summary": "TLS termination proxy for web, mail, SSH and other TCP services that share one port. It adds single sign-on with OpenID Connect, SAML or passkeys, and can keep its cryptographic keys in a TPM.",
+  "website": "https://github.com/c2FmZQ/tlsproxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "c2FmZQ/tlsproxy"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/c2fmzq/tlsproxy"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "pomerium",
+    "jauth",
+    "caddy"
+  ],
+  "limits": "Certificates are requested only from Let's Encrypt.",
+  "sources": [
+    {
+      "url": "https://github.com/c2FmZQ/tlsproxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/c2FmZQ/tlsproxy/blob/main/proxy/proxy.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/c2FmZQ/tlsproxy/blob/main/proxy/config.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/c2FmZQ/tlsproxy/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/c2FmZQ/tlsproxy/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "corvus",
+  "name": "Corvus AWPG",
+  "kind": "server",
+  "summary": "Self-hosted reverse proxy with a web application firewall, managed in a web console and built on OpenResty. Certificates can be requested in the proxy host form, and existing Nginx Proxy Manager setups can be imported.",
+  "website": "https://corvusgateway.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "corvus-gateway/corvus"
+  },
+  "docs": "https://corvusgateway.org/docs/proxy/certificates/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/corvusgateway/gateway"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "zoraxy",
+    "gately",
+    "pingwaf"
+  ],
+  "goodFor": "Moving from Nginx Proxy Manager to a proxy that also filters attacks.",
+  "limits": "DNS validation works with twelve built-in DNS providers.",
+  "activityPath": "control/internal/acme",
+  "sources": [
+    {
+      "url": "https://github.com/corvus-gateway/corvus/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/corvus-gateway/corvus/blob/main/website/en/proxy/certificates.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/corvus-gateway/corvus/blob/main/control/internal/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://corvusgateway.org/docs/proxy/certificates/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

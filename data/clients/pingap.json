@@ -1,0 +1,62 @@
+{
+  "slug": "pingap",
+  "name": "Pingap",
+  "kind": "server",
+  "summary": "Reverse proxy based on Cloudflare's Pingora framework, configured through TOML files or an administration page included in the binary. With etcd as configuration storage, several instances share the certificates it issues.",
+  "website": "https://pingap.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "vicanso/pingap"
+  },
+  "docs": "https://pingap.io/crates/acme",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/vicanso/pingap"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "pingclair",
+    "caddy",
+    "rpxy"
+  ],
+  "limits": "The tls-alpn-01 challenge needs a build with the OpenSSL backend.",
+  "activityPath": "pingap-acme",
+  "sources": [
+    {
+      "url": "https://github.com/vicanso/pingap/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/vicanso/pingap/blob/main/pingap-acme/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pingap.io/crates/acme",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/vicanso/pingap/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

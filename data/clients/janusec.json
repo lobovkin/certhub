@@ -1,0 +1,55 @@
+{
+  "slug": "janusec",
+  "name": "JANUSEC Application Gateway",
+  "kind": "server",
+  "summary": "Application gateway with a web application firewall, sign-in through OAuth2 or LDAP, and web-based administration. An application can use an automatic ACME certificate instead of a certificate that the administrator uploads.",
+  "website": "https://janusec.github.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Janusec/janusec"
+  },
+  "docs": "https://janusec.github.io/documentation/certificate-management/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "corvus",
+    "pingwaf",
+    "pomerium"
+  ],
+  "limits": "Automatic certificates cover single hostnames; a wildcard certificate has to be uploaded.",
+  "sources": [
+    {
+      "url": "https://github.com/Janusec/janusec/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Janusec/janusec/blob/master/LICENSE-Community.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Janusec/janusec/blob/master/backend/certificate.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Janusec/janusec/blob/master/janusec.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://janusec.github.io/documentation/certificate-management/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

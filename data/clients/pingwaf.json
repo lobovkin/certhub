@@ -1,0 +1,53 @@
+{
+  "slug": "pingwaf",
+  "name": "PingWAF",
+  "kind": "server",
+  "summary": "Web application firewall built on the Pingap proxy, with one control server that manages many agents. Each agent requests and renews certificates for its sites and reports their status to the central dashboard.",
+  "website": "https://github.com/shuaiZend/PingWAF",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "shuaiZend/PingWAF"
+  },
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "corvus",
+    "janusec",
+    "pingap"
+  ],
+  "goodFor": "Managing several proxy servers from one place.",
+  "activityPath": "pingap-acme",
+  "sources": [
+    {
+      "url": "https://github.com/shuaiZend/PingWAF/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shuaiZend/PingWAF/blob/main/pingap-acme/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shuaiZend/PingWAF/blob/main/pingap-acme/src/lets_encrypt.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shuaiZend/PingWAF/releases/latest",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
