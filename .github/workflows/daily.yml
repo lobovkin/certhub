@@ -1,0 +1,73 @@
+name: daily
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Accept a large change of statuses
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: deploy
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: corepack enable && pnpm install --frozen-lockfile
+      - name: Collect activity
+        id: update
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          FLAG: ${{ inputs.confirm && '--confirm' || '' }}
+        run: |
+          code=0
+          node scripts/update.ts $FLAG || code=$?
+          if [ "$code" = 3 ]; then echo "blocked=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit "$code"
+      - name: Report alerts
+        if: hashFiles('update-report.md') != ''
+        run: .github/report-issue.sh "Daily update needs attention" update-report.md
+      - name: Check and build
+        if: steps.update.outputs.blocked != 'true'
+        env:
+          SITE_URL: https://certhub.io
+          INDEXABLE: 'true'
+          REPO_URL: ${{ vars.REPO_URL }}
+        run: pnpm check && pnpm build --save-lastmod
+      - name: Save data
+        if: steps.update.outputs.blocked != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -qm "data: daily update" && git pull -q --rebase && git push -q; }
+      - name: Deploy
+        if: steps.update.outputs.blocked != 'true'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=certhub --branch=main
+      - name: Check the content
+        if: steps.update.outputs.blocked != 'true'
+        run: |
+          if ! pnpm test:content > content.log 2>&1; then
+            { echo 'The content checks fail. The site was deployed anyway.'; echo; echo '```'; tail -n 60 content.log; echo '```'; } > content-report.md
+            .github/report-issue.sh "Content checks fail" content-report.md
+          fi
+      - name: Report a failed run
+        if: failure()
+        run: |
+          echo "The daily update failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > failed.md
+          .github/report-issue.sh "Daily update failed" failed.md

@@ -1,0 +1,25 @@
+name: Correct a fact
+description: Something on a page is wrong or out of date
+title: 'Correction: '
+labels: [correction]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: 'https://certhub.io/clients/'
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: 'What is wrong, and what is right?'
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: A link that confirms it
+      placeholder: 'https://'
+    validations:
+      required: true

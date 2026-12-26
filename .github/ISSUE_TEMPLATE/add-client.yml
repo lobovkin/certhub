@@ -1,0 +1,25 @@
+name: Add a project
+description: An ACME client, library, server or plugin that is missing
+title: 'Add: '
+labels: [new project]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Website or repository
+      placeholder: 'https://'
+    validations:
+      required: true
+  - type: textarea
+    id: acme
+    attributes:
+      label: Where do its documents or code show that it gets certificates over ACME?
+      description: A link is enough.
+    validations:
+      required: true
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Your connection
+      options:
+        - label: I work on this project
