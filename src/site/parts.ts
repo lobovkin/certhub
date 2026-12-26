@@ -41,6 +41,11 @@ export const isMaintained = (r: Row) => r.info.status !== 'inactive'
 /** Stars belong to the whole repository, so they say nothing about an ACME part inside it. */
 export const stars = (r: Row) => (r.entry.activityPath ? null : r.activity?.stars ?? null)
 
+/** Projects without a count come last, by name. */
+export function byStars(a: Row, b: Row): number {
+  return (stars(b) ?? -1) - (stars(a) ?? -1) || byName(a, b)
+}
+
 /** A topic page is published while it lists at least this many maintained projects. */
 const MIN_TOPIC_PROJECTS = 3
 export function topicRows(t: Topic, all: Row[]): Row[] {

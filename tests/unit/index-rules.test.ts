@@ -61,6 +61,10 @@ describe('updateLastmod', () => {
     const page = (stars: number) => { const r = row({}, { stars }); return [clientPage(r, [r], config), homePage([r], config)] }
     expect(updateLastmod(updateLastmod({}, page(10), '2026-12-24'), page(11), '2026-12-25')['/']!.lastmod).toBe('2026-12-24')
   })
+  test('two projects changing places by stars is not new content', () => {
+    const page = (a: number, b: number) => [homePage([row({ slug: 'a', name: 'A' }, { stars: a }), row({ slug: 'b', name: 'B' }, { stars: b })], config)]
+    expect(updateLastmod(updateLastmod({}, page(1, 2), '2026-12-24'), page(3, 2), '2026-12-25')['/']!.lastmod).toBe('2026-12-24')
+  })
   test('forgets pages that no longer exist', () => {
     expect(Object.keys(updateLastmod(first, [], '2026-12-25'))).toEqual([])
   })

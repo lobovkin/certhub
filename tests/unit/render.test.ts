@@ -117,8 +117,13 @@ describe('home page', () => {
     row({ slug: 'zed', name: 'zed' }), row({ slug: 'alpha', name: 'Alpha' }), row({ slug: 'beta', name: 'beta', kind: 'server' }, { lastHumanCommit: '2025-03-05' }),
     row({ slug: 'lib', name: 'Somelib', kind: 'library' }), row({ slug: 'old', name: 'Oldie' }, { archived: true }),
   ]
-  test('lists maintained projects by name, without libraries and inactive ones', () => {
-    expect([...home(rows).matchAll(/<tr [^>]*data-name="([^"]*)"/g)].map(m => m[1])).toEqual(['alpha', 'beta', 'zed'])
+  const names = (list: Row[]) => [...home(list).matchAll(/<tr [^>]*data-name="([^"]*)"/g)].map(m => m[1])
+  test('lists maintained projects without libraries and inactive ones, equal stars by name', () => {
+    expect(names(rows)).toEqual(['alpha', 'beta', 'zed'])
+  })
+  test('starts with the most stars and ends with projects without a count', () => {
+    const list = [['none', null], ['zero', 0], ['few', 9], ['many', 1200]] as const
+    expect(names(list.map(([name, stars]) => row({ slug: name, name }, { stars })))).toEqual(['many', 'few', 'zero', 'none'])
   })
   test('states how many projects there are and when they were checked', () => {
     expect(text(home(rows))).toMatch(/3 projects.*checked 24 Dec 2026/i)

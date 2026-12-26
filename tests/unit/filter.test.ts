@@ -1,16 +1,17 @@
 import { describe, expect, test } from 'vitest'
 import { matches, parseState, toSearch, type FilterState } from '../../src/client/filter-state.ts'
 
-const empty: FilterState = { q: '', platform: '', kind: '', language: '', challenge: '', sort: 'name' }
+const empty: FilterState = { q: '', platform: '', kind: '', language: '', challenge: '', sort: 'stars' }
 
 describe('filter state in the address', () => {
   test('survives a round trip', () => {
-    const state: FilterState = { q: 'dns & <x>', platform: 'Windows', kind: 'server', language: 'C++', challenge: 'dns-01', sort: 'stars' }
+    const state: FilterState = { q: 'dns & <x>', platform: 'Windows', kind: 'server', language: 'C++', challenge: 'dns-01', sort: 'name' }
     expect(parseState(toSearch(state))).toEqual(state)
   })
   test('leaves empty fields and the default order out', () => {
     expect(toSearch(empty)).toBe('')
     expect(toSearch({ ...empty, kind: 'client' })).toBe('?kind=client')
+    expect(toSearch({ ...empty, sort: 'name' })).toBe('?sort=name')
   })
   test('falls back to the default for an unknown order', () => {
     expect(parseState('?sort=evil')).toEqual(empty)

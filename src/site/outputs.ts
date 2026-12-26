@@ -7,13 +7,15 @@ import { SITE_NAME, type Page, type Row, type SiteConfig } from './layout.ts'
 
 export type Lastmod = Record<string, { hash: string; lastmod: string }>
 
-/** The activity scale and anything marked data-volatile change without news for the reader. */
+/** The activity scale, anything marked data-volatile and the order by stars change without news for the reader. */
 function fingerprint(p: Page): string {
   const stable = p.body.value
     .replace(/<svg class="scale"[^]*?<\/svg>/g, '')
     .replace(/<(\w+) data-volatile>[^]*?<\/\1>/g, '')
     .replace(/ data-stars="\d*"/g, '')
-  return createHash('sha256').update(p.title + '\n' + stable).digest('hex').slice(0, 16)
+  const row = /<tr[ >][^]*?<\/tr>/g
+  const rows = (stable.match(row) ?? []).sort()
+  return createHash('sha256').update([p.title, stable.replace(row, ''), ...rows].join('\n')).digest('hex').slice(0, 16)
 }
 
 export function updateLastmod(prev: Lastmod, pages: Page[], today: string): Lastmod {

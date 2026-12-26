@@ -50,6 +50,18 @@ test('an unknown value in the address does not empty the list', async ({ page })
   expect(await visible(page).count()).toBeGreaterThan(10)
 })
 
+test('starts with the most stars and can be sorted by name', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByLabel('Sort by')).toHaveValue('stars')
+  const read = (name: string) => visible(page).evaluateAll((rows, key) => rows.map(r => r.getAttribute(key) ?? ''), name)
+  const stars = (await read('data-stars')).map(s => Number(s || -1))
+  expect(stars).toEqual([...stars].sort((a, b) => b - a))
+  await page.getByLabel('Sort by').selectOption('name')
+  await expect(page).toHaveURL(/\?sort=name$/)
+  const names = await read('data-name')
+  expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, 'en')))
+})
+
 test('sorts by last activity, newest first', async ({ page }) => {
   await page.goto('/')
   await page.getByLabel('Sort by').selectOption('activity')

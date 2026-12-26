@@ -1,5 +1,5 @@
 /** Search, filters and sorting for the list on the home page. The address holds the state. */
-import { FIELDS, matches, parseState, toSearch, type FilterState, type RowFacts } from './filter-state.ts'
+import { DEFAULT_SORT, FIELDS, matches, parseState, toSearch, type FilterState, type RowFacts } from './filter-state.ts'
 
 const form = document.querySelector<HTMLFormElement>('.filters')
 const body = document.querySelector<HTMLTableSectionElement>('.catalog tbody')
@@ -10,18 +10,19 @@ if (form && body) {
   const clear = form.querySelector<HTMLButtonElement>('button')!
 
   const rows = [...body.rows].map(element => {
-    const { platform = '', kind = '', language = '', challenge = '', activity = '', stars = '' } = element.dataset
+    const { platform = '', kind = '', language = '', challenge = '', activity = '', name = '' } = element.dataset
     const facts: RowFacts = {
       text: `${element.cells[0]!.textContent} ${platform} ${language}`.toLowerCase(),
       platform: platform.split('|'), kind, language, challenge: challenge.split('|'),
     }
-    return { element, facts, activity, stars: Number(stars || -1) }
+    return { element, facts, activity, name }
   })
 
+  const byName = [...rows].sort((a, b) => a.name.localeCompare(b.name, 'en'))
   const order = {
-    name: rows,
-    activity: [...rows].sort((a, b) => (a.activity === b.activity ? 0 : a.activity < b.activity ? 1 : -1)),
-    stars: [...rows].sort((a, b) => b.stars - a.stars),
+    stars: rows,
+    name: byName,
+    activity: [...byName].sort((a, b) => (a.activity === b.activity ? 0 : a.activity < b.activity ? 1 : -1)),
   }
 
   const readForm = (): FilterState => ({
@@ -37,7 +38,7 @@ if (form && body) {
       if (visible) left++
       body.append(row.element)
     }
-    const filtered = toSearch({ ...s, sort: 'name' }) !== ''
+    const filtered = toSearch({ ...s, sort: DEFAULT_SORT }) !== ''
     count.textContent = !filtered ? '' : left === 0 ? 'No projects match' : `${left} project${left === 1 ? '' : 's'}`
     clear.hidden = !filtered
   }
