@@ -32,6 +32,11 @@
     "lua-resty-acme"
   ],
   "limits": "The README marks the repository as unsupported and recommends the native nginx module.",
+  "override": {
+    "status": "inactive",
+    "reason": "the README says that work on the project has stopped and points to the native nginx module",
+    "date": "2026-12-26"
+  },
   "sources": [
     {
       "url": "https://github.com/nginx/njs-acme/blob/main/README.md",

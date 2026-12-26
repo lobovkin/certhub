@@ -33,6 +33,11 @@
   ],
   "wraps": "dehydrated",
   "limits": "The README states that the project is abandoned, and the latest release is from 2019.",
+  "override": {
+    "status": "inactive",
+    "reason": "the README says that the project is abandoned",
+    "date": "2026-12-26"
+  },
   "sources": [
     {
       "url": "https://github.com/auto-ssl/lua-resty-auto-ssl/blob/master/README.md",

@@ -23,6 +23,7 @@ export function methodologyPage(c: SiteConfig): Page {
 <div><dt>Quiet</dt><dd>the last one was 12 to 24 months ago; the list says “no updates since” and the date</dd></div>
 <div><dt>No longer maintained</dt><dd>nothing for more than 24 months, or the repository is archived; the project moves to <a href="/inactive/">a separate list</a></dd></div>
 </dl>
+<p>If the authors themselves say that they have stopped, we believe them, even when a small commit appears later. The project page then gives the reason.</p>
 <p>Small finished tools may need few changes, so a quiet project is not a broken one. The date tells you when somebody last touched it, not how good it is.</p>
 </section>
 <section>
