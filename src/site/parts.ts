@@ -1,7 +1,7 @@
 /** Pieces shared by several pages: dates, status wording and the 24-month activity scale. */
 import { ACTIVE_MONTHS, QUIET_MONTHS } from '../activity/status.ts'
 import { monthsBefore } from '../shared/dates.ts'
-import type { Challenge, Kind, Tri } from '../shared/types.ts'
+import type { Challenge, Kind, Topic, Tri } from '../shared/types.ts'
 import { html, type Html } from './html.ts'
 import type { Row } from './layout.ts'
 
@@ -37,6 +37,13 @@ export function byName(a: Row, b: Row): number {
 }
 
 export const isMaintained = (r: Row) => r.info.status !== 'inactive'
+
+/** A topic page is published while it lists at least this many maintained projects. */
+const MIN_TOPIC_PROJECTS = 3
+export function topicRows(t: Topic, all: Row[]): Row[] {
+  return all.filter(r => r.entry.topics.includes(t.slug) && isMaintained(r))
+}
+export const isPublished = (t: Topic, all: Row[]) => topicRows(t, all).length >= MIN_TOPIC_PROJECTS
 
 /** Where a date falls on the scale: 0 is 24 months ago, 100 is today. */
 export function position(date: string, today: string): number {

@@ -1,21 +1,43 @@
 import type { StatusInfo } from '../activity/status.ts'
 import type { Activity, Entry } from '../shared/types.ts'
-import { html, type Html } from './html.ts'
+import { Html, html } from './html.ts'
 
 export interface Row { entry: Entry; info: StatusInfo; activity?: Activity }
-export interface SiteConfig { siteUrl: string; indexable: boolean; today: string }
+export interface SiteConfig {
+  siteUrl: string
+  indexable: boolean
+  today: string
+  /** The public repository, once there is one: corrections go there. */
+  repoUrl?: string
+}
+export interface Crumb { name: string; path: string }
 export interface Page {
-  /** Starts and ends with a slash. */
+  /** Starts and ends with a slash; only the 404 page is a file. */
   path: string
   title: string
   description: string
   index: boolean
+  /** The way here from a main page, this page included. */
+  crumbs?: Crumb[]
   body: Html
 }
 
 export const SITE_NAME = 'CertHub'
 
 const NAV = [['/', 'Clients'], ['/libraries/', 'Libraries'], ['/certificate-authorities/', 'Certificate authorities'], ['/methodology/', 'Methodology']] as const
+
+function breadcrumbs(crumbs: Crumb[], c: SiteConfig): Html {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, item: c.siteUrl + x.path })),
+  }
+  // Inside a script element only "<" could end the data early.
+  const json = new Html(JSON.stringify(data).replaceAll('<', '\\u003c'))
+  return html`<nav class="crumbs" aria-label="Breadcrumb">${crumbs.slice(0, -1).map(x => html`<a href="${x.path}">${x.name}</a> / `)}<span aria-current="page">${crumbs.at(-1)!.name}</span></nav>
+<script type="application/ld+json">${json}</script>
+`
+}
 
 export function renderPage(p: Page, c: SiteConfig): string {
   const url = c.siteUrl + p.path
@@ -41,7 +63,7 @@ ${p.index && c.indexable ? null : html`<meta name="robots" content="noindex">`}
 <nav aria-label="Main">${NAV.map(([href, label]) => html`<a href="${href}"${p.path === href ? html` aria-current="page"` : null}>${label}</a>`)}</nav>
 </header>
 <main id="main">
-${p.body}
+${p.crumbs ? breadcrumbs(p.crumbs, c) : null}${p.body}
 </main>
 <footer class="site-footer">
 <a href="/about/">About</a>

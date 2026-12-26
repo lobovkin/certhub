@@ -92,7 +92,7 @@ describe('home page', () => {
     expect([...home(rows).matchAll(/<tr [^>]*data-name="([^"]*)"/g)].map(m => m[1])).toEqual(['alpha', 'beta', 'zed'])
   })
   test('states how many projects there are and when they were checked', () => {
-    expect(text(home(rows))).toMatch(/3 projects.*checked 25 Dec 2026/i)
+    expect(text(home(rows))).toMatch(/3 projects.*checked 24 Dec 2026/i)
   })
   test('has a plain heading and says in the title that the list is checked', () => {
     expect(home(rows)).toContain('<h1>ACME clients</h1>')

@@ -1,3 +1,4 @@
+import type { Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
 import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time, tri } from '../parts.ts'
@@ -33,24 +34,34 @@ ${info.status === 'inactive' ? null : html`${scale(marks, c.today)}<p class="axi
 ${a ? html`<div class="commit"><dt>Last commit</dt><dd>${commit ? time(commit) : tri(null)}</dd></div>
 <div class="release"><dt>Last release</dt><dd>${release ? time(release) : 'no release entries in the repository'}</dd></div>` : null}
 ${manual ? html`<div class="commit"><dt>Last update</dt><dd>${time(manual.lastActivity)}, <a href="${manual.evidence}">evidence</a></dd></div>` : null}
-<div><dt>Checked</dt><dd>${time(info.checkedAt)}${info.needsRecheck ? html` <span class="recheck">needs recheck</span>` : null}</dd></div>
+<div><dt>Checked</dt><dd><span data-volatile>${time(info.checkedAt)}</span>${info.needsRecheck ? html` <span class="recheck">needs recheck</span>` : null}</dd></div>
 </dl>
 ${(e.kind === 'server' || e.kind === 'plugin') && !e.activityPath && a ? html`<p class="scope">These dates cover the whole product, not only its ACME part.</p>` : null}
 </section>`
 }
 
-export function clientPage(r: Row, all: Row[], c: SiteConfig): Page {
+const MIN_SUMMARY = 80
+
+/** Search engines get a page only when it says something of its own. */
+export function isIndexable(r: Row, all: Row[]): boolean {
+  const { entry: e, info } = r
+  const complete = e.summary.length >= MIN_SUMMARY && e.platforms.length > 0 && e.challenges !== null
+  return complete && (info.status !== 'inactive' || all.some(x => e.alternatives.includes(x.entry.slug) && isMaintained(x)))
+}
+
+export function clientPage(r: Row, all: Row[], c: SiteConfig, topics: Topic[] = []): Page {
   const e = r.entry
   const source = repoUrl(r)
   const similar = all.filter(x => e.alternatives.includes(x.entry.slug) && isMaintained(x)).sort(byName)
+  const listed = topics.filter(t => e.topics.includes(t.slug))
   const fact = (term: string, value: Html) => html`<div><dt>${term}</dt><dd>${value}</dd></div>`
   return {
     path: `/clients/${e.slug}/`,
     title: `${e.name}: ACME ${e.kind === 'client' ? 'client' : KIND_LABELS[e.kind].toLowerCase()}, status and features | ${SITE_NAME}`,
     description: e.summary,
-    index: true,
-    body: html`<nav class="crumbs" aria-label="Breadcrumb"><a href="${e.kind === 'library' ? '/libraries/' : '/'}">${e.kind === 'library' ? 'Libraries' : 'Clients'}</a></nav>
-<div class="lead">
+    index: isIndexable(r, all),
+    crumbs: [e.kind === 'library' ? { name: 'Libraries', path: '/libraries/' } : { name: 'Clients', path: '/' }, { name: e.name, path: `/clients/${e.slug}/` }],
+    body: html`<div class="lead">
 <h1>${e.name}</h1>${ourLabel(r)}
 <p class="summary">${e.summary}</p>
 <p class="links"><a class="button" href="${e.website}">Website</a>${source && source !== e.website ? html`<a href="${source}">Source code</a>` : null}${e.docs && e.docs !== e.website ? html`<a href="${e.docs}">Documentation</a>` : null}${e.packages?.map(p => html`<a href="${p.url}">${p.label}</a>`)}</p>
@@ -68,11 +79,12 @@ ${fact('Renewal information (ARI)', tri(e.features.ari))}
 ${fact('Written in', orUnknown(e.language))}
 ${fact('Licence', orUnknown(e.license))}
 ${e.wraps ? fact('ACME client inside', html`${e.wraps}`) : null}
-${r.activity?.stars != null ? fact('Stars', html`${r.activity.stars.toLocaleString('en')}`) : null}
+${r.activity?.stars != null ? fact('Stars', html`<span data-volatile>${r.activity.stars.toLocaleString('en')}</span>`) : null}
 </dl>
 ${e.goodFor ? html`<p><strong>Good for:</strong> ${e.goodFor}</p>` : null}
 ${e.limits ? html`<p><strong>Limits:</strong> ${e.limits}</p>` : null}
 </section>
+${listed.length ? html`<p>Listed under ${listed.map((t, i) => html`${i ? ', ' : null}<a href="/for/${t.slug}/">${t.title}</a>`)}.</p>` : null}
 ${similar.length ? html`<section>
 <h2>${r.info.status === 'inactive' ? 'Maintained alternatives' : 'Similar projects'}</h2>
 <ul class="similar">${similar.map(x => html`<li><a href="/clients/${x.entry.slug}/">${x.entry.name}</a><span>${x.entry.summary}</span></li>`)}</ul>

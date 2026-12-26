@@ -12,7 +12,7 @@
     "test": "vitest run",
     "build": "node scripts/build.ts",
     "update": "node scripts/update.ts",
-    "check": "eslint . && tsc --noEmit && vitest run && node scripts/build.ts"
+    "check": "eslint . && tsc --noEmit && vitest run && node scripts/build.ts && node scripts/check-links.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

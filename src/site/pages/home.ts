@@ -1,17 +1,17 @@
-import { KINDS, CHALLENGES } from '../../shared/types.ts'
+import { KINDS, CHALLENGES, type Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byName, CHALLENGE_LABELS, challenges, day, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time } from '../parts.ts'
+import { byName, CHALLENGE_LABELS, challenges, day, isMaintained, isPublished, KIND_LABELS, orUnknown, ourLabel, scale, time } from '../parts.ts'
 
 /** The catalogue table; topic and library pages reuse it. */
-export function table(rows: Row[], c: SiteConfig, caption: string): Html {
+export function table(rows: Row[], c: SiteConfig, caption: string, groups?: readonly (readonly [string, Row[]])[]): Html {
   return html`<table class="catalog">
 <caption class="visually-hidden">${caption}</caption>
 <thead><tr>
 <th scope="col">Project</th><th scope="col">Runs on</th><th scope="col">Validation</th>
 <th scope="col" class="activity-head">Last activity<span class="axis" aria-hidden="true"><span>24 months ago</span><span>12</span><span>today</span></span></th>
 </tr></thead>
-<tbody>${[...rows].sort(byName).map(r => tableRow(r, c))}</tbody>
+${(groups ?? [[null, rows] as const]).map(([name, members]) => html`<tbody>${name ? html`<tr class="group"><th scope="rowgroup" colspan="4">${name}</th></tr>` : null}${[...members].sort(byName).map(r => tableRow(r, c))}</tbody>`)}
 </table>`
 }
 
@@ -45,18 +45,29 @@ ${select('challenge', 'Validation', CHALLENGES.map(x => [x, CHALLENGE_LABELS[x]]
 </form>`
 }
 
-export function homePage(all: Row[], c: SiteConfig): Page {
+/** The day of the newest check, not of the build: a failed run must not look like a fresh one. */
+function lastCheck(rows: Row[], c: SiteConfig): string {
+  return rows.map(r => r.activity?.checkedAt ?? '').sort().at(-1) || c.today
+}
+
+export function homePage(all: Row[], c: SiteConfig, topics: Topic[] = []): Page {
   const rows = all.filter(r => isMaintained(r) && r.entry.kind !== 'library')
+  const checked = lastCheck(rows, c)
+  const published = topics.filter(t => isPublished(t, all))
   return {
     path: '/',
     title: `ACME client list, checked daily | ${SITE_NAME}`,
-    description: `${rows.length} ACME clients, servers and plugins with a commit or a release in the last 24 months, checked every day. Last check: ${day(c.today)}.`,
+    description: `${rows.length} ACME clients, servers and plugins with a commit or a release in the last 24 months, checked every day. Last check: ${day(checked)}.`,
     index: true,
     body: html`<div class="intro">
 <h1>ACME clients</h1>
-<p>${rows.length} projects, checked ${time(c.today)}. A project stays on this list while it has had a commit or a release in the last 24 months. <a href="/methodology/">How we check</a></p>
+<p>${rows.length} projects, checked <span data-volatile>${time(checked)}</span>. A project stays on this list while it has had a commit or a release in the last 24 months. <a href="/methodology/">How we check</a></p>
 </div>
 ${filters(rows)}
-${table(rows, c, 'Maintained ACME clients')}`,
+${table(rows, c, 'Maintained ACME clients')}
+${published.length ? html`<section>
+<h2>Clients for one system</h2>
+<ul class="topics">${published.map(t => html`<li><a href="/for/${t.slug}/">${t.title}</a></li>`)}</ul>
+</section>` : null}`,
   }
 }

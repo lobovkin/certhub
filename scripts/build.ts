@@ -1,35 +1,60 @@
-/** Static build into dist/. SITE_URL, INDEXABLE and BUILD_DATE come from the environment. */
-import { copyFileSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
+/**
+ * Static build into dist/: node scripts/build.ts [--save-lastmod]
+ * SITE_URL, INDEXABLE, BUILD_DATE and REPO_URL come from the environment.
+ * --save-lastmod keeps the page dates in data/lastmod.json; only the daily job uses it.
+ */
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { build } from 'esbuild'
 import { statusOf } from '../src/activity/status.ts'
+import type { CatalogEvent } from '../src/activity/update.ts'
 import { loadDataset } from '../src/data/load.ts'
+import { loadConfig } from '../src/shared/config.ts'
+import type { Dataset } from '../src/shared/types.ts'
 import { renderPage, type Page, type Row, type SiteConfig } from '../src/site/layout.ts'
+import { clientsJson, feed, headersFile, robots, sitemap, updateLastmod, type Lastmod } from '../src/site/outputs.ts'
+import { aboutPage } from '../src/site/pages/about.ts'
+import { authoritiesPage } from '../src/site/pages/authorities.ts'
 import { clientPage } from '../src/site/pages/client.ts'
 import { homePage } from '../src/site/pages/home.ts'
+import { inactivePage } from '../src/site/pages/inactive.ts'
+import { librariesPage } from '../src/site/pages/libraries.ts'
+import { methodologyPage } from '../src/site/pages/methodology.ts'
+import { notFoundPage } from '../src/site/pages/not-found.ts'
+import { topicPage } from '../src/site/pages/topic.ts'
 
 const FONT = '@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2'
 
-export async function buildSite(out: string, c: SiteConfig): Promise<Page[]> {
-  const d = loadDataset()
+interface History { events: CatalogEvent[]; lastmod: Lastmod }
+
+export async function buildSite(out: string, c: SiteConfig, d: Dataset, past: History = { events: [], lastmod: {} }): Promise<{ pages: Page[]; lastmod: Lastmod }> {
   const rows: Row[] = d.entries.map(entry => ({ entry, activity: d.activity[entry.slug], info: statusOf(entry, d.activity[entry.slug], c.today) }))
-  const pages = [homePage(rows, c), ...rows.map(r => clientPage(r, rows, c))]
+  const pages = [
+    homePage(rows, c, d.topics), librariesPage(rows, c), authoritiesPage(d.authorities), inactivePage(rows, d.listedInactive), methodologyPage(c), aboutPage(c),
+    ...d.topics.map(t => topicPage(t, rows, c)), ...rows.map(r => clientPage(r, rows, c, d.topics)),
+  ]
+  const lastmod = updateLastmod(past.lastmod, pages, c.today)
 
   rmSync(out, { recursive: true, force: true })
   mkdirSync(join(out, 'assets'), { recursive: true })
-  for (const page of pages) {
-    const file = join(out, page.path, 'index.html')
+  for (const page of [...pages, notFoundPage]) {
+    const file = join(out, page.path.endsWith('/') ? page.path + 'index.html' : page.path)
     mkdirSync(dirname(file), { recursive: true })
     writeFileSync(file, renderPage(page, c))
   }
+  const files = { 'clients.json': clientsJson(rows, c), 'feed.xml': feed(past.events, d.entries, c), 'robots.txt': robots(c), _headers: headersFile(c), ...(c.indexable ? { 'sitemap.xml': sitemap(pages, lastmod, c) } : {}) }
+  for (const [name, text] of Object.entries(files)) writeFileSync(join(out, name), text)
   await build({ entryPoints: ['src/site/styles.css'], outfile: join(out, 'assets/styles.css'), bundle: true, minify: true, external: ['/assets/*'], logLevel: 'warning' })
   copyFileSync(fileURLToPath(import.meta.resolve(FONT)), join(out, 'assets/archivo.woff2'))
-  return pages
+  return { pages, lastmod }
 }
 
 if (import.meta.main) {
-  const today = process.env.BUILD_DATE ?? new Date().toISOString().slice(0, 10)
-  const pages = await buildSite('dist', { siteUrl: process.env.SITE_URL ?? 'http://localhost:8080', indexable: process.env.INDEXABLE === 'true', today })
+  const LASTMOD = 'data/lastmod.json'
+  const read = (file: string, empty: unknown) => existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) as unknown : empty
+  const past: History = { events: read('data/events.json', []) as CatalogEvent[], lastmod: read(LASTMOD, {}) as Lastmod }
+  const { pages, lastmod } = await buildSite('dist', loadConfig(process.env), loadDataset(), past)
+  if (process.argv.includes('--save-lastmod')) writeFileSync(LASTMOD, JSON.stringify(lastmod, null, 1) + '\n')
   console.log(`Built ${pages.length} pages in dist/`)
 }
