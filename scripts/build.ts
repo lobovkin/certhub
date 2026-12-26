@@ -26,10 +26,16 @@ import { topicPage } from '../src/site/pages/topic.ts'
 
 const FONT = '@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2'
 
+/** A pull request may add projects the daily job has not read yet; more than this means that activity.json is damaged. */
+const MAX_UNREAD = 10
+
 interface History { events: CatalogEvent[]; lastmod: Lastmod }
 
 export async function buildSite(out: string, c: SiteConfig, d: Dataset, past: History = { events: [], lastmod: {} }): Promise<{ pages: Page[]; lastmod: Lastmod }> {
-  const rows: Row[] = d.entries.map(entry => ({ entry, activity: d.activity[entry.slug], info: statusOf(entry, d.activity[entry.slug], c.today) }))
+  const unread = d.entries.filter(e => !d.activity[e.slug] && !e.manual && !e.override)
+  if (unread.length > MAX_UNREAD) throw new Error(`${unread.length} projects have no activity data, run the update first`)
+  if (unread.length) console.warn(`Left out until the next update: ${unread.map(e => e.slug).join(', ')}`)
+  const rows: Row[] = d.entries.filter(e => !unread.includes(e)).map(entry => ({ entry, activity: d.activity[entry.slug], info: statusOf(entry, d.activity[entry.slug], c.today) }))
   const pages = [
     homePage(rows, c, d.topics), librariesPage(rows, c), authoritiesPage(d.authorities), inactivePage(rows, d.listedInactive), methodologyPage(c), aboutPage(c),
     ...d.topics.map(t => topicPage(t, rows, c)), ...rows.map(r => clientPage(r, rows, c, d.topics)),

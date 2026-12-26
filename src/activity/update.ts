@@ -56,6 +56,11 @@ function merge(e: Entry, before: Activity | undefined, answer: Collected | undef
   if (answer === undefined) return before
   if (answer.kind === 'ok') {
     if (answer.data.movedTo) alerts.push(`${e.slug}: the repository moved to ${answer.data.movedTo}, update repo.path`)
+    const known = before?.lastHumanCommit
+    if (known && answer.data.lastHumanCommit === null) {
+      alerts.push(`${e.slug}: no commit by a person among the latest ones, kept the date ${known}`)
+      return { ...answer.data, lastHumanCommit: known, checkedAt: today, notFoundStreak: 0 }
+    }
     return { ...answer.data, checkedAt: today, notFoundStreak: 0 }
   }
   const reason = answer.kind === 'error' ? answer.message : 'HTTP 404'

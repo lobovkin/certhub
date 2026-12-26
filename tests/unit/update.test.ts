@@ -22,6 +22,11 @@ describe('applyUpdate: records', () => {
     const r = run([{ slug: 'a', before: { notFoundStreak: 2 }, got: ok({ movedTo: 'new/a' }) }])
     expect(r.activity.a).toEqual({ archived: false, lastHumanCommit: '2026-12-20', lastRelease: null, stars: 11, movedTo: 'new/a', checkedAt: today, notFoundStreak: 0 })
   })
+  test('an answer without any commit by a person keeps the known date and raises an alert', () => {
+    const r = run([{ slug: 'a', before: { lastHumanCommit: '2026-11-03' }, got: ok({ lastHumanCommit: null }) }])
+    expect(r.activity.a).toMatchObject({ lastHumanCommit: '2026-11-03', checkedAt: today })
+    expect(r.alerts.join()).toMatch(/a\b.*2026-11-03/)
+  })
   test('an error keeps the previous record untouched', () => {
     const before = activity({ notFoundStreak: 1, checkedAt: '2026-12-10' })
     const r = run([{ slug: 'a', before, got: { kind: 'error', message: 'HTTP 502' } }, ...fleet(3, 0)])

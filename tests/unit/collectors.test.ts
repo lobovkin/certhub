@@ -98,6 +98,12 @@ describe('collectGithub', () => {
     expect(f.requests[0]).toContain('modules/md')
     expect(got.get('demo')).toMatchObject({ kind: 'error', message: expect.stringMatching(/modules\/md/) })
   })
+  test('an ACME path that no longer exists is an error, although its history does', async () => {
+    const old = [commit('2025-06-01T00:00:00Z', 'ann')]
+    const e = entry({ activityPath: 'modules/md' })
+    expect((await run({ data: { r0: repo(old, { code: null }) } }, [e])).get('demo')).toMatchObject({ kind: 'error', message: expect.stringMatching(/modules\/md/) })
+    expect((await run({ data: { r0: repo(old, { code: { __typename: 'Tree' } }) } }, [e])).get('demo')).toMatchObject({ kind: 'ok' })
+  })
   test('asks for at most 20 repositories at a time', async () => {
     const f = forge([[/graphql/, () => json({ data: {} })]])
     const got = await collectGithub(Array.from({ length: 45 }, (_, i) => entry({ slug: `p${i}` })), [], 'token', f.fetch)
@@ -130,6 +136,23 @@ describe('collectGitlab', () => {
     const f = forge([[/commits/, () => json({}, 404)], [/releases/, () => json([])], [/projects/, () => json(project)]])
     expect(await collectGitlab(e, [], f.fetch)).toMatchObject({ kind: 'error' })
   })
+  test.each([
+    ['a directory', 200, 404, 'ok'],
+    ['a file', 404, 200, 'ok'],
+    ['gone', 404, 404, 'error'],
+  ])('an ACME path that is %s', async (_name, tree, file, kind) => {
+    const f = forge([
+      [/repository\/tree\?.*path=lib%2Facme/, () => json([], tree)],
+      [/repository\/files\/lib%2Facme/, () => json({}, file)],
+      [/commits.*path=lib%2Facme/, () => json([{ committed_date: '2026-01-02T00:00:00Z', author_name: 'Ann' }])],
+      [/releases/, () => json([])], [/projects/, () => json(project)],
+    ])
+    expect(await collectGitlab({ ...e, activityPath: 'lib/acme' }, [], f.fetch)).toMatchObject({ kind })
+  })
+  test('a path without commits is an error', async () => {
+    const f = forge([[/tree|commits|releases/, () => json([])], [/projects/, () => json(project)]])
+    expect(await collectGitlab({ ...e, activityPath: 'lib/acme' }, [], f.fetch)).toMatchObject({ kind: 'error' })
+  })
 })
 
 describe('collectGitea', () => {
@@ -148,5 +171,13 @@ describe('collectGitea', () => {
   test('404 is not-found, 500 is an error', async () => {
     expect(await collectGitea(e, [], forge([[/./, () => json({}, 404)]]).fetch)).toEqual({ kind: 'not-found' })
     expect(await collectGitea(e, [], forge([[/./, () => json({}, 500)]]).fetch)).toMatchObject({ kind: 'error' })
+  })
+  test('an ACME path that no longer exists is an error', async () => {
+    const commits = [{ commit: { author: { name: 'Ann' }, committer: { date: '2026-12-22T12:24:43Z' } }, author: null }]
+    const answer = (code: number) => forge([
+      [/\/contents\/lib\/acme/, () => json({}, code)], [/\/commits/, () => json(commits)], [/\/releases/, () => json([])], [/repos/, () => json({ full_name: 'small/demo', archived: false })],
+    ]).fetch
+    expect(await collectGitea({ ...e, activityPath: 'lib/acme' }, [], answer(404))).toMatchObject({ kind: 'error', message: expect.stringMatching(/lib\/acme/) })
+    expect(await collectGitea({ ...e, activityPath: 'lib/acme' }, [], answer(200))).toMatchObject({ kind: 'ok' })
   })
 })

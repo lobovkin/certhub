@@ -9,6 +9,7 @@
     "origin": "https://github.com",
     "path": "ansible-collections/community.crypto"
   },
+  "activityPath": "plugins/module_utils/_acme",
   "docs": "https://docs.ansible.com/ansible/latest/collections/community/crypto/acme_certificate_module.html",
   "platforms": [
     "Ansible"

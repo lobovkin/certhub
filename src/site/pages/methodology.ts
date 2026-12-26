@@ -29,7 +29,7 @@ export function methodologyPage(c: SiteConfig): Page {
 <section>
 <h2>How the dates are collected</h2>
 <p>A program asks GitHub, GitLab and Gitea-based forges for the latest commit on the main branch and the latest release. Commits made by bots do not count, because automatic dependency updates continue long after people have left. Releases always count, unless a project publishes them automatically.</p>
-<p>For a large product we look only at commits to its ACME code where that code has its own directory. Otherwise the project page says that the dates cover the whole product.</p>
+<p>For a large product we look only at commits to its ACME code where that code has its own directory. A release of the product still counts, because it ships that code. The project page says which date covers what.</p>
 <p>Projects without such a repository, for example commercial ones, are checked by a person. After six months without a new check their page shows “needs recheck”. If a source does not answer, the page keeps the old date and says when it was checked.</p>
 </section>
 <section>

@@ -5,7 +5,7 @@ export function aboutPage(c: SiteConfig): Page {
   return {
     path: '/about/',
     title: `About ${SITE_NAME}`,
-    description: `Who runs ${SITE_NAME}, how the site is paid for, how to reuse its data, and what happened to the former Certhub project at this address.`,
+    description: `Who runs ${SITE_NAME}, how to reuse its data, and what happened to the former Certhub project at this address.`,
     index: true,
     body: html`<div class="intro">
 <h1>About ${SITE_NAME}</h1>

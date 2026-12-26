@@ -38,6 +38,22 @@ export function failure(error: unknown): Collected {
   return { kind: 'error', message: error instanceof Error ? error.message : String(error) }
 }
 
+/** The history of a removed path stays readable, so without this the project would slowly turn inactive. */
+export function pathGone(path: string): Collected {
+  return { kind: 'error', message: `${path} is not on the main branch or has no commits: update activityPath` }
+}
+
+/** Whether a URL answers; only a 404 means no. */
+export async function exists(f: Fetch, url: string): Promise<boolean> {
+  try {
+    await requestJson(f, url)
+    return true
+  } catch (error) {
+    if (error instanceof HttpError && error.status === 404) return false
+    throw error
+  }
+}
+
 /** Set only when the repository really lives elsewhere: forges ignore letter case. */
 export function moved(expected: string, actual: string): { movedTo?: string } {
   return expected.toLowerCase() === actual.toLowerCase() ? {} : { movedTo: actual }

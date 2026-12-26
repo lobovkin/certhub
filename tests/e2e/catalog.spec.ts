@@ -64,7 +64,7 @@ test('filters work from the keyboard', async ({ page }) => {
   await expect(page).toHaveURL(/q=caddy/)
   for (const label of ['Runs on', 'Type', 'Written in', 'Validation', 'Sort by']) {
     await page.keyboard.press('Tab')
-    await expect(page.getByLabel(label)).toBeFocused()
+    await expect(page.getByRole('combobox', { name: label, exact: true })).toBeFocused()
   }
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(/q=caddy/)

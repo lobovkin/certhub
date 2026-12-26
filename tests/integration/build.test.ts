@@ -42,6 +42,17 @@ describe('the built site', () => {
     }
     for (const p of pages) expect(p.match(/<h1/g)).toHaveLength(1)
   })
+  test('a new project without collected data is left out until the daily job reads it', async () => {
+    const out = join(dir, 'new')
+    await buildSite(out, config, { ...data, entries: [...entries, entry({ slug: 'fresh', name: 'Fresh' })] })
+    expect(existsSync(join(out, 'clients/fresh/index.html'))).toBe(false)
+    expect(read('index.html', out)).not.toContain('Fresh')
+    expect(existsSync(join(out, 'clients/two/index.html'))).toBe(true)
+  })
+  test('many projects without data stop the build: the activity file is damaged', async () => {
+    const lost = Array.from({ length: 11 }, (_, i) => entry({ slug: `lost${i}` }))
+    await expect(buildSite(join(dir, 'damaged'), config, { ...data, entries: [...entries, ...lost] })).rejects.toThrow(/11 projects have no activity data/)
+  })
   test('has no broken internal links', () => expect(brokenLinks(open)).toEqual([]))
   test('names our own product as ours on its page and in the lists', () => {
     for (const page of ['clients/ours/index.html', 'index.html', 'for/nginx/index.html']) expect(read(page)).toContain('made by us')

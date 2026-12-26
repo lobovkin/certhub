@@ -69,9 +69,18 @@ describe('client page', () => {
     expect(text(client(r))).toContain('The author retired it')
   })
   test('a server without its own ACME path explains what the dates cover', () => {
-    expect(text(client(row({ kind: 'server' })))).toContain('whole product')
-    expect(text(client(row({ kind: 'server', activityPath: 'acme' })))).not.toContain('whole product')
-    expect(text(client(row()))).not.toContain('whole product')
+    expect(text(client(row({ kind: 'server' })))).toContain('These dates cover the whole product')
+    for (const r of [row(), row({ kind: 'plugin' }), row({ kind: 'server', activityPath: 'acme' })]) expect(text(client(r))).not.toContain('These dates cover')
+  })
+  test('with an ACME path the page says which date covers what', () => {
+    const t = text(client(row({ kind: 'server', activityPath: 'acme' }, { lastHumanCommit: '2026-02-12', lastRelease: '2026-12-17' })))
+    expect(t).toMatch(/Active , last release of the whole product 17 Dec 2026/)
+    expect(t).toMatch(/Last commit to the ACME code 12 Feb 2026.*Last release of the whole product 17 Dec 2026/)
+  })
+  test.each([
+    ['client', 'ACME client'], ['server', 'server with built-in ACME'], ['library', 'ACME library'], ['plugin', 'ACME plugin'], ['service', 'managed ACME service'],
+  ] as const)('the title of a %s reads naturally', (kind, words) => {
+    expect(client(row({ kind }))).toContain(`<title>Demo: ${words}, status and features | CertHub</title>`)
   })
   test('expired manual data is marked', () => {
     const manual = { lastActivity: '2026-03-01', evidence: 'https://x.dev/changelog', checkedAt: '2026-04-01' }

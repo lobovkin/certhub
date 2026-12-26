@@ -1,7 +1,9 @@
-import type { Topic } from '../../shared/types.ts'
+import type { Kind, Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
 import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, stars, time, tri } from '../parts.ts'
+
+const TITLE_KINDS: Record<Kind, string> = { client: 'ACME client', server: 'server with built-in ACME', library: 'ACME library', plugin: 'ACME plugin', service: 'managed ACME service' }
 
 function repoUrl(r: Row): string | null {
   const repo = r.entry.repo
@@ -14,6 +16,7 @@ function verdict(r: Row): Html {
   if (basis === 'override') return html`<strong>${status === 'inactive' ? 'Not maintained' : 'Maintained'}</strong>, set by hand: ${r.entry.override!.reason}`
   if (status === 'inactive') return html`<strong>Not maintained</strong>, ${since}${r.activity?.archived ? '; the repository is archived' : null}`
   if (status === 'quiet') return html`<strong>Quiet</strong>, ${since}`
+  if (basis === 'release' && r.entry.activityPath) return html`<strong>Active</strong>, last release of the whole product ${time(lastActivity!)}`
   return html`<strong>Active</strong>, last updated ${time(lastActivity!)}`
 }
 
@@ -31,12 +34,12 @@ function activityBlock(r: Row, c: SiteConfig): Html {
 <p class="verdict">${verdict(r)}</p>
 ${info.status === 'inactive' ? null : html`${scale(marks, c.today)}<p class="axis" aria-hidden="true"><span>24 months ago</span><span>12 months</span><span>today</span></p>`}
 <dl class="dates">
-${a ? html`<div class="commit"><dt>Last commit</dt><dd>${commit ? time(commit) : tri(null)}</dd></div>${e.ignoreReleases ? null : html`
-<div class="release"><dt>Last release</dt><dd>${release ? time(release) : 'no release entries in the repository'}</dd></div>`}` : null}
+${a ? html`<div class="commit"><dt>Last commit${e.activityPath ? ' to the ACME code' : null}</dt><dd>${commit ? time(commit) : tri(null)}</dd></div>${e.ignoreReleases ? null : html`
+<div class="release"><dt>Last release${e.activityPath ? ' of the whole product' : null}</dt><dd>${release ? time(release) : 'no release entries in the repository'}</dd></div>`}` : null}
 ${manual ? html`<div class="commit"><dt>Last update</dt><dd>${time(manual.lastActivity)}, <a href="${manual.evidence}">evidence</a></dd></div>` : null}
 <div><dt>Checked</dt><dd><span data-volatile>${time(info.checkedAt)}</span>${info.needsRecheck ? html` <span class="recheck">needs recheck</span>` : null}</dd></div>
 </dl>
-${(e.kind === 'server' || e.kind === 'plugin') && !e.activityPath && a ? html`<p class="scope">These dates cover the whole product, not only its ACME part.</p>` : null}
+${e.kind === 'server' && !e.activityPath && a ? html`<p class="scope">These dates cover the whole product, not only its ACME part.</p>` : null}
 </section>`
 }
 
@@ -57,7 +60,7 @@ export function clientPage(r: Row, all: Row[], c: SiteConfig, topics: Topic[] = 
   const fact = (term: string, value: Html) => html`<div><dt>${term}</dt><dd>${value}</dd></div>`
   return {
     path: `/clients/${e.slug}/`,
-    title: `${e.name}: ACME ${e.kind === 'client' ? 'client' : KIND_LABELS[e.kind].toLowerCase()}, status and features | ${SITE_NAME}`,
+    title: `${e.name}: ${TITLE_KINDS[e.kind]}, status and features | ${SITE_NAME}`,
     description: e.summary,
     index: isIndexable(r, all),
     crumbs: [e.kind === 'library' ? { name: 'Libraries', path: '/libraries/' } : { name: 'Clients', path: '/' }, { name: e.name, path: `/clients/${e.slug}/` }],
