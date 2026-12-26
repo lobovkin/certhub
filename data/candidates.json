@@ -399,8 +399,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It reads certificates from files or pasted PEM text; no ACME client was found in its code."
   },
   {
     "name": "Aegir",
@@ -535,8 +535,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It has no ACME client; the documentation tells users to obtain certificates with other tools or a reverse proxy."
   },
   {
     "name": "autocert",
@@ -690,8 +690,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Certificate manager with its own ACME client that issues, renews and deploys certificates.",
+    "slug": "certd"
   },
   {
     "name": "certes",
@@ -757,8 +758,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Certificate manager that issues, renews and deploys certificates over ACME.",
+    "slug": "certimate"
   },
   {
     "name": "CertKit",
@@ -1053,8 +1055,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It has no ACME client; its documentation only describes using Certbot with it."
   },
   {
     "name": "docker-nginx (xiaojun207)",
@@ -1150,8 +1152,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "XMPP server with a built-in ACME v2 client.",
+    "slug": "ejabberd"
   },
   {
     "name": "emissary",
@@ -1244,8 +1247,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It only loads certificate files; Let's Encrypt is mentioned as a possible source of them."
   },
   {
     "name": "gately",
@@ -1402,8 +1405,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Control server that obtains its own certificate over ACME.",
+    "slug": "headscale"
   },
   {
     "name": "hestiacp",
@@ -1431,8 +1435,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Proxy server with ACME configuration built in; the repository moved to HyNetworks/hysteria.",
+    "slug": "hysteria"
   },
   {
     "name": "infisical",
@@ -1744,8 +1749,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "No ACME support was found in the server code; TLS is left to a load balancer or proxy."
   },
   {
     "name": "lua-resty-acme",
@@ -1783,8 +1788,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server with a documented ACME certificate loader.",
+    "slug": "maddy"
   },
   {
     "name": "mailcow-dockerized",
@@ -1792,8 +1798,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server suite with a dedicated container that issues and renews certificates.",
+    "slug": "mailcow"
   },
   {
     "name": "Mail-in-a-Box",
@@ -1810,8 +1817,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server appliance that provisions and renews certificates by running Certbot itself.",
+    "slug": "mailinabox"
   },
   {
     "name": "Mailu",
@@ -1819,8 +1827,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server images that issue and renew certificates with a bundled Certbot.",
+    "slug": "mailu"
   },
   {
     "name": "Mako Server's ACME Plugin",
@@ -1895,8 +1904,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server with built-in ACME support.",
+    "slug": "mox"
   },
   {
     "name": "narrowlink",
@@ -2189,8 +2199,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Backend server with automatic certificates; the GitHub repository is archived but releases continue on the author's own site.",
+    "slug": "pocketbase"
   },
   {
     "name": "Pomerium",
@@ -2384,8 +2395,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Static file server with a Let's Encrypt option built in.",
+    "slug": "s3www"
   },
   {
     "name": "SafeLine",
@@ -2462,8 +2474,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Proxy platform with an ACME certificate provider in its TLS configuration.",
+    "slug": "sing-box"
   },
   {
     "name": "sish",
@@ -2530,8 +2543,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Mail server with its own ACME implementation.",
+    "slug": "stalwart"
   },
   {
     "name": "stdx",
@@ -2579,8 +2593,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its ACME support covered only ACME v1 and was later removed."
   },
   {
     "name": "Synchronet BBS System",
@@ -2637,8 +2651,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Access platform whose Proxy Service obtains certificates over ACME.",
+    "slug": "teleport"
   },
   {
     "name": "Terraform ACME Provider",
@@ -2805,8 +2820,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Feed reader that obtains a certificate for its own domain over ACME.",
+    "slug": "miniflux"
   },
   {
     "name": "vane",
@@ -2853,8 +2869,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It only loads certificate files; the documentation mentions Let's Encrypt only for a Caddy proxy in front."
   },
   {
     "name": "webinoly",
@@ -2921,8 +2937,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It loads certificates from files or its configuration; no ACME client was found in its code."
   },
   {
     "name": "Yet another ACME client",

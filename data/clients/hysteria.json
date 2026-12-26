@@ -1,0 +1,61 @@
+{
+  "slug": "hysteria",
+  "name": "Hysteria",
+  "kind": "server",
+  "summary": "Proxy server and client that run over a modified QUIC protocol. The server can obtain its own certificate from Let's Encrypt or ZeroSSL, and the user chooses which one of the three challenge types it uses.",
+  "website": "https://v2.hysteria.network/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "HyNetworks/hysteria"
+  },
+  "docs": "https://v2.hysteria.network/docs/advanced/Full-Server-Config/",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Android",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "sing-box",
+    "caddy"
+  ],
+  "limits": "The certificate authority can only be Let's Encrypt or ZeroSSL; a custom ACME directory cannot be set.",
+  "sources": [
+    {
+      "url": "https://v2.hysteria.network/docs/advanced/Full-Server-Config/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://v2.hysteria.network/docs/advanced/ACME-DNS-Config/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://v2.hysteria.network/docs/getting-started/Installation/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/HyNetworks/hysteria/blob/master/app/cmd/server.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

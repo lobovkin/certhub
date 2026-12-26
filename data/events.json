@@ -1098,5 +1098,85 @@
     "date": "2026-12-26",
     "slug": "cloudron",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certd",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certimate",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ejabberd",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "headscale",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "hysteria",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "maddy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mailcow",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mailinabox",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mailu",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "miniflux",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mox",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pocketbase",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "s3www",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sing-box",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "stalwart",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "teleport",
+    "type": "added"
   }
 ]

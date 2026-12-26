@@ -1,1 +1,334 @@
-[]
+[
+  {
+    "slug": "lets-encrypt",
+    "name": "Let's Encrypt",
+    "website": "https://letsencrypt.org/",
+    "directories": [
+      {
+        "label": "Production",
+        "url": "https://acme-v02.api.letsencrypt.org/directory"
+      },
+      {
+        "label": "Staging (certificates are not trusted)",
+        "url": "https://acme-staging-v02.api.letsencrypt.org/directory"
+      }
+    ],
+    "eab": false,
+    "free": true,
+    "wildcard": true,
+    "validityDays": 90,
+    "notes": "The default lifetime is 90 days; the tlsserver profile gives 45 days and the shortlived profile about six days. Wildcard names need the dns-01 challenge.",
+    "sources": [
+      {
+        "url": "https://letsencrypt.org/getting-started/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://letsencrypt.org/docs/staging-environment/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://letsencrypt.org/docs/profiles/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://letsencrypt.org/docs/faq/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "google-trust-services",
+    "name": "Google Trust Services",
+    "website": "https://pki.goog/",
+    "directories": [
+      {
+        "label": "Production",
+        "url": "https://dv.acme-v02.api.pki.goog/directory"
+      },
+      {
+        "label": "Staging (certificates are not trusted)",
+        "url": "https://dv.acme-v02.test-api.pki.goog/directory"
+      }
+    ],
+    "eab": true,
+    "free": true,
+    "wildcard": true,
+    "validityDays": 90,
+    "notes": "Registration needs a Google Cloud project and an EAB key that must be used within 7 days. Clients can ask for a lifetime shorter than 90 days.",
+    "sources": [
+      {
+        "url": "https://docs.cloud.google.com/certificate-manager/docs/public-ca-tutorial",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.cloud.google.com/certificate-manager/docs/public-ca",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cloud.google.com/blog/products/identity-security/automate-public-certificate-lifecycle-management-via--acme-client-api",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "zerossl",
+    "name": "ZeroSSL",
+    "website": "https://zerossl.com/",
+    "directories": [
+      {
+        "label": "Production",
+        "url": "https://acme.zerossl.com/v2/DV90"
+      }
+    ],
+    "eab": true,
+    "free": true,
+    "wildcard": true,
+    "validityDays": 90,
+    "notes": "EAB credentials come from a ZeroSSL account and can be reused. Certificates issued over ACME are free, including wildcards and multi-domain certificates.",
+    "sources": [
+      {
+        "url": "https://zerossl.com/documentation/acme/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://zerossl.com/features/acme/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "ssl-com",
+    "name": "SSL.com",
+    "website": "https://www.ssl.com/",
+    "directories": [
+      {
+        "label": "DV, RSA",
+        "url": "https://acme.ssl.com/sslcom-dv-rsa"
+      },
+      {
+        "label": "DV, ECC",
+        "url": "https://acme.ssl.com/sslcom-dv-ecc"
+      }
+    ],
+    "eab": true,
+    "free": true,
+    "wildcard": true,
+    "validityDays": null,
+    "notes": "Free certificates last 90 days and cover one hostname; wildcards and other types are paid and last up to 200 days. RSA and ECC certificates have separate directories.",
+    "sources": [
+      {
+        "url": "https://www.ssl.com/guide/ssl-tls-certificate-issuance-and-revocation-with-acme/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ssl.com/products/website-security/tls-ssl/single-domain/free-dv/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ssl.com/products/website-security/tls-ssl/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "actalis",
+    "name": "Actalis",
+    "website": "https://www.actalis.com/",
+    "directories": [
+      {
+        "label": "Production",
+        "url": "https://acme-api.actalis.com/acme/directory"
+      }
+    ],
+    "eab": true,
+    "free": true,
+    "wildcard": false,
+    "validityDays": 90,
+    "notes": "The free plan covers an unlimited number of single-domain DV certificates over ACME. The Actalis FAQ says that ACME is not available for DV wildcard certificates.",
+    "sources": [
+      {
+        "url": "https://guide.actalis.com/ssl/activation/acme",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://guide.actalis.com/faq/SSL/ACME",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.actalis.com/activate-free-plan",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "digicert",
+    "name": "DigiCert",
+    "website": "https://www.digicert.com/",
+    "directories": [
+      {
+        "label": "CertCentral, USA",
+        "url": "https://one.digicert.com/mpki/api/v1/acme/v2/directory"
+      },
+      {
+        "label": "CertCentral, EU",
+        "url": "https://one.nl.digicert.com/mpki/api/v1/acme/v2/directory"
+      },
+      {
+        "label": "CertCentral, Japan",
+        "url": "https://one.digicert.co.jp/mpki/api/v1/acme/v2/directory"
+      }
+    ],
+    "eab": true,
+    "free": false,
+    "wildcard": true,
+    "validityDays": 199,
+    "notes": "Needs a CertCentral account; the directory must match the region of that account. The certificate product and a shorter lifetime are set when the EAB credentials are created.",
+    "sources": [
+      {
+        "url": "https://docs.digicert.com/en/certcentral/automate-certificate-lifecycle/set-up-managed-automation/set-up-acme-in-certcentral/confirm-regional-directory-url.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.digicert.com/en/certcentral/automate-certificate-lifecycle/third-party-acme-client-integration/set-up-a-third-party-acme-client.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://dev.digicert.com/certcentral-apis/services-api/api-keys/acme-external-account-binding-new.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.digicert.com/en/certcentral/order-and-manage-certificates/reports-and-advisories/end-of-397-day-public-tls-ssl-certificates.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "sectigo",
+    "name": "Sectigo",
+    "website": "https://www.sectigo.com/",
+    "directories": [
+      {
+        "label": "DV",
+        "url": "https://acme.sectigo.com/v2/DV"
+      },
+      {
+        "label": "OV",
+        "url": "https://acme.sectigo.com/v2/OV"
+      }
+    ],
+    "eab": true,
+    "free": false,
+    "wildcard": true,
+    "validityDays": 90,
+    "notes": "Certificates are sold as a subscription per domain, and DV and OV use different directories. The lifetime given is the maximum in Sectigo's Certificate as a Service documentation.",
+    "sources": [
+      {
+        "url": "https://docs.sectigo.com/sps/caas/introduction-to-caas",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.sectigo.com/sps/caas/list-acme-servers",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.sectigo.com/sps/caas/getting-started-ov",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.sectigo.com/sps/caas/subscription-overview",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "globalsign",
+    "name": "GlobalSign",
+    "website": "https://www.globalsign.com/",
+    "directories": [
+      {
+        "label": "Atlas",
+        "url": "https://emea.acme.atlas.globalsign.com/directory"
+      }
+    ],
+    "eab": true,
+    "free": false,
+    "wildcard": true,
+    "validityDays": 200,
+    "notes": "Needs an account on the GlobalSign Atlas platform, whose API key and MAC key are used for EAB. Wildcard names need the dns-01 challenge.",
+    "sources": [
+      {
+        "url": "https://www.globalsign.com/en/repository/globalsign-acme-configuration-guide.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://docs.globalsign.com/solutions/services/clm/acme",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://support.globalsign.com/ssl/advisories/upcoming-changes-tls-validity-faqs",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://shop.globalsign.com/en/ssl",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "certum",
+    "name": "Certum",
+    "website": "https://www.certum.eu/",
+    "directories": [
+      {
+        "label": "Production",
+        "url": "https://acme.certum.pl/directory"
+      }
+    ],
+    "eab": true,
+    "free": false,
+    "wildcard": true,
+    "validityDays": 199,
+    "notes": "Each ordered certificate product has its own EAB credentials, and the domain names are declared before the client can request them. Wildcard names need the dns-01 challenge.",
+    "sources": [
+      {
+        "url": "https://support.certum.eu/en/how-to-use-certbot-ssl-acme/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://support.certum.eu/en/how-to-activate-a-certum-ssl-certificate-using-acme/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "jprs",
+    "name": "JPRS",
+    "website": "https://jprs.jp/pubcert/",
+    "directories": [
+      {
+        "label": "DV",
+        "url": "https://acme.amecert.jprs.jp/DV/getDirectory"
+      }
+    ],
+    "eab": true,
+    "free": null,
+    "wildcard": true,
+    "validityDays": 88,
+    "notes": "Japanese certificate authority that sells through partner companies, which also hand out the EAB credentials. Its ACME service issues DV certificates with RSA 2048 keys only.",
+    "sources": [
+      {
+        "url": "https://jprs.jp/pubcert/service/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://jprs.jp/pubcert/about/ACME/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://jprs.jp/pubcert/service/manual/guide/guide_certbot.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  }
+]

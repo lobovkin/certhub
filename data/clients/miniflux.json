@@ -1,0 +1,58 @@
+{
+  "slug": "miniflux",
+  "name": "Miniflux",
+  "kind": "server",
+  "summary": "Feed reader written in Go. When one domain name is set in its configuration, it obtains a Let's Encrypt certificate for that domain and stores it in its PostgreSQL database.",
+  "website": "https://miniflux.app/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "miniflux/v2"
+  },
+  "docs": "https://miniflux.app/docs/configuration.html",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "pocketbase"
+  ],
+  "limits": "Only one domain can be configured, and the certificate authority cannot be changed.",
+  "sources": [
+    {
+      "url": "https://github.com/miniflux/v2/blob/main/docs/configuration.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://miniflux.app/docs/installation.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/miniflux/v2/blob/main/internal/http/server/server.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/autocert.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/renewal.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

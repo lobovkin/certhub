@@ -1,0 +1,65 @@
+{
+  "slug": "certimate",
+  "name": "Certimate",
+  "kind": "client",
+  "summary": "Self-hosted web application where certificate requests, deployments and notifications are steps of a visual workflow. It ships as one executable without an external database and uses the lego library for ACME.",
+  "website": "https://docs.certimate.me/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "certimate-go/certimate"
+  },
+  "docs": "https://docs.certimate.me/en-US/docs/introduction",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/certimate/certimate"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certd",
+    "lego",
+    "acme-sh"
+  ],
+  "goodFor": "Deploying certificates to cloud services, load balancers and Kubernetes from one web interface.",
+  "sources": [
+    {
+      "url": "https://github.com/certimate-go/certimate/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.certimate.me/en-US/docs/introduction",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certimate-go/certimate/blob/main/internal/certacme/account.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certimate-go/certimate/blob/main/internal/certacme/client_obtain.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certimate-go/docs/blob/main/i18n/en/docusaurus-plugin-content-docs/current/tutorial/certificate-renewal.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

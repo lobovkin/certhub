@@ -1,0 +1,64 @@
+{
+  "slug": "ejabberd",
+  "name": "ejabberd",
+  "kind": "server",
+  "summary": "XMPP, MQTT and SIP server written in Erlang. It can request certificates for its configured domains, renew them, and list or revoke them through its admin commands.",
+  "website": "https://www.process-one.net/ejabberd/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "processone/ejabberd"
+  },
+  "docs": "https://docs.ejabberd.im/admin/configuration/basic/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/ejabberd/ecs"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Erlang",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "mox",
+    "stalwart"
+  ],
+  "activityPath": "src/ejabberd_acme.erl",
+  "limits": "Validation needs an ejabberd HTTP listener that the certificate authority can reach on port 80.",
+  "sources": [
+    {
+      "url": "https://docs.ejabberd.im/admin/configuration/basic/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.ejabberd.im/admin/install/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/processone/ejabberd/blob/master/src/ejabberd_acme.erl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/processone/p1_acme/blob/master/src/p1_acme.erl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://letsencrypt.org/docs/challenge-types/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

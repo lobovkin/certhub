@@ -1,0 +1,58 @@
+{
+  "slug": "stalwart",
+  "name": "Stalwart",
+  "kind": "server",
+  "summary": "Mail and collaboration server written in Rust with IMAP, JMAP, SMTP, CalDAV, CardDAV and WebDAV. It has its own ACME implementation with three standard challenge types plus dns-persist-01.",
+  "website": "https://stalw.art/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "stalwartlabs/stalwart"
+  },
+  "docs": "https://stalw.art/docs/server/tls/acme/",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0-only OR LicenseRef-SEL",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "mox",
+    "maddy",
+    "mailcow"
+  ],
+  "activityPath": "crates/common/src/network/acme",
+  "goodFor": "Mail servers that need wildcard certificates without a separate ACME client.",
+  "sources": [
+    {
+      "url": "https://stalw.art/docs/server/tls/acme/configuration/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://stalw.art/docs/server/tls/acme/challenges/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/stalwartlabs/stalwart/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/stalwartlabs/stalwart/blob/main/crates/common/src/network/acme/renew.rs",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

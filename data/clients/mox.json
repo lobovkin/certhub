@@ -1,0 +1,58 @@
+{
+  "slug": "mox",
+  "name": "Mox",
+  "kind": "server",
+  "summary": "Mail server written in Go that also includes webmail and a web server. It obtains certificates from Let's Encrypt or another configured ACME provider for its mail and web hostnames.",
+  "website": "https://www.xmox.nl/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mjl-/mox"
+  },
+  "docs": "https://www.xmox.nl/config/",
+  "platforms": [
+    "Linux",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "stalwart",
+    "maddy",
+    "mailcow"
+  ],
+  "goodFor": "People who want mail and web serving from one program on their own domain.",
+  "sources": [
+    {
+      "url": "https://github.com/mjl-/mox/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.xmox.nl/config/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mjl-/mox/blob/main/autotls/autotls.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mjl-/mox/blob/main/http/web.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/renewal.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

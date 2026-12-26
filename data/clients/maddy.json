@@ -1,0 +1,56 @@
+{
+  "slug": "maddy",
+  "name": "maddy",
+  "kind": "server",
+  "summary": "Mail server written in Go that combines SMTP and IMAP services in one program. Its built-in ACME module works with DNS validation only, so it does not need port 80 or 443.",
+  "website": "https://maddy.email/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "foxcpp/maddy"
+  },
+  "docs": "https://maddy.email/reference/tls-acme/",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "mox",
+    "stalwart",
+    "mailcow"
+  ],
+  "limits": "Several DNS providers are left out of the standard builds and require compiling maddy with a build tag.",
+  "sources": [
+    {
+      "url": "https://maddy.email/reference/tls-acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://maddy.email/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/foxcpp/maddy/blob/master/internal/tls/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/foxcpp/maddy/blob/master/maddy.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

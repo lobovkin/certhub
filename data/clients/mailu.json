@@ -1,0 +1,58 @@
+{
+  "slug": "mailu",
+  "name": "Mailu",
+  "kind": "server",
+  "summary": "Mail server delivered as a set of Docker images. In its letsencrypt TLS modes the front container runs Certbot daily and keeps both an RSA and an ECDSA certificate for the configured hostnames.",
+  "website": "https://mailu.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Mailu/Mailu"
+  },
+  "docs": "https://mailu.io/master/configuration.html",
+  "platforms": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "mailcow",
+    "mailinabox",
+    "stalwart"
+  ],
+  "wraps": "Certbot",
+  "activityPath": "core/nginx/letsencrypt.py",
+  "limits": "Port 80 of the front container must be reachable from the internet for validation.",
+  "sources": [
+    {
+      "url": "https://mailu.io/master/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://mailu.io/master/configuration.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://mailu.io/master/faq.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Mailu/Mailu/blob/master/core/nginx/letsencrypt.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://letsencrypt.org/docs/challenge-types/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

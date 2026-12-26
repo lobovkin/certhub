@@ -1,0 +1,58 @@
+{
+  "slug": "mailcow",
+  "name": "mailcow: dockerized",
+  "kind": "server",
+  "summary": "Mail server suite made of Docker containers, one of which only handles certificates. That container uses acme-tiny for the default http-01 method, and acme.sh for dns-01 or for another certificate authority.",
+  "website": "https://mailcow.email/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mailcow/mailcow-dockerized"
+  },
+  "docs": "https://docs.mailcow.email/post_installation/firststeps-ssl/",
+  "platforms": [
+    "Docker",
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "mailu",
+    "mailinabox",
+    "stalwart"
+  ],
+  "wraps": "acme-tiny and acme.sh",
+  "activityPath": "data/Dockerfiles/acme",
+  "sources": [
+    {
+      "url": "https://docs.mailcow.email/post_installation/firststeps-ssl/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.mailcow.email/getstarted/prerequisite-system/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mailcow/mailcow-dockerized/blob/master/data/Dockerfiles/acme/Dockerfile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mailcow/mailcow-dockerized/blob/master/data/Dockerfiles/acme/obtain-certificate.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mailcow/mailcow-dockerized/blob/master/data/Dockerfiles/acme/functions.sh",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

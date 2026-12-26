@@ -1,0 +1,64 @@
+{
+  "slug": "headscale",
+  "name": "Headscale",
+  "kind": "server",
+  "summary": "Self-hosted implementation of the Tailscale control server. It can obtain the TLS certificate for its own hostname, so a small installation does not need a reverse proxy in front.",
+  "website": "https://headscale.net/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "juanfont/headscale"
+  },
+  "docs": "https://headscale.net/stable/ref/tls/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/headscale/headscale"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "BSD-3-Clause",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "teleport"
+  ],
+  "limits": "It requests a certificate for one hostname; dns-01 is only in the 0.30 pre-releases.",
+  "sources": [
+    {
+      "url": "https://headscale.net/stable/ref/tls/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://headscale.net/stable/setup/requirements/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://headscale.net/stable/setup/install/container/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/juanfont/headscale/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/renewal.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

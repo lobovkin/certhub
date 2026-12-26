@@ -1,0 +1,51 @@
+{
+  "slug": "mailinabox",
+  "name": "Mail-in-a-Box",
+  "kind": "server",
+  "summary": "Set of scripts that turns a fresh Ubuntu 22.04 machine into a mail server with webmail, DNS and a control panel. It runs Certbot to provision certificates for the box and the web domains it hosts.",
+  "website": "https://mailinabox.email/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mail-in-a-box/mailinabox"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "CC0-1.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "mailcow",
+    "mailu",
+    "mox"
+  ],
+  "wraps": "Certbot",
+  "limits": "It is meant for a dedicated machine and deliberately offers no customization for advanced users.",
+  "sources": [
+    {
+      "url": "https://github.com/mail-in-a-box/mailinabox/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://mailinabox.email/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mail-in-a-box/mailinabox/blob/main/management/ssl_certificates.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://letsencrypt.org/docs/challenge-types/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

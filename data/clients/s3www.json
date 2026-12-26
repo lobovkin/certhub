@@ -1,0 +1,59 @@
+{
+  "slug": "s3www",
+  "name": "s3www",
+  "kind": "server",
+  "summary": "Small web server that publishes static files from an S3-compatible bucket. With one flag it obtains and renews a Let's Encrypt certificate for the address it serves.",
+  "website": "https://github.com/harshavardhana/s3www",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "harshavardhana/s3www"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/y4m4/s3www"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik"
+  ],
+  "goodFor": "Serving a static site from object storage without a separate web server.",
+  "sources": [
+    {
+      "url": "https://github.com/harshavardhana/s3www/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/harshavardhana/s3www/blob/master/main.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://letsencrypt.org/docs/challenge-types/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

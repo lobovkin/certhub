@@ -1,0 +1,56 @@
+{
+  "slug": "teleport",
+  "name": "Teleport",
+  "kind": "server",
+  "summary": "Access platform for servers, Kubernetes clusters, databases and web applications. The Proxy Service of a self-hosted cluster can obtain its own certificates through the tls-alpn-01 challenge.",
+  "website": "https://goteleport.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "gravitational/teleport"
+  },
+  "docs": "https://goteleport.com/docs/reference/deployment/config/",
+  "platforms": [
+    "Linux",
+    "Kubernetes",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "headscale",
+    "caddy"
+  ],
+  "limits": "The documentation advises against ACME in highly available deployments, because failed validations can hit rate limits.",
+  "sources": [
+    {
+      "url": "https://goteleport.com/docs/reference/deployment/config/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gravitational/teleport/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gravitational/teleport/blob/master/lib/service/service.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/autocert.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/renewal.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

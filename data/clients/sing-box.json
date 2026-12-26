@@ -1,0 +1,58 @@
+{
+  "slug": "sing-box",
+  "name": "sing-box",
+  "kind": "server",
+  "summary": "Proxy platform with support for many tunnel protocols on servers and end-user devices. Its TLS listeners can take certificates from a built-in ACME provider with the certificate authority and challenge types set in the configuration.",
+  "website": "https://sing-box.sagernet.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "SagerNet/sing-box"
+  },
+  "docs": "https://sing-box.sagernet.org/en/docs/configuration/shared/certificate-provider/acme/",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "language": "Go",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "hysteria",
+    "caddy"
+  ],
+  "limits": "The dns-01 challenge supports only Alibaba Cloud DNS, Cloudflare and acme-dns.",
+  "sources": [
+    {
+      "url": "https://sing-box.sagernet.org/en/docs/configuration/shared/certificate-provider/acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://sing-box.sagernet.org/en/docs/configuration/shared/tls/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://sing-box.sagernet.org/en/docs/installation/package-manager/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/SagerNet/sing-box/blob/testing/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

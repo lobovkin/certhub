@@ -1,0 +1,62 @@
+{
+  "slug": "certd",
+  "name": "Certd",
+  "kind": "client",
+  "summary": "Self-hosted web application that runs certificate requests as pipelines: each one obtains a certificate and then hands it to deployment plugins for servers, panels and cloud services. It also sends notifications and monitors the certificates of existing sites.",
+  "website": "https://certd.docmirror.cn/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "certd/certd"
+  },
+  "docs": "https://certd.docmirror.cn/guide/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/greper/certd"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certimate",
+    "acme-sh",
+    "lego"
+  ],
+  "limits": "The licence file adds terms to the AGPL: using the project for monetary gain needs authorization from its author.",
+  "sources": [
+    {
+      "url": "https://github.com/certd/certd/blob/v2/README_en.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://certd.docmirror.cn/guide/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://certd.docmirror.cn/guide/use/cert/acme.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certd/certd/blob/v2/packages/core/acme-client/src/http.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certd/certd/blob/v2/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

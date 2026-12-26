@@ -1,0 +1,57 @@
+{
+  "slug": "pocketbase",
+  "name": "PocketBase",
+  "kind": "server",
+  "summary": "Backend in a single executable with an embedded SQLite database, user accounts, file storage and a dashboard. Started with a domain name, it serves HTTPS with a Let's Encrypt certificate that it manages itself.",
+  "website": "https://pocketbase.io/",
+  "docs": "https://pocketbase.io/docs/going-to-production/",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "miniflux"
+  ],
+  "manual": {
+    "lastActivity": "2026-12-18",
+    "evidence": "https://ganigeorgiev.com/pocketbase/pocketbase/releases",
+    "checkedAt": "2026-12-26"
+  },
+  "limits": "The GitHub repository is archived; development and downloads moved to the author's own site.",
+  "sources": [
+    {
+      "url": "https://pocketbase.io/docs/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pocketbase.io/docs/going-to-production/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://ganigeorgiev.com/pocketbase/pocketbase/releases",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pocketbase/pocketbase/blob/master/apis/serve.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/autocert.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
