@@ -19,7 +19,7 @@
     "http-01"
   ],
   "features": {
-    "wildcard": null,
+    "wildcard": false,
     "eab": null,
     "ari": null
   },
@@ -30,6 +30,7 @@
   ],
   "limits": "Ports 80 and 443 must be reachable from the validation servers, and non-standard ports do not work.",
   "activityPath": "files/gitlab-cookbooks/letsencrypt",
+  "ignoreReleases": true,
   "sources": [
     {
       "url": "https://docs.gitlab.com/omnibus/settings/ssl/",

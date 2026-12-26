@@ -45,7 +45,7 @@ export interface Entry {
   goodFor?: string
   limits?: string
   ownedByUs?: true
-  /** Releases are automated and say nothing about maintenance. */
+  /** Release entries say nothing about maintenance: they are automated, or the project stopped making them. */
   ignoreReleases?: true
   /** The ACME part of a larger product: only commits under this path count. */
   activityPath?: string

@@ -29,7 +29,8 @@
     "hestiacp",
     "virtualmin"
   ],
-  "limits": "Domains with a wildcard alias are left out of Let's Encrypt requests.",
+  "limits": "Domains with a wildcard alias are left out of these requests. The main branch of the repository is an unfinished rewrite; the facts here describe version 2.",
+  "wraps": "acme.sh",
   "sources": [
     {
       "url": "https://docs.froxlor.org/latest/admin-guide/resources/domains/",

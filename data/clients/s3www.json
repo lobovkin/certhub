@@ -3,7 +3,7 @@
   "name": "s3www",
   "kind": "server",
   "summary": "Small web server that publishes static files from an S3-compatible bucket. With one flag it obtains and renews a Let's Encrypt certificate for the address it serves.",
-  "website": "https://github.com/harshavardhana/s3www",
+  "website": "https://s3www.y4m4.dev/",
   "repo": {
     "host": "github",
     "origin": "https://github.com",

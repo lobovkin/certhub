@@ -37,7 +37,7 @@
     "angie"
   ],
   "goodFor": "Existing Apache servers that should get certificates without an extra program.",
-  "limits": "The documentation marks mod_md as experimental, and dns-01 needs a script of your own for the DNS provider.",
+  "limits": "The documentation marks mod_md as experimental, a new certificate is used only after the next restart, and dns-01 needs a script of your own for the DNS provider.",
   "activityPath": "modules/md",
   "sources": [
     {

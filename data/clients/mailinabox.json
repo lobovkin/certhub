@@ -2,7 +2,7 @@
   "slug": "mailinabox",
   "name": "Mail-in-a-Box",
   "kind": "server",
-  "summary": "Set of scripts that turns a fresh Ubuntu 22.04 machine into a mail server with webmail, DNS and a control panel. It runs Certbot to provision certificates for the box and the web domains it hosts.",
+  "summary": "Installer and management panel for a mail server of your own on a dedicated Ubuntu 22.04 machine, with webmail and DNS included. It runs Certbot to provision certificates for the box and the web domains it hosts.",
   "website": "https://mailinabox.email/",
   "repo": {
     "host": "github",

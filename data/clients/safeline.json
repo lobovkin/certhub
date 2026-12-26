@@ -18,7 +18,7 @@
     "http-01"
   ],
   "features": {
-    "wildcard": null,
+    "wildcard": false,
     "eab": null,
     "ari": null
   },
@@ -47,6 +47,10 @@
     },
     {
       "url": "https://github.com/chaitin/SafeLine/blob/main/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/chaitin/SafeLine/issues/563",
       "checkedAt": "2026-12-26"
     }
   ]

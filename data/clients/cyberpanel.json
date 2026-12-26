@@ -20,7 +20,7 @@
     "dns-01"
   ],
   "features": {
-    "wildcard": null,
+    "wildcard": true,
     "eab": true,
     "ari": null
   },
@@ -30,6 +30,7 @@
     "aapanel",
     "cloudpanel"
   ],
+  "limits": "DNS validation and wildcard certificates need the paid SSL v2 add-on.",
   "sources": [
     {
       "url": "https://github.com/usmannasir/cyberpanel/blob/v3.0.5-dev/README.md",
@@ -45,6 +46,10 @@
     },
     {
       "url": "https://cyberpanel.net/KnowledgeBase/home/1-issuing-ssl-for-website/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/usmannasir/cyberpanel/blob/v3.0.5-dev/plogical/sslv2.py",
       "checkedAt": "2026-12-26"
     }
   ]

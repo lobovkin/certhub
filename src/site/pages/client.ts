@@ -31,8 +31,8 @@ function activityBlock(r: Row, c: SiteConfig): Html {
 <p class="verdict">${verdict(r)}</p>
 ${info.status === 'inactive' ? null : html`${scale(marks, c.today)}<p class="axis" aria-hidden="true"><span>24 months ago</span><span>12 months</span><span>today</span></p>`}
 <dl class="dates">
-${a ? html`<div class="commit"><dt>Last commit</dt><dd>${commit ? time(commit) : tri(null)}</dd></div>
-<div class="release"><dt>Last release</dt><dd>${release ? time(release) : 'no release entries in the repository'}</dd></div>` : null}
+${a ? html`<div class="commit"><dt>Last commit</dt><dd>${commit ? time(commit) : tri(null)}</dd></div>${e.ignoreReleases ? null : html`
+<div class="release"><dt>Last release</dt><dd>${release ? time(release) : 'no release entries in the repository'}</dd></div>`}` : null}
 ${manual ? html`<div class="commit"><dt>Last update</dt><dd>${time(manual.lastActivity)}, <a href="${manual.evidence}">evidence</a></dd></div>` : null}
 <div><dt>Checked</dt><dd><span data-volatile>${time(info.checkedAt)}</span>${info.needsRecheck ? html` <span class="recheck">needs recheck</span>` : null}</dd></div>
 </dl>

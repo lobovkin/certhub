@@ -83,6 +83,10 @@ describe('client page', () => {
     expect(client(part)).not.toContain('4,321')
     expect(home([part])).toContain('data-stars=""')
   })
+  test('a release date we do not count is not shown', () => {
+    const t = text(client(row({ ignoreReleases: true }, { lastRelease: '2019-04-15' })))
+    expect(t).not.toMatch(/2019|release entries/)
+  })
   test('our own product is labelled', () => expect(text(client(row({ ownedByUs: true })))).toContain('made by us'))
   test('links to the repository under its new name', () => {
     expect(client(row({}, { movedTo: 'new/home' }))).toContain('href="https://github.com/new/home"')

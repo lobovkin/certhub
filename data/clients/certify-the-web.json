@@ -42,7 +42,7 @@
     "posh-acme"
   ],
   "goodFor": "Windows administrators who prefer a graphical interface for IIS certificates.",
-  "limits": "Commercial users and funded organisations must buy a license key after evaluating it.",
+  "limits": "The vendor expects commercial users and funded organisations to buy a license key for continued use.",
   "sources": [
     {
       "url": "https://certifytheweb.com/",
@@ -62,6 +62,10 @@
     },
     {
       "url": "https://github.com/webprofusion/certify/blob/development/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.certifytheweb.com/docs/guides/licensing",
       "checkedAt": "2026-12-26"
     }
   ]
