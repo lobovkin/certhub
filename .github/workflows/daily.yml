@@ -9,12 +9,18 @@ on:
         type: boolean
         default: false
 permissions:
-  contents: write
-  issues: write
+  contents: read
 concurrency:
-  group: deploy
+  group: daily
 jobs:
   update:
+    # A run started by hand from another branch must not change the live site.
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      issues: write
+    outputs:
+      blocked: ${{ steps.update.outputs.blocked }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -52,22 +58,32 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || { git commit -qm "data: daily update" && git pull -q --rebase && git push -q; }
-      - name: Deploy
-        if: steps.update.outputs.blocked != 'true'
-        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=certhub --branch=main
       - name: Check the content
         if: steps.update.outputs.blocked != 'true'
         run: |
           if ! pnpm test:content > content.log 2>&1; then
-            { echo 'The content checks fail. The site was deployed anyway.'; echo; echo '```'; tail -n 60 content.log; echo '```'; } > content-report.md
+            { echo 'The content checks fail. The site is deployed anyway.'; echo; echo '```'; tail -n 60 content.log; echo '```'; } > content-report.md
             .github/report-issue.sh "Content checks fail" content-report.md
           fi
-      - name: Report a failed run
-        if: failure()
-        run: |
+  deploy:
+    needs: update
+    if: needs.update.outputs.blocked != 'true'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit
+  report:
+    needs: [update, deploy]
+    if: failure()
+    permissions:
+      contents: read
+      issues: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
           echo "The daily update failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > failed.md
           .github/report-issue.sh "Daily update failed" failed.md

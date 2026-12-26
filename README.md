@@ -33,6 +33,7 @@ The build reads `SITE_URL`, `INDEXABLE`, `REPO_URL` and `BUILD_DATE`. Without `I
 - `daily.yml` collects activity, saves the data and deploys. If more than 10% of the projects change status at once, it stops and opens an issue. Run it by hand with `confirm` when the change is real.
 - `monthly.yml` opens an issue with facts to check again and new repositories to look at.
 - `check.yml` tests every pull request and deploys `main`.
+- `deploy.yml` builds and publishes the site; the daily job and `check.yml` call it.
 
 They need the secrets `CLOUDFLARE_API_TOKEN` (permission: Cloudflare Pages, edit) and `CLOUDFLARE_ACCOUNT_ID`, and the variable `REPO_URL`.
 
