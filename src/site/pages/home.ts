@@ -49,11 +49,11 @@ export function homePage(all: Row[], c: SiteConfig): Page {
   const rows = all.filter(r => isMaintained(r) && r.entry.kind !== 'library')
   return {
     path: '/',
-    title: `ACME clients that are still maintained | ${SITE_NAME}`,
+    title: `ACME client list, checked daily | ${SITE_NAME}`,
     description: `${rows.length} ACME clients, servers and plugins with a commit or a release in the last 24 months, checked every day. Last check: ${day(c.today)}.`,
     index: true,
     body: html`<div class="intro">
-<h1>ACME clients that are still maintained</h1>
+<h1>ACME clients</h1>
 <p>${rows.length} projects, checked ${time(c.today)}. A project stays on this list while it has had a commit or a release in the last 24 months. <a href="/methodology/">How we check</a></p>
 </div>
 ${filters(rows)}

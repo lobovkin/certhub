@@ -94,6 +94,10 @@ describe('home page', () => {
   test('states how many projects there are and when they were checked', () => {
     expect(text(home(rows))).toMatch(/3 projects.*checked 25 Dec 2026/i)
   })
+  test('has a plain heading and says in the title that the list is checked', () => {
+    expect(home(rows)).toContain('<h1>ACME clients</h1>')
+    expect(home(rows)).toContain('<title>ACME client list, checked daily | CertHub</title>')
+  })
   test('marks quiet projects in words', () => expect(text(home(rows))).toContain('No updates since 5 Mar 2025'))
   test('labels our own product', () => expect(text(home([row({ ownedByUs: true })]))).toContain('made by us'))
 })
