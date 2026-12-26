@@ -77,6 +77,12 @@ describe('client page', () => {
     const manual = { lastActivity: '2026-03-01', evidence: 'https://x.dev/changelog', checkedAt: '2026-04-01' }
     expect(text(client(row({ repo: undefined, manual }, null)))).toContain('needs recheck')
   })
+  test('stars of a whole product are not shown for its ACME part', () => {
+    const part = row({ kind: 'server', activityPath: 'modules/acme' }, { stars: 4321 })
+    expect(text(client(row({}, { stars: 4321 })))).toContain('4,321')
+    expect(client(part)).not.toContain('4,321')
+    expect(home([part])).toContain('data-stars=""')
+  })
   test('our own product is labelled', () => expect(text(client(row({ ownedByUs: true })))).toContain('made by us'))
   test('links to the repository under its new name', () => {
     expect(client(row({}, { movedTo: 'new/home' }))).toContain('href="https://github.com/new/home"')

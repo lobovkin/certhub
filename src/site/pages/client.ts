@@ -1,7 +1,7 @@
 import type { Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, time, tri } from '../parts.ts'
+import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, stars, time, tri } from '../parts.ts'
 
 function repoUrl(r: Row): string | null {
   const repo = r.entry.repo
@@ -79,7 +79,7 @@ ${fact('Renewal information (ARI)', tri(e.features.ari))}
 ${fact('Written in', orUnknown(e.language))}
 ${fact('Licence', orUnknown(e.license))}
 ${e.wraps ? fact('ACME client inside', html`${e.wraps}`) : null}
-${r.activity?.stars != null ? fact('Stars', html`<span data-volatile>${r.activity.stars.toLocaleString('en')}</span>`) : null}
+${stars(r) !== null ? fact('Stars', html`<span data-volatile>${stars(r)!.toLocaleString('en')}</span>`) : null}
 </dl>
 ${e.goodFor ? html`<p><strong>Good for:</strong> ${e.goodFor}</p>` : null}
 ${e.limits ? html`<p><strong>Limits:</strong> ${e.limits}</p>` : null}
