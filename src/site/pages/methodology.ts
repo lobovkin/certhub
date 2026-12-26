@@ -7,9 +7,9 @@ export function methodologyPage(c: SiteConfig): Page {
     title: `How we choose and check ACME clients | ${SITE_NAME}`,
     description: 'Which projects belong in the catalogue, how we decide that a project is maintained, how often we check it, and where the facts on each page come from.',
     index: true,
-    body: html`<div class="lead">
+    body: html`<div class="intro">
 <h1>How we check</h1>
-<p class="summary">A project is listed because it speaks ACME and somebody still works on it. We do not rank projects or give scores.</p>
+<p>A project is listed because it speaks ACME and somebody still works on it. We do not rank projects or give scores.</p>
 </div>
 <section>
 <h2>What belongs here</h2>

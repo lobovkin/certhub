@@ -29,9 +29,9 @@ export function authoritiesPage(list: Authority[]): Page {
     title: `Certificate authorities with ACME: directory URLs and EAB | ${SITE_NAME}`,
     description: 'Public certificate authorities that issue over ACME: directory URLs to put into a client, whether an external account binding is required, price and certificate lifetime.',
     index: sorted.length > 0,
-    body: html`<div class="lead">
+    body: html`<div class="intro">
 <h1>Certificate authorities with ACME</h1>
-<p class="summary">An ACME client works with any of these authorities once you give it the directory URL. We requested every URL below and got an ACME directory back.</p>
+<p>An ACME client works with any of these authorities once you give it the directory URL. We requested every URL below and got an ACME directory back.</p>
 </div>
 ${sorted.map(block)}`,
   }

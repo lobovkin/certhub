@@ -11,9 +11,9 @@ export function librariesPage(all: Row[], c: SiteConfig): Page {
     title: `ACME client libraries by programming language | ${SITE_NAME}`,
     description: `${rows.length} ACME libraries for ${languages.slice(0, 6).join(', ')} and other languages, with supported validation methods and the date of the last update.`,
     index: rows.length > 0,
-    body: html`<div class="lead">
+    body: html`<div class="intro">
 <h1>ACME libraries</h1>
-<p class="summary">For programs that request certificates themselves. A library stays on this list while it has had a commit or a release in the last 24 months.</p>
+<p>For programs that request certificates themselves. A library stays on this list while it has had a commit or a release in the last 24 months.</p>
 </div>
 ${table(rows, c, 'ACME libraries by language', languages.map(l => [l, rows.filter(r => (r.entry.language ?? 'Language not confirmed') === l)] as const))}`,
   }

@@ -12,9 +12,9 @@ export function inactivePage(all: Row[], listed: ListedInactive[]): Page {
     title: `ACME clients without updates for two years | ${SITE_NAME}`,
     description: 'ACME clients and libraries that are archived or have had no commit and no release for more than 24 months, with maintained projects to use instead.',
     index: old.length + small.length > 0,
-    body: html`<div class="lead">
+    body: html`<div class="intro">
 <h1>Projects no longer maintained</h1>
-<p class="summary">Archived, or without a commit and a release for more than 24 months. They may still work, but nobody seems to be fixing them. If a project is updated again, it returns to the main list by itself.</p>
+<p>Archived, or without a commit and a release for more than 24 months. They may still work, but nobody seems to be fixing them. If a project is updated again, it returns to the main list by itself.</p>
 </div>
 ${old.length ? html`<section>
 <h2>Better-known projects and what to use instead</h2>

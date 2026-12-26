@@ -7,9 +7,9 @@ export function aboutPage(c: SiteConfig): Page {
     title: `About ${SITE_NAME}`,
     description: `Who runs ${SITE_NAME}, how the site is paid for, how to reuse its data, and what happened to the former Certhub project at this address.`,
     index: true,
-    body: html`<div class="lead">
+    body: html`<div class="intro">
 <h1>About ${SITE_NAME}</h1>
-<p class="summary">A catalogue of software that obtains TLS certificates over ACME, checked every day.</p>
+<p>A catalogue of software that obtains TLS certificates over ACME, checked every day.</p>
 </div>
 <section>
 <h2>How projects are listed</h2>
