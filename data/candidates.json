@@ -843,6 +843,16 @@
     "reason": "The vendor lists CertMatica as a legacy product that was retired in summer 2026."
   },
   {
+    "name": "Certment",
+    "url": "https://certment.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It is a hosted service that issues and renews certificates over ACME for its customers.",
+    "slug": "certment"
+  },
+  {
     "name": "certs",
     "url": "https://github.com/math-nao/certs",
     "from": [

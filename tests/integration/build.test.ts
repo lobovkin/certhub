@@ -10,8 +10,8 @@ import { activity, dataset, entry } from '../fixtures/data.ts'
 
 const config: SiteConfig = { siteUrl: 'https://catalog.example', indexable: true, today: '2026-12-25' }
 const entries = [
-  entry({ slug: 'ours', name: 'Ours', ownedByUs: true, topics: ['nginx'] }),
-  entry({ slug: 'two', name: 'Two', topics: ['nginx'], alternatives: ['ours'] }),
+  entry({ slug: 'one', name: 'One', topics: ['nginx'] }),
+  entry({ slug: 'two', name: 'Two', topics: ['nginx'], alternatives: ['one'] }),
   entry({ slug: 'three', name: 'Three', topics: ['nginx'] }),
   entry({ slug: 'lib', name: 'Libby', kind: 'library', language: 'Rust' }),
   entry({ slug: 'old', name: 'Oldie', alternatives: ['two'] }),
@@ -61,9 +61,6 @@ describe('the built site', () => {
     }
   })
   test('has no broken internal links', () => expect(brokenLinks(open)).toEqual([]))
-  test('names our own product as ours on its page and in the lists', () => {
-    for (const page of ['clients/ours/index.html', 'index.html', 'for/nginx/index.html']) expect(read(page)).toContain('made by us')
-  })
   test('the inactive page shows catalogued and merely listed projects', () => {
     const page = read('inactive/index.html')
     expect(page).toContain('href="/clients/old/"')

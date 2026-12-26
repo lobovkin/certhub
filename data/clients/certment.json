@@ -1,0 +1,48 @@
+{
+  "slug": "certment",
+  "name": "Certment",
+  "kind": "service",
+  "summary": "Hosted certificate management service that orders certificates from Let's Encrypt. Domains are validated through one CNAME record, and an agent on each Windows or Linux server creates the key, installs the certificate in IIS, Remote Desktop or nginx and renews it.",
+  "website": "https://certment.com/",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certkit",
+    "key-manager-plus",
+    "certify-the-web"
+  ],
+  "goodFor": "Servers without an open port 80, or whose DNS cannot be changed by a program.",
+  "limits": "Certificates come only from Let's Encrypt. A trial starts by request, not by self-service sign-up.",
+  "manual": {
+    "lastActivity": "2026-12-23",
+    "evidence": "https://github.com/certment/agent/releases",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://certment.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://certment.com/privacy",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/certment/agent/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

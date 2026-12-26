@@ -59,14 +59,14 @@ function sources(o: Obj, report: Report): void {
 
 function checkEntry(e: unknown, slugs: Set<string>, topics: Set<string>, report: Report): void {
   const required = ['slug', 'name', 'kind', 'summary', 'website', 'platforms', 'language', 'license', 'challenges', 'features', 'topics', 'alternatives', 'sources']
-  const optional = ['httpOnly', 'repo', 'docs', 'packages', 'wraps', 'goodFor', 'limits', 'ownedByUs', 'ignoreReleases', 'activityPath', 'manual', 'override']
+  const optional = ['httpOnly', 'repo', 'docs', 'packages', 'wraps', 'goodFor', 'limits', 'ignoreReleases', 'activityPath', 'manual', 'override']
   if (!fields(e, required, optional, '', report)) return
 
   if (typeof e.slug !== 'string' || !SLUG.test(e.slug)) report('slug', 'must be lowercase words joined by hyphens')
   for (const key of ['name', 'summary']) text(e, key, report)
   for (const key of ['wraps', 'goodFor', 'limits', 'activityPath']) text(e, key, report, true)
   for (const key of ['language', 'license']) textOrNull(e, key, report)
-  for (const key of ['httpOnly', 'ownedByUs', 'ignoreReleases']) if (e[key] !== undefined && e[key] !== true) report(key, 'must be true or absent')
+  for (const key of ['httpOnly', 'ignoreReleases']) if (e[key] !== undefined && e[key] !== true) report(key, 'must be true or absent')
   if (!KINDS.includes(e.kind as never)) report('kind', `must be one of ${KINDS.join(', ')}`)
   if (!isUrl(e.website, e.httpOnly === true)) report('website', 'must be an https URL (or http with httpOnly)')
   if (e.docs !== undefined && !isUrl(e.docs, e.httpOnly === true)) report('docs', 'must be an https URL')

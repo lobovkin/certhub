@@ -106,7 +106,6 @@ describe('client page', () => {
     const t = text(client(row({ ignoreReleases: true }, { lastRelease: '2019-04-15' })))
     expect(t).not.toMatch(/2019|release entries/)
   })
-  test('our own product is labelled', () => expect(text(client(row({ ownedByUs: true })))).toContain('made by us'))
   test('links to the repository under its new name', () => {
     expect(client(row({}, { movedTo: 'new/home' }))).toContain('href="https://github.com/new/home"')
   })
@@ -133,7 +132,6 @@ describe('home page', () => {
     expect(home(rows)).toContain('<title>ACME client list, checked daily | CertHub</title>')
   })
   test('marks quiet projects in words', () => expect(text(home(rows))).toContain('No updates since 5 Mar 2025'))
-  test('labels our own product', () => expect(text(home([row({ ownedByUs: true })]))).toContain('made by us'))
 })
 
 describe('renderPage', () => {

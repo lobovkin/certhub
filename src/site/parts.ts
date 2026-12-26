@@ -71,6 +71,3 @@ export function scale(marks: { date: string; shape: 'dot' | 'ring' | 'bar' }[], 
       : html`<circle class="mark-${m.shape}" cx="${x(m.date)}" cy="7" r="${m.shape === 'dot' ? '5' : '4'}"/>`)}</svg>`
 }
 
-export function ourLabel(r: Row): Html | null {
-  return r.entry.ownedByUs ? html` <span class="ours">made by us</span>` : null
-}

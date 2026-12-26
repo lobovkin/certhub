@@ -1,7 +1,7 @@
 import type { Kind, Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, ourLabel, scale, stars, time, tri } from '../parts.ts'
+import { byName, challenges, isMaintained, KIND_LABELS, orUnknown, scale, stars, time, tri } from '../parts.ts'
 
 const TITLE_KINDS: Record<Kind, string> = { client: 'ACME client', server: 'server with built-in ACME', library: 'ACME library', plugin: 'ACME plugin', service: 'managed ACME service' }
 
@@ -65,7 +65,7 @@ export function clientPage(r: Row, all: Row[], c: SiteConfig, topics: Topic[] = 
     index: isIndexable(r, all),
     crumbs: [e.kind === 'library' ? { name: 'Libraries', path: '/libraries/' } : { name: 'Clients', path: '/' }, { name: e.name, path: `/clients/${e.slug}/` }],
     body: html`<div class="lead">
-<h1>${e.name}</h1>${ourLabel(r)}
+<h1>${e.name}</h1>
 <p class="summary">${e.summary}</p>
 <p class="links"><a class="button" href="${e.website}">Website</a>${source && source !== e.website ? html`<a href="${source}">Source code</a>` : null}${e.docs && e.docs !== e.website ? html`<a href="${e.docs}">Documentation</a>` : null}${e.packages?.map(p => html`<a href="${p.url}">${p.label}</a>`)}</p>
 </div>

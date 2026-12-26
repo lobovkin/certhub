@@ -108,7 +108,7 @@ main { overflow-x: clip; }
 .mark-bar { stroke: var(--ink); stroke-width: 3; }
 
 .unknown { color: var(--soft); font-style: italic; }
-.ours, .recheck { font-size: 0.8rem; border: 1px solid currentColor; border-radius: 4px; padding: 0.05rem 0.4rem; color: var(--amber); white-space: nowrap; }
+.recheck { font-size: 0.8rem; border: 1px solid currentColor; border-radius: 4px; padding: 0.05rem 0.4rem; color: var(--amber); white-space: nowrap; }
 
 .crumbs { padding-top: 1.5rem; }
 .lead { padding-block: 0.75rem 1.75rem; }

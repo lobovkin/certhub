@@ -72,7 +72,6 @@ ${p.crumbs ? breadcrumbs(p.crumbs, c) : null}${p.body}
 </main>
 <footer class="site-footer">
 <a href="/about/">About</a>
-<a href="/about/#former-certhub">Looking for the former Certhub project?</a>
 <a href="/inactive/">Projects no longer maintained</a>
 <a href="/clients.json">Data as JSON</a>
 <a href="/feed.xml">Feed of changes</a>

@@ -44,7 +44,6 @@ export interface Entry {
   wraps?: string
   goodFor?: string
   limits?: string
-  ownedByUs?: true
   /** Release entries say nothing about maintenance: they are automated, or the project stopped making them. */
   ignoreReleases?: true
   /** The ACME part of a larger product: only commits under this path count. */

@@ -9,7 +9,7 @@ export const notFoundPage: Page = {
   index: false,
   body: html`<div class="intro">
 <h1>Page not found</h1>
-<p>There is no page at this address. The former Certhub project has moved out: <a href="/about/#former-certhub">where to find it</a>.</p>
+<p>There is no page at this address.</p>
 <p class="links"><a class="button" href="/">All ACME clients</a></p>
 </div>`,
 }

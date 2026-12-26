@@ -1,7 +1,7 @@
 import { KINDS, CHALLENGES, type Topic } from '../../shared/types.ts'
 import { html, type Html } from '../html.ts'
 import { SITE_NAME, type Page, type Row, type SiteConfig } from '../layout.ts'
-import { byStars, CHALLENGE_LABELS, challenges, day, isMaintained, isPublished, KIND_LABELS, orUnknown, ourLabel, scale, stars, time } from '../parts.ts'
+import { byStars, CHALLENGE_LABELS, challenges, day, isMaintained, isPublished, KIND_LABELS, orUnknown, scale, stars, time } from '../parts.ts'
 
 /** The catalogue table; topic and library pages reuse it. */
 export function table(rows: Row[], c: SiteConfig, caption: string, groups?: readonly (readonly [string, Row[]])[]): Html {
@@ -21,7 +21,7 @@ function tableRow(r: Row, c: SiteConfig): Html {
   const quiet = info.status === 'quiet'
   return html`
 <tr data-name="${e.name.toLowerCase()}" data-kind="${e.kind}" data-platform="${e.platforms.join('|')}" data-language="${e.language ?? ''}" data-challenge="${(e.challenges ?? []).join('|')}" data-activity="${last ?? ''}" data-stars="${stars(r) ?? ''}">
-<th scope="row"><a href="/clients/${e.slug}/">${e.name}</a>${ourLabel(r)}<p>${e.summary}</p></th>
+<th scope="row"><a href="/clients/${e.slug}/">${e.name}</a><p>${e.summary}</p></th>
 <td data-label="Runs on">${orUnknown(e.platforms)}</td>
 <td data-label="Validation">${challenges(e.challenges)}</td>
 ${starsCell(stars(r))}
