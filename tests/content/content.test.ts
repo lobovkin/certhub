@@ -39,9 +39,9 @@ describe('entries', () => {
   test('inactive projects name a maintained alternative', () => {
     expect(d.entries.filter(e => !maintained(e.slug) && !e.alternatives.some(maintained)).map(e => e.slug)).toEqual([])
   })
-  test('listed inactive projects are really old', () => {
-    // Archived projects may have a newer date, so only the obvious mistake is caught here.
-    expect(d.listedInactive.filter(l => l.lastActivity >= monthsBefore(today, 6)).map(l => l.name)).toEqual([])
+  test('listed inactive projects are old or archived', () => {
+    const archived = new Set(candidates.filter(c => /archived/i.test(c.reason)).map(c => c.url))
+    expect(d.listedInactive.filter(l => l.lastActivity >= monthsBefore(today, 24) && !archived.has(l.url)).map(l => l.name)).toEqual([])
   })
 })
 
