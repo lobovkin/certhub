@@ -46,6 +46,7 @@ export async function buildSite(out: string, c: SiteConfig, d: Dataset, past: Hi
   const files = { 'clients.json': clientsJson(rows, c), 'feed.xml': feed(past.events, d.entries, c), 'robots.txt': robots(c), _headers: headersFile(c), ...(c.indexable ? { 'sitemap.xml': sitemap(pages, lastmod, c) } : {}) }
   for (const [name, text] of Object.entries(files)) writeFileSync(join(out, name), text)
   await build({ entryPoints: ['src/site/styles.css'], outfile: join(out, 'assets/styles.css'), bundle: true, minify: true, external: ['/assets/*'], logLevel: 'warning' })
+  await build({ entryPoints: ['src/client/filter.ts'], outfile: join(out, 'assets/filter.js'), bundle: true, minify: true, format: 'esm', target: 'es2022', logLevel: 'warning' })
   copyFileSync(fileURLToPath(import.meta.resolve(FONT)), join(out, 'assets/archivo.woff2'))
   return { pages, lastmod }
 }

@@ -19,6 +19,8 @@ export interface Page {
   index: boolean
   /** The way here from a main page, this page included. */
   crumbs?: Crumb[]
+  /** Address of a script this page needs. */
+  script?: string
   body: Html
 }
 
@@ -55,7 +57,8 @@ ${p.index && c.indexable ? null : html`<meta name="robots" content="noindex">`}
 <meta name="color-scheme" content="light dark">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
-</head>
+${p.script ? html`<script src="${p.script}" type="module"></script>
+` : null}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">

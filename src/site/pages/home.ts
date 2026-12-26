@@ -42,6 +42,7 @@ ${select('kind', 'Type', KINDS.filter(k => rows.some(r => r.entry.kind === k)).m
 ${select('language', 'Written in', distinct(rows.flatMap(r => r.entry.language ?? [])))}
 ${select('challenge', 'Validation', CHALLENGES.map(x => [x, CHALLENGE_LABELS[x]] as const))}
 <label>Sort by<select name="sort"><option value="name">Name</option><option value="activity">Last activity</option><option value="stars">Stars</option></select></label>
+<p class="result"><span class="count" role="status" aria-live="polite"></span> <button type="button" hidden>Clear filters</button></p>
 </form>`
 }
 
@@ -59,6 +60,7 @@ export function homePage(all: Row[], c: SiteConfig, topics: Topic[] = []): Page 
     title: `ACME client list, checked daily | ${SITE_NAME}`,
     description: `${rows.length} ACME clients, servers and plugins with a commit or a release in the last 24 months, checked every day. Last check: ${day(checked)}.`,
     index: true,
+    script: '/assets/filter.js',
     body: html`<div class="intro">
 <h1>ACME clients</h1>
 <p>${rows.length} projects, checked <span data-volatile>${time(checked)}</span>. A project stays on this list while it has had a commit or a release in the last 24 months. <a href="/methodology/">How we check</a></p>
