@@ -1,0 +1,2769 @@
+[
+  {
+    "name": "1Panel",
+    "url": "https://github.com/1Panel-dev/1Panel",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "aaPanel",
+    "url": "https://www.aapanel.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acertmgr",
+    "url": "https://github.com/moepman/acertmgr",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme",
+    "url": "https://git.rapsys.eu/acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme",
+    "url": "https://github.com/fishballapp/acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme",
+    "url": "https://github.com/PeculiarVentures/acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme2 (Rust)",
+    "url": "https://github.com/lucacasonato/acme2",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACME4J",
+    "url": "https://github.com/shred/acme4j",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmebot",
+    "url": "https://github.com/plinss/acmebot",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmebot",
+    "url": "https://github.com/polymind-inc/acmebot",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACMECert PHP library",
+    "url": "https://github.com/skoerfgen/ACMECert",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-cert-tool",
+    "url": "https://github.com/mk-fg/acme-cert-tool",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-client-portable",
+    "url": "https://sr.ht/~graywolf/acme-client-portable/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-companion",
+    "url": "https://github.com/nginx-proxy/acme-companion",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme component",
+    "url": "https://github.com/blegay/acme_component",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmed",
+    "url": "https://github.com/breard-r/acmed",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-dns",
+    "url": "https://github.com/acme-dns/acme-dns",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "DNS server for challenge records; it does not request certificates"
+  },
+  {
+    "name": "acme-dns-certbot-joohoi",
+    "url": "https://github.com/joohoi/acme-dns-certbot-joohoi",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-dns-tiny",
+    "url": "https://acme-dns-tiny.adorsaz.ch",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme_email",
+    "url": "https://github.com/polhenarejos/acme_email",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACME-HTML-Web-Browser-Client",
+    "url": "https://github.com/xiangyuecn/ACME-HTML-Web-Browser-Client",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-lib (Rust)",
+    "url": "https://github.com/algesten/acme-lib",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-lw",
+    "url": "https://github.com/jmccl/acme-lw",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-lw-d",
+    "url": "https://github.com/cschlote/acme-lw-d",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-micro",
+    "url": "https://github.com/kpcyrd/acme-micro",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-nginx",
+    "url": "https://github.com/kshcherban/acme-nginx",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Acme PHP",
+    "url": "https://github.com/acmephp/acmephp",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACME-PS",
+    "url": "https://github.com/PKISharp/ACMESharpCore-PowerShell",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-redirect",
+    "url": "https://github.com/kpcyrd/acme-redirect",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme.sh",
+    "url": "https://github.com/acmesh-official/acme.sh",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "acme-sh"
+  },
+  {
+    "name": "ACMESharpCore",
+    "url": "https://github.com/PKISharp/ACMESharpCore",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmesmith",
+    "url": "https://github.com/sorah/acmesmith",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "AcmeSwift",
+    "url": "https://github.com/m-barthelemy/AcmeSwift",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACME Tiny",
+    "url": "https://github.com/diafygi/acme-tiny",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmetk",
+    "url": "https://github.com/noahkw/acmetk",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmetool",
+    "url": "https://github.com/hlandau/acmetool",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acmex",
+    "url": "https://github.com/sometiny/acmex",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "acme-yg",
+    "url": "https://github.com/yonggekkk/acme-yg",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ACMEz",
+    "url": "https://github.com/mholt/acmez",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "addons",
+    "url": "https://github.com/home-assistant/addons",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "AdGuardHome",
+    "url": "https://github.com/AdguardTeam/AdGuardHome",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Aegir",
+    "url": "https://gitlab.com/aegir/hosting_https",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Aerys",
+    "url": "https://github.com/kelunik/aerys-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "agnos",
+    "url": "https://github.com/krtab/agnos",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "allinssl",
+    "url": "https://github.com/allinssl/allinssl",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Angie ACME module",
+    "url": "https://en.angie.software/angie/docs/configuration/modules/http/http_acme/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Ansible acme_certificate module",
+    "url": "https://docs.ansible.com/ansible/latest/collections/community/crypto/acme_certificate_module.html",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ansible-acme-sh",
+    "url": "https://github.com/nickjj/ansible-acme-sh",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Ansible collection: acme",
+    "url": "https://github.com/T-Systems-MMS/ansible-collection-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ansible-role-certbot",
+    "url": "https://github.com/geerlingguy/ansible-role-certbot",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Apache httpd",
+    "url": "https://httpd.apache.org",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ApisCP",
+    "url": "https://apiscp.com",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "apisix",
+    "url": "https://github.com/apache/apisix",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "App Service Acmebot",
+    "url": "https://github.com/shibayan/appservice-acmebot",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "authelia",
+    "url": "https://github.com/authelia/authelia",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "autocert",
+    "url": "https://godoc.org/golang.org/x/crypto/acme/autocert",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as golang.org/x/crypto/acme"
+  },
+  {
+    "name": "autocert",
+    "url": "https://github.com/smallstep/autocert",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Auto Encrypt",
+    "url": "https://codeberg.org/small-tech/auto-encrypt",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Automatoes",
+    "url": "https://github.com/candango/automatoes",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "autotls",
+    "url": "https://github.com/gin-gonic/autotls",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Az-Acme",
+    "url": "https://github.com/az-acme/az-acme-cli",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "bacme",
+    "url": "https://gitlab.com/sinclair2/bacme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "bore",
+    "url": "https://github.com/ekzhang/bore",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "boringproxy",
+    "url": "https://github.com/anderspitman/boringproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "bunkerweb",
+    "url": "https://github.com/bunkerity/bunkerweb",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "cactus-tests",
+    "url": "https://github.com/letsencrypt/cactus-tests",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "Caddy",
+    "url": "https://github.com/caddyserver/caddy",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "caddy"
+  },
+  {
+    "name": "caprover",
+    "url": "https://github.com/caprover/caprover",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CentminMod LEMP Stack",
+    "url": "https://centminmod.com/acmetool",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Certbot",
+    "url": "https://github.com/certbot/certbot",
+    "from": [
+      "acmeclients"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "certbot"
+  },
+  {
+    "name": "certd",
+    "url": "https://github.com/certd/certd",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certes",
+    "url": "https://github.com/fszlin/certes",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Certhub",
+    "url": "https://certhub.io/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as certhub/certhub"
+  },
+  {
+    "name": "certhub",
+    "url": "https://github.com/certhub/certhub",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certificaat",
+    "url": "https://github.com/danielsz/certificaat",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certify",
+    "url": "https://github.com/webprofusion/certify",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as Certify The Web"
+  },
+  {
+    "name": "Certify The Web (Windows)",
+    "url": "https://certifytheweb.com",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Certimate",
+    "url": "https://github.com/certimate-go/certimate",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CertKit",
+    "url": "https://www.certkit.io/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certmagic",
+    "url": "https://github.com/caddyserver/certmagic",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "cert-manager",
+    "url": "https://github.com/cert-manager/cert-manager",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "cert-manager"
+  },
+  {
+    "name": "certman-operator",
+    "url": "https://github.com/openshift/certman-operator",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certmate",
+    "url": "https://github.com/fabriziosalmi/certmate",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CertMatica",
+    "url": "https://www.rhpconsult.com/products.html",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "certs",
+    "url": "https://github.com/math-nao/certs",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CertSage",
+    "url": "https://certsage.com",
+    "from": [
+      "acmeclients"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Cert Warden",
+    "url": "https://github.com/gregtwallace/certwarden",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ceryx",
+    "url": "https://github.com/withlogicco/ceryx",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "chef-acme",
+    "url": "https://github.com/schubergphilis/chef-acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "chisel",
+    "url": "https://github.com/jpillora/chisel",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "cli",
+    "url": "https://github.com/smallstep/cli",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as Step CLI"
+  },
+  {
+    "name": "Cloudfleet",
+    "url": "https://cloudfleet.io/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CloudPanel",
+    "url": "https://www.cloudpanel.io/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Cloudron",
+    "url": "https://cloudron.io",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "coolify",
+    "url": "https://github.com/coollabsio/coolify",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "corvus",
+    "url": "https://github.com/corvus-gateway/corvus",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Cosmos-Server",
+    "url": "https://github.com/azukaar/Cosmos-Server",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "cPanel",
+    "url": "https://cpanel.net/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Crypt::LE",
+    "url": "https://github.com/do-know/Crypt-LE",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CyberPanel",
+    "url": "https://github.com/usmannasir/cyberpanel",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "CycloneACME",
+    "url": "https://oryx-embedded.com/products/CycloneACME",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dehydrated",
+    "url": "https://github.com/lukas2511/dehydrated",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "dehydrated"
+  },
+  {
+    "name": "DelphiACME",
+    "url": "https://github.com/tothpaul/DelphiACME",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "DirectAdmin",
+    "url": "https://www.directadmin.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dnet",
+    "url": "https://github.com/cxbdasheng/dnet",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dnscontrol",
+    "url": "https://github.com/StackExchange/dnscontrol",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dnsrobocert",
+    "url": "https://github.com/adferrand/dnsrobocert",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "DnsServer",
+    "url": "https://github.com/TechnitiumSoftware/DnsServer",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "docker-nginx (xiaojun207)",
+    "url": "https://github.com/xiaojun207/docker-nginx",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "docker-nginx-certbot",
+    "url": "https://github.com/JonasAlfredsson/docker-nginx-certbot",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "docker-openresty (xiaojun207)",
+    "url": "https://github.com/xiaojun207/docker-openresty",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dokku-letsencrypt",
+    "url": "https://github.com/dokku/dokku-letsencrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dokploy",
+    "url": "https://github.com/Dokploy/dokploy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Domain Admin",
+    "url": "https://github.com/mouday/domain-admin",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "dumbproxy",
+    "url": "https://github.com/SenseUnit/dumbproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "echo",
+    "url": "https://github.com/labstack/echo",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "eggsampler/acme",
+    "url": "https://github.com/eggsampler/acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ejabberd",
+    "url": "https://github.com/processone/ejabberd",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "emissary",
+    "url": "https://github.com/emissary-ingress/emissary",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Envoy",
+    "url": "https://github.com/envoyproxy/envoy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "esp32-acme-client",
+    "url": "https://esp32-acme-client.sourceforge.io",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ferron",
+    "url": "https://github.com/getferron/ferron",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "FortiOS",
+    "url": "https://docs.fortinet.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "FreeSSL.tech Auto",
+    "url": "https://freessl.tech",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "freshcerts",
+    "url": "https://github.com/valpackett/freshcerts",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "fritz-tls",
+    "url": "https://github.com/tisba/fritz-tls",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Froxlor Server Management Panel",
+    "url": "https://www.froxlor.org/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "frp",
+    "url": "https://github.com/fatedier/frp",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "gately",
+    "url": "https://github.com/wangwanjie/gately",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "GetCert2",
+    "url": "https://github.com/GeorgeSchiro/GetCert2",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "GetSSL",
+    "url": "https://github.com/srvrco/getssl",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "getssl"
+  },
+  {
+    "name": "ght-acme.sh",
+    "url": "https://github.com/bruncsak/ght-acme.sh",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "gitea",
+    "url": "https://github.com/go-gitea/gitea",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "GitLab",
+    "url": "https://about.gitlab.com",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "godoxy",
+    "url": "https://github.com/yusing/godoxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "goma-gateway",
+    "url": "https://github.com/jkaninda/goma-gateway",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "greenlock.js",
+    "url": "https://github.com/therootcompany/greenlock.js",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "HAProxy",
+    "url": "https://docs.haproxy.org/3.2/configuration.html#12.8",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as haproxy/haproxy"
+  },
+  {
+    "name": "haproxy",
+    "url": "https://github.com/haproxy/haproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "haproxy-ingress",
+    "url": "https://github.com/jcmoraisjr/haproxy-ingress",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "haproxy-manager",
+    "url": "https://github.com/avandeputte/haproxy-manager",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "haproxy-openmanager",
+    "url": "https://github.com/taylanbakircioglu/haproxy-openmanager",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "HCL Domino",
+    "url": "https://help.hcltechsw.com/domino/12.0.0/admin/secu_le_using_certificate_manager.html",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "headscale",
+    "url": "https://github.com/juanfont/headscale",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "hestiacp",
+    "url": "https://github.com/hestiacp/hestiacp",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "homelab-horizon",
+    "url": "https://github.com/IodeSystems/homelab-horizon",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "hysteria",
+    "url": "https://github.com/apernet/hysteria",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "instant-acme",
+    "url": "https://github.com/instant-labs/instant-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "intercert",
+    "url": "https://github.com/evenh/intercert",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ISPConfig",
+    "url": "https://www.ispconfig.org/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "itr-acme-client PHP library",
+    "url": "https://github.com/ITronic/itr-acme-client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "J8a",
+    "url": "https://github.com/simonmittag/j8a",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "janusec",
+    "url": "https://github.com/Janusec/janusec",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Jauth",
+    "url": "https://github.com/Jipok/Jauth",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "jetty.project",
+    "url": "https://github.com/jetty/jetty.project",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "k3s",
+    "url": "https://github.com/k3s-io/k3s",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "kamal-proxy",
+    "url": "https://github.com/basecamp/kamal-proxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "KCert",
+    "url": "https://github.com/nabsul/kcert",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "kelunik/acme",
+    "url": "https://github.com/kelunik/acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "kelunik/acme-client",
+    "url": "https://github.com/kelunik/acme-client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Key Vault Acmebot",
+    "url": "https://github.com/shibayan/keyvault-acmebot",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "The repository moved to polymind-inc/acmebot, which has its own candidate"
+  },
+  {
+    "name": "kojot-acme",
+    "url": "https://github.com/f5devcentral/kojot-acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "kong",
+    "url": "https://github.com/Kong/kong",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "kubernetes-ingress",
+    "url": "https://github.com/haproxytech/kubernetes-ingress",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "laravel-lets-encrypt",
+    "url": "https://github.com/Daanra/laravel-lets-encrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "le-acme2-php library",
+    "url": "https://github.com/fbett/le-acme2-php",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Lego",
+    "url": "https://github.com/go-acme/lego",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "lego"
+  },
+  {
+    "name": "lemur",
+    "url": "https://github.com/Netflix/lemur",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "letsencrypt-esxi",
+    "url": "https://github.com/w2c/letsencrypt-esxi",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "letsencrypt-helper",
+    "url": "https://github.com/valb3r/letsencrypt-helper",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "letsencrypt-rails-heroku",
+    "url": "https://github.com/pixielabs/letsencrypt-rails-heroku",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "letsproxy",
+    "url": "https://hub.docker.com/r/neilpang/letsproxy",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Docker image of a project that has its own candidate"
+  },
+  {
+    "name": "letsproxy",
+    "url": "https://github.com/Neilpang/letsproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Lets-proxy2",
+    "url": "https://github.com/rekby/lets-proxy2",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "LettuceEncrypt",
+    "url": "https://github.com/natemcmaster/LettuceEncrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "LettuceEncrypt",
+    "url": "https://github.com/lettuceencrypt/LettuceEncrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "LiveConfig Hosting Control Panel",
+    "url": "https://www.liveconfig.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "livekit",
+    "url": "https://github.com/livekit/livekit",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "lua-resty-acme",
+    "url": "https://github.com/fffonion/lua-resty-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "lua-resty-auto-ssl",
+    "url": "https://github.com/auto-ssl/lua-resty-auto-ssl",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "lucky",
+    "url": "https://github.com/gdy666/lucky",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "maddy",
+    "url": "https://github.com/foxcpp/maddy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "mailcow-dockerized",
+    "url": "https://github.com/mailcow/mailcow-dockerized",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Mail-in-a-Box",
+    "url": "https://mailinabox.email/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as mail-in-a-box/mailinabox"
+  },
+  {
+    "name": "mailinabox",
+    "url": "https://github.com/mail-in-a-box/mailinabox",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Mailu",
+    "url": "https://github.com/Mailu/Mailu",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Mako Server's ACME Plugin",
+    "url": "https://makoserver.net/articles/Lets-Encrypt",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ManageEngine Key Manager Plus",
+    "url": "https://www.manageengine.com/key-manager/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "merecat",
+    "url": "https://github.com/troglobit/merecat",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "mesh",
+    "url": "https://github.com/traefik/mesh",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "micronaut-acme",
+    "url": "https://github.com/micronaut-projects/micronaut-acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "MikroTik RouterOS",
+    "url": "https://mikrotik.com/software",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "minica",
+    "url": "https://github.com/jsha/minica",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "Creates its own local certificates, no ACME"
+  },
+  {
+    "name": "mox",
+    "url": "https://github.com/mjl-/mox",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "narrowlink",
+    "url": "https://github.com/narrowlink/narrowlink",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Net::ACME2",
+    "url": "https://metacpan.org/pod/Net::ACME2",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "NethServer",
+    "url": "https://github.com/NethServer/ns8-core",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "NetScaler Console",
+    "url": "https://docs.netscaler.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "nginx-le",
+    "url": "https://github.com/nginx-le/nginx-le",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "nginx-proxy-automation",
+    "url": "https://github.com/evertramos/nginx-proxy-automation",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "nginx-proxy-manager",
+    "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "nginx-ui",
+    "url": "https://github.com/0xJacky/nginx-ui",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ngx_http_acme_module",
+    "url": "https://github.com/nginx/nginx-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "njs-acme",
+    "url": "https://github.com/nginx/njs-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "openbao",
+    "url": "https://github.com/openbao/openbao",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "OpenBSD acme-client",
+    "url": "https://man.openbsd.org/acme-client.1",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "OPNsense ACME client",
+    "url": "https://docs.opnsense.org/manual/how-tos/self-signed-chain.html",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "orbien",
+    "url": "https://github.com/lxien/orbien",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Own-Mailbox",
+    "url": "https://www.own-mailbox.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "p1_acme",
+    "url": "https://github.com/processone/p1_acme",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "packages",
+    "url": "https://github.com/openwrt/packages",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pangolin",
+    "url": "https://github.com/fosrl/pangolin",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Payara",
+    "url": "https://github.com/payara/Payara",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "peter_sslers",
+    "url": "https://github.com/aptise/peter_sslers",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pfSense",
+    "url": "https://www.pfsense.org/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pingap",
+    "url": "https://github.com/pingap-dev/pingap",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "pingap",
+    "url": "https://github.com/vicanso/pingap",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pingclair",
+    "url": "https://github.com/dorianverlaine/pingclair",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pingora",
+    "url": "https://github.com/cloudflare/pingora",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "PingWAF",
+    "url": "https://github.com/shuaiZend/PingWAF",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "PJAC",
+    "url": "https://github.com/porunov/acme_client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Plesk Web Hosting Control Panel",
+    "url": "https://www.plesk.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "plugins",
+    "url": "https://github.com/opnsense/plugins",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "pocketbase",
+    "url": "https://github.com/pocketbase/pocketbase",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Pomerium",
+    "url": "https://www.pomerium.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "exclude",
+    "reason": "Same project as pomerium/pomerium"
+  },
+  {
+    "name": "pomerium",
+    "url": "https://github.com/pomerium/pomerium",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Ponzu CMS",
+    "url": "https://ponzu-cms.org",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "portainer",
+    "url": "https://github.com/portainer/portainer",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Posh-ACME",
+    "url": "https://github.com/rmbolger/Posh-ACME",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "posh-acme"
+  },
+  {
+    "name": "Proxmox Virtual Environment",
+    "url": "https://pve.proxmox.com/wiki/Certificate_Management#sysadmin_certs_get_trusted_acme_cert",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "publishlab/node-acme-client",
+    "url": "https://github.com/publishlab/node-acme-client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Pulumi ACME Provider",
+    "url": "https://www.pulumi.com/registry/packages/acme/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "puppet-letsencrypt",
+    "url": "https://github.com/voxpupuli/puppet-letsencrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "QNAP QTS",
+    "url": "https://www.qnap.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "rails-letsencrypt",
+    "url": "https://github.com/elct9620/rails-letsencrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "rancher",
+    "url": "https://github.com/rancher/rancher",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "renewc",
+    "url": "https://github.com/dvdsk/renewc",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "reproxy",
+    "url": "https://github.com/umputun/reproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "RunCloud",
+    "url": "https://runcloud.io/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "rustls-acme",
+    "url": "https://github.com/FlorianUekermann/rustls-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "rust-rpxy",
+    "url": "https://github.com/junkurihara/rust-rpxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ruxy",
+    "url": "https://ruxyserver.com",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "RW ACME client",
+    "url": "https://github.com/RogierW/rw-acme-client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "s3www",
+    "url": "https://github.com/harshavardhana/s3www",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "SafeLine",
+    "url": "https://github.com/chaitin/SafeLine",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Server-SSL.js",
+    "url": "https://github.com/FirstTimeEZ/server-ssl",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sewer",
+    "url": "https://github.com/komuw/sewer",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sftpgo",
+    "url": "https://github.com/sftpgo/sftpgo",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "sftpgo",
+    "url": "https://github.com/drakkar/sftpgo",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "No repository at this address"
+  },
+  {
+    "name": "simple-acme",
+    "url": "https://github.com/simple-acme/simple-acme",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "simple-acme"
+  },
+  {
+    "name": "simple_acme_dns",
+    "url": "https://github.com/jaredhendrickson13/simple_acme_dns",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sing-box",
+    "url": "https://github.com/SagerNet/sing-box",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sish",
+    "url": "https://github.com/antoniomika/sish",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "site_encrypt",
+    "url": "https://github.com/sasa1977/site_encrypt",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "slickstack",
+    "url": "https://github.com/littlebizzy/slickstack",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sozu",
+    "url": "https://github.com/sozu-proxy/sozu",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "sslmgr",
+    "url": "https://github.com/adrianosela/sslmgr",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "ssl-proxy",
+    "url": "https://github.com/suyashkumar/ssl-proxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "stalwart",
+    "url": "https://github.com/stalwartlabs/stalwart",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "stdx",
+    "url": "https://github.com/rust-stdx/stdx",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Step CLI",
+    "url": "https://smallstep.com/cli/",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "strato-certbot",
+    "url": "https://github.com/Buxdehuda/strato-certbot",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "SWAG - Secure Web Application Gateway",
+    "url": "https://github.com/linuxserver/docker-swag",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "synapse",
+    "url": "https://github.com/matrix-org/synapse",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Synchronet BBS System",
+    "url": "http://www.synchro.net",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Synology DSM",
+    "url": "https://www.synology.com/dsm",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tailscale",
+    "url": "https://github.com/tailscale/tailscale",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "taxy",
+    "url": "https://github.com/picoHz/taxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "TekCERT",
+    "url": "https://www.kaplansoft.com/tekcert/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "teleport",
+    "url": "https://github.com/gravitational/teleport",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Terraform ACME Provider",
+    "url": "https://registry.terraform.io/providers/vancluever/acme/latest",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tipi",
+    "url": "https://github.com/digital-fabric/tipi",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tlsproxy",
+    "url": "https://github.com/c2FmZQ/tlsproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tokentimer-core",
+    "url": "https://github.com/tokentimerch/tokentimer-core",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tokio-rustls-acme",
+    "url": "https://github.com/n0-computer/tokio-rustls-acme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "torii",
+    "url": "https://github.com/nunoOliveiraqwe/torii",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Traefik",
+    "url": "https://github.com/traefik/traefik",
+    "from": [
+      "acmeclients",
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "traefik"
+  },
+  {
+    "name": "TrueNAS",
+    "url": "https://www.truenas.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "tsdmg",
+    "url": "https://github.com/adrianosela/tsdmg",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "txacme",
+    "url": "https://github.com/mithrandi/txacme",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "txsni",
+    "url": "https://github.com/glyph/txsni",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "uacme",
+    "url": "https://github.com/ndilieto/uacme/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "An ACME client or a server with ACME built in",
+    "slug": "uacme"
+  },
+  {
+    "name": "udm-le",
+    "url": "https://github.com/kchristensen/udm-le",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "unixcharles/acme-client",
+    "url": "https://github.com/unixcharles/acme-client",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "uusec-waf",
+    "url": "https://github.com/Safe3/uusec-waf",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "uwas",
+    "url": "https://github.com/uwaserver/uwas",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "v2",
+    "url": "https://github.com/miniflux/v2",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "vane",
+    "url": "https://github.com/canmi21/vane",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Vesta Control Panel",
+    "url": "https://vestacp.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Virtualmin Web Hosting Control Panel",
+    "url": "https://www.virtualmin.com/",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "VKProxy",
+    "url": "https://github.com/fs7744/VKProxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "webdav",
+    "url": "https://github.com/hacdias/webdav",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "webinoly",
+    "url": "https://github.com/QROkes/webinoly",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "WildFly Application Server",
+    "url": "https://wildfly-security.github.io/wildfly-elytron/blog/obtaining-certificates-from-lets-encrypt-using-the-wildfly-cli",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "win-acme",
+    "url": "https://www.win-acme.com",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": "include",
+    "reason": "ACME client for Windows",
+    "slug": "win-acme"
+  },
+  {
+    "name": "WinCertes Windows client",
+    "url": "https://github.com/aloopkin/WinCertes",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "x509",
+    "url": "https://github.com/voltone/x509",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "x/crypto/acme",
+    "url": "https://github.com/golang/crypto",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Xray-core",
+    "url": "https://github.com/XTLS/Xray-core",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Yet another ACME client",
+    "url": "https://github.com/afosto/yaac",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "yunohost",
+    "url": "https://github.com/YunoHost/yunohost",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Zappa",
+    "url": "https://github.com/zappa/Zappa?tab=readme-ov-file#deploying-to-a-domain-with-a-lets-encrypt-certificate-http-auth",
+    "from": [
+      "letsencrypt"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "Zimbra",
+    "url": "https://www.zimbra.com/",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  },
+  {
+    "name": "zoraxy",
+    "url": "https://github.com/tobychui/zoraxy",
+    "from": [
+      "manual"
+    ],
+    "decision": null,
+    "reason": ""
+  }
+]
