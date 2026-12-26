@@ -1,0 +1,47 @@
+{
+  "slug": "auto-encrypt",
+  "name": "Auto Encrypt",
+  "kind": "library",
+  "summary": "Node.js module that replaces https.createServer with a version that gets and renews its own Let's Encrypt certificate. It uses only the short-lived profile of about 160 hours and can also cover the IPv4 and IPv6 addresses of the server.",
+  "website": "https://codeberg.org/small-tech/auto-encrypt",
+  "repo": {
+    "host": "gitea",
+    "origin": "https://codeberg.org",
+    "path": "small-tech/auto-encrypt"
+  },
+  "platforms": [
+    "Node.js"
+  ],
+  "language": "JavaScript",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "fishball-acme",
+    "certmagic",
+    "caddy"
+  ],
+  "goodFor": "Personal sites and small web apps that serve HTTPS directly from Node.js.",
+  "limits": "Works only with Let's Encrypt, runs one server per process, and is not supported on Windows.",
+  "sources": [
+    {
+      "url": "https://codeberg.org/small-tech/auto-encrypt/src/branch/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/auto-encrypt/src/branch/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/auto-encrypt/src/branch/main/package.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

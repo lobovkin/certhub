@@ -1,0 +1,57 @@
+{
+  "slug": "simple-acme-dns",
+  "name": "simple_acme_dns",
+  "kind": "library",
+  "summary": "Python module that covers only the dns-01 challenge, on top of the acme package from the Certbot project. It creates keys, requests and revokes certificates, and checks that the TXT records are visible; your code updates the DNS zone.",
+  "website": "https://github.com/jaredhendrickson13/simple_acme_dns",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "jaredhendrickson13/simple_acme_dns"
+  },
+  "docs": "https://jaredhendrickson13.github.io/simple_acme_dns/",
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/simple-acme-dns/"
+    }
+  ],
+  "platforms": [
+    "Python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acme-sh",
+    "certbot"
+  ],
+  "limits": "No DNS provider integrations are included.",
+  "sources": [
+    {
+      "url": "https://github.com/jaredhendrickson13/simple_acme_dns/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jaredhendrickson13/simple_acme_dns/blob/master/simple_acme_dns/__init__.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jaredhendrickson13/simple_acme_dns/blob/master/setup.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://jaredhendrickson13.github.io/simple_acme_dns/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "fishball-acme",
+  "name": "@fishballpkg/acme",
+  "kind": "library",
+  "summary": "TypeScript library with no dependencies, built on the standard WebCrypto and fetch interfaces, so the same code runs on Deno and Node.js. A ready-made workflow orders a certificate, waits for the DNS record to appear and finalises the order.",
+  "website": "https://github.com/fishballapp/acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fishballapp/acme"
+  },
+  "packages": [
+    {
+      "label": "JSR",
+      "url": "https://jsr.io/@fishballpkg/acme"
+    }
+  ],
+  "platforms": [
+    "Deno",
+    "Node.js"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "auto-encrypt",
+    "node-acme-client",
+    "lego"
+  ],
+  "limits": "Certificate revocation is not implemented yet, and tls-alpn-01 is not planned.",
+  "sources": [
+    {
+      "url": "https://github.com/fishballapp/acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fishballapp/acme/blob/main/src/AcmeChallenge.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fishballapp/acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://jsr.io/@fishballpkg/acme",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

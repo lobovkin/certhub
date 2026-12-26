@@ -1,0 +1,47 @@
+{
+  "slug": "ansible-acme-sh",
+  "name": "ansible-acme-sh",
+  "kind": "plugin",
+  "summary": "Ansible role that installs acme.sh, requests certificates through its DNS provider hooks and copies them to a chosen directory. A cron job managed by acme.sh takes care of renewal.",
+  "website": "https://github.com/nickjj/ansible-acme-sh",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nickjj/ansible-acme-sh"
+  },
+  "platforms": [
+    "Ansible",
+    "Linux"
+  ],
+  "language": null,
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "ansible-terraform"
+  ],
+  "alternatives": [
+    "geerlingguy-certbot",
+    "telekom-ansible-acme",
+    "ansible-acme-certificate"
+  ],
+  "wraps": "acme.sh",
+  "goodFor": "Servers where certificates must exist before the web server is set up.",
+  "limits": "DNS challenges are the only supported method.",
+  "sources": [
+    {
+      "url": "https://github.com/nickjj/ansible-acme-sh/blob/HEAD/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nickjj/ansible-acme-sh/blob/HEAD/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "puppet-letsencrypt",
+  "name": "puppet-letsencrypt",
+  "kind": "plugin",
+  "summary": "Puppet module maintained by Vox Pupuli that installs Certbot and declares certificates as Puppet resources. It can add cron jobs for renewal, run hook commands and set up Certbot plugins for Apache, nginx and several DNS providers.",
+  "website": "https://github.com/voxpupuli/puppet-letsencrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "voxpupuli/puppet-letsencrypt"
+  },
+  "packages": [
+    {
+      "label": "Puppet Forge",
+      "url": "https://forge.puppet.com/modules/puppet/letsencrypt/readme"
+    }
+  ],
+  "platforms": [
+    "Puppet",
+    "Linux",
+    "BSD"
+  ],
+  "language": "Ruby",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "chef-acme",
+    "geerlingguy-certbot",
+    "certbot"
+  ],
+  "wraps": "Certbot",
+  "limits": "Renewal cron jobs are not created unless you turn them on.",
+  "sources": [
+    {
+      "url": "https://github.com/voxpupuli/puppet-letsencrypt/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/voxpupuli/puppet-letsencrypt/blob/master/REFERENCE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/voxpupuli/puppet-letsencrypt/blob/master/manifests/certonly.pp",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/voxpupuli/puppet-letsencrypt/blob/master/metadata.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

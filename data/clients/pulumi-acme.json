@@ -1,0 +1,56 @@
+{
+  "slug": "pulumi-acme",
+  "name": "Pulumi ACME Provider",
+  "kind": "plugin",
+  "summary": "Pulumi provider that manages ACME accounts and certificates as resources, with packages for Node.js, Python, Go and .NET. It is built as a bridge to the Terraform ACME provider.",
+  "website": "https://www.pulumi.com/registry/packages/acme/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "pulumiverse/pulumi-acme"
+  },
+  "docs": "https://www.pulumi.com/registry/packages/acme/api-docs/certificate/",
+  "platforms": [
+    "Pulumi"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "terraform-acme",
+    "lego",
+    "ansible-acme-certificate"
+  ],
+  "sources": [
+    {
+      "url": "https://www.pulumi.com/registry/packages/acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.pulumi.com/registry/packages/acme/api-docs/certificate/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.pulumi.com/registry/packages/acme/api-docs/registration/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pulumiverse/pulumi-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pulumiverse/pulumi-acme/blob/main/provider/go.mod",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

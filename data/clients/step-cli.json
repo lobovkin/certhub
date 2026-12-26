@@ -1,0 +1,59 @@
+{
+  "slug": "step-cli",
+  "name": "step CLI",
+  "kind": "client",
+  "summary": "Command-line toolkit for certificates and keys from Smallstep, and the companion client of the step-ca authority. It can also request a certificate from any other ACME authority, using a standalone listener or a webroot.",
+  "website": "https://smallstep.com/cli/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "smallstep/cli"
+  },
+  "docs": "https://smallstep.com/docs/step-cli/reference/ca/certificate/",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "certbot",
+    "acme-sh"
+  ],
+  "goodFor": "Teams that run their own step-ca authority.",
+  "limits": "It does not support DNS validation, so it cannot request wildcard certificates.",
+  "sources": [
+    {
+      "url": "https://smallstep.com/docs/step-cli/reference/ca/certificate/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/smallstep/cli/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/smallstep/cli/blob/master/utils/cautils/acmeutils.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/smallstep/cli/blob/master/command/ca/renew.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://smallstep.com/docs/step-cli/installation/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

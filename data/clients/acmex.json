@@ -1,0 +1,50 @@
+{
+  "slug": "acmex",
+  "name": "acmex",
+  "kind": "server",
+  "summary": "Self-hosted certificate manager with a web interface in Chinese. It orders certificates from ACME v2 authorities, renews them, and can copy them to several targets over FTP or SSH, to IIS, or to the BaoTa hosting panel.",
+  "website": "https://github.com/sometiny/acmex",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "sometiny/acmex"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": null,
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "allinssl",
+    "certmate",
+    "cert-warden"
+  ],
+  "limits": "The repository holds only documentation and binary releases, without source code or a license file.",
+  "sources": [
+    {
+      "url": "https://github.com/sometiny/acmex/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sometiny/acmex/blob/main/UPGRADE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sometiny/acmex/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

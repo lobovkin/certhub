@@ -1,0 +1,58 @@
+{
+  "slug": "cert-warden",
+  "name": "Cert Warden",
+  "kind": "server",
+  "summary": "Self-hosted server that keeps keys, ACME accounts and certificates in one place and renews them. Other machines fetch their certificate and key with an API call, so they do not need an ACME client of their own.",
+  "website": "https://www.certwarden.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "gregtwallace/certwarden"
+  },
+  "docs": "https://www.certwarden.com/docs/introduction/",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certmate",
+    "allinssl",
+    "acmex"
+  ],
+  "limits": "The license permits personal, non-commercial use only.",
+  "sources": [
+    {
+      "url": "https://www.certwarden.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certwarden.com/docs/user_interface/certificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gregtwallace/certwarden/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certwarden.com/docs/getting_started/installing/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gregtwallace/certwarden/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

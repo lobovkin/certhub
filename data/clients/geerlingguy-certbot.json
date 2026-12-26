@@ -1,0 +1,46 @@
+{
+  "slug": "geerlingguy-certbot",
+  "name": "geerlingguy.certbot",
+  "kind": "plugin",
+  "summary": "Ansible role that installs Certbot from a distribution package, Snap or source, and adds a daily cron job for renewal. It can also request new certificates with Certbot's standalone or webroot method.",
+  "website": "https://github.com/geerlingguy/ansible-role-certbot",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "geerlingguy/ansible-role-certbot"
+  },
+  "platforms": [
+    "Ansible",
+    "Linux"
+  ],
+  "language": null,
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "ansible-terraform"
+  ],
+  "alternatives": [
+    "ansible-acme-sh",
+    "telekom-ansible-acme",
+    "ansible-acme-certificate"
+  ],
+  "wraps": "Certbot",
+  "limits": "The built-in certificate generation covers only the standalone and webroot methods.",
+  "sources": [
+    {
+      "url": "https://github.com/geerlingguy/ansible-role-certbot/blob/HEAD/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/geerlingguy/ansible-role-certbot/blob/HEAD/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

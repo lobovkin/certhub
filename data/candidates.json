@@ -43,8 +43,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "TypeScript library that implements the ACME v2 client flow.",
+    "slug": "fishball-acme"
   },
   {
     "name": "acme",
@@ -52,8 +53,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "C# library with an ACME v2 client, but the last human commit is from September 2020 and it has 8 stars."
   },
   {
     "name": "acme2 (Rust)",
@@ -61,8 +62,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "Rust ACME v2 client library with no activity since May 2022 and 23 stars."
   },
   {
     "name": "ACME4J",
@@ -194,8 +195,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is an ACME v2 client that runs entirely in a web page.",
+    "slug": "acme-html-client"
   },
   {
     "name": "acme-lib (Rust)",
@@ -203,8 +205,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Rust library that issues certificates over ACME v2, with a commit in November 2025.",
+    "slug": "acme-lib"
   },
   {
     "name": "acme-lw",
@@ -232,8 +235,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Rust library for ACME v2, a released and active fork of acme-lib.",
+    "slug": "acme-micro"
   },
   {
     "name": "acme-nginx",
@@ -351,8 +355,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a self-hosted web panel that issues and renews certificates over ACME v2.",
+    "slug": "acmex"
   },
   {
     "name": "acme-yg",
@@ -370,8 +375,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Go library that implements the RFC 8555 client side.",
+    "slug": "acmez"
   },
   {
     "name": "addons",
@@ -397,8 +403,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "The Aegir module gets Let's Encrypt certificates with a bundled copy of dehydrated 0.6.5, but it was moved to an archive group and its last commit is from April 2023."
   },
   {
     "name": "Aerys",
@@ -425,8 +431,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a web platform that issues and renews certificates over ACME with the lego library.",
+    "slug": "allinssl"
   },
   {
     "name": "Angie ACME module",
@@ -443,8 +450,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The module orders and renews certificates over ACME v2 from an Ansible playbook.",
+    "slug": "ansible-acme-certificate"
   },
   {
     "name": "ansible-acme-sh",
@@ -452,8 +460,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The role installs acme.sh, issues certificates with it and sets up its renewal cron job.",
+    "slug": "ansible-acme-sh"
   },
   {
     "name": "Ansible collection: acme",
@@ -461,8 +470,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The collection's role creates keys, solves the challenge and orders or renews certificates over ACME v2.",
+    "slug": "telekom-ansible-acme"
   },
   {
     "name": "ansible-role-certbot",
@@ -470,8 +480,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The role installs Certbot, can generate certificates with it and schedules their renewal.",
+    "slug": "geerlingguy-certbot"
   },
   {
     "name": "Apache httpd",
@@ -534,8 +545,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It gives pods certificates from an internal step-ca authority through its own admission webhook, and its documentation describes no use of ACME."
   },
   {
     "name": "Auto Encrypt",
@@ -543,8 +554,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Node.js library with its own ACME client that issues and renews certificates for HTTPS servers.",
+    "slug": "auto-encrypt"
   },
   {
     "name": "Automatoes",
@@ -562,8 +574,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Go library that gives HTTP handlers automatic certificates and renewal through autocert.",
+    "slug": "gin-autotls"
   },
   {
     "name": "Az-Acme",
@@ -693,8 +706,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "It issues and renews certificates with Certbot or lego and stores them in git, but the repository is archived and has fewer than 100 stars."
   },
   {
     "name": "certificaat",
@@ -740,8 +753,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a hosted service that issues and renews certificates over ACME for its customers.",
+    "slug": "certkit"
   },
   {
     "name": "certmagic",
@@ -749,8 +763,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Go library that obtains and renews certificates over ACME, used by Caddy.",
+    "slug": "certmagic"
   },
   {
     "name": "cert-manager",
@@ -769,8 +784,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is an operator that requests, reissues and revokes Let's Encrypt certificates over ACME v2.",
+    "slug": "certman-operator"
   },
   {
     "name": "certmate",
@@ -778,8 +794,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a self-hosted certificate manager that issues and renews over ACME by running Certbot.",
+    "slug": "certmate"
   },
   {
     "name": "CertMatica",
@@ -796,8 +813,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Helm chart that issues and renews certificates in Kubernetes by running acme.sh.",
+    "slug": "math-nao-certs"
   },
   {
     "name": "CertSage",
@@ -815,8 +833,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a self-hosted server with its own ACME v2 implementation that issues and renews certificates.",
+    "slug": "cert-warden"
   },
   {
     "name": "ceryx",
@@ -833,8 +852,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The cookbook requests and renews certificates over ACME v2 from Chef recipes.",
+    "slug": "chef-acme"
   },
   {
     "name": "chisel",
@@ -990,8 +1010,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its Let's Encrypt command was removed after version 4.21.0, so current versions only manage DNS records."
   },
   {
     "name": "dnsrobocert",
@@ -1063,8 +1083,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a web platform that can issue and renew certificates over ACME v2 as well as monitor them.",
+    "slug": "domain-admin"
   },
   {
     "name": "dumbproxy",
@@ -1081,8 +1102,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Echo v5 removed its built-in StartAutoTLS, and the documentation now only shows how to connect Go's separate autocert package."
   },
   {
     "name": "eggsampler/acme",
@@ -1090,8 +1111,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Go client library for RFC 8555.",
+    "slug": "eggsampler-acme"
   },
   {
     "name": "ejabberd",
@@ -1108,8 +1130,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its documentation says that only the commercial Ambassador Edge Stack handles ACME natively and that Emissary users must handle ACME themselves."
   },
   {
     "name": "Envoy",
@@ -1154,8 +1176,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "No dated release of the PHP app could be found; the only dated releases on the site belong to a separate WordPress plugin."
   },
   {
     "name": "freshcerts",
@@ -1274,8 +1296,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "JavaScript ACME v2 certificate manager whose last human commit is from August 2020, here and in its upstream repository, with 71 stars."
   },
   {
     "name": "HAProxy",
@@ -1301,8 +1323,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The ingress controller has its own ACME v2 client that issues and renews certificates.",
+    "slug": "n42-gateway"
   },
   {
     "name": "haproxy-manager",
@@ -1373,8 +1396,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its certificate manager orders certificates from external ACME authorities.",
+    "slug": "infisical"
   },
   {
     "name": "instant-acme",
@@ -1382,8 +1406,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Asynchronous Rust client library for RFC 8555, now under djc/instant-acme.",
+    "slug": "instant-acme"
   },
   {
     "name": "intercert",
@@ -1446,8 +1471,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Jetty has no ACME client: its well-known module only serves files that an external client creates."
   },
   {
     "name": "k3s",
@@ -1473,8 +1498,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Kubernetes service with its own ACME v2 client that issues and renews certificates.",
+    "slug": "kcert"
   },
   {
     "name": "kelunik/acme",
@@ -1529,8 +1555,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "No ACME client could be confirmed in the documentation or code of the HAProxy Technologies ingress controller."
   },
   {
     "name": "laravel-lets-encrypt",
@@ -1569,8 +1595,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is an archived certificate manager with more than 100 stars whose ACME plugin orders certificates over ACME v2.",
+    "slug": "lemur"
   },
   {
     "name": "letsencrypt-esxi",
@@ -1743,8 +1770,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Application server with a built-in ACME client that issues and renews certificates.",
+    "slug": "mako-server"
   },
   {
     "name": "ManageEngine Key Manager Plus",
@@ -1907,8 +1935,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its TCP listener can obtain and renew its own TLS certificate over ACME.",
+    "slug": "openbao"
   },
   {
     "name": "OpenBSD acme-client",
@@ -1981,8 +2010,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Payara only ships a script that calls an installed Certbot once and imports the result; it has no ACME client and no renewal."
   },
   {
     "name": "peter_sslers",
@@ -2036,8 +2065,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "There is no ACME code or documentation in the repository."
   },
   {
     "name": "PingWAF",
@@ -2147,8 +2176,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Node.js ACME v2 library; no activity since July 2024, but it has 295 stars.",
+    "slug": "node-acme-client"
   },
   {
     "name": "Pulumi ACME Provider",
@@ -2156,8 +2186,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The provider issues and renews ACME certificates as Pulumi resources.",
+    "slug": "pulumi-acme"
   },
   {
     "name": "puppet-letsencrypt",
@@ -2165,8 +2196,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The module installs Certbot, requests certificates with it and can schedule their renewal.",
+    "slug": "puppet-letsencrypt"
   },
   {
     "name": "QNAP QTS",
@@ -2193,8 +2225,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its single-node Docker install can request its own Let's Encrypt certificate over ACME.",
+    "slug": "rancher"
   },
   {
     "name": "renewc",
@@ -2230,8 +2263,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Rust library that issues and renews certificates over ACME for rustls servers.",
+    "slug": "rustls-acme"
   },
   {
     "name": "rust-rpxy",
@@ -2285,8 +2319,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Node.js HTTPS server template that issues and renews Let's Encrypt certificates itself; its last commit is from 2024-12-28, two days inside the limit.",
+    "slug": "server-ssl-js"
   },
   {
     "name": "sewer",
@@ -2333,8 +2368,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Python library that obtains certificates over ACME v2 with dns-01.",
+    "slug": "simple-acme-dns"
   },
   {
     "name": "sing-box",
@@ -2388,8 +2424,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Go library that runs an HTTPS server with certificates from autocert.",
+    "slug": "sslmgr"
   },
   {
     "name": "ssl-proxy",
@@ -2415,8 +2452,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The repository contains a separate, maintained Rust crate that is an RFC 8555 client.",
+    "slug": "stdx-acme"
   },
   {
     "name": "Step CLI",
@@ -2425,8 +2463,9 @@
       "acmeclients",
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its ca certificate command requests certificates from any ACME v2 authority.",
+    "slug": "step-cli"
   },
   {
     "name": "strato-certbot",
@@ -2461,8 +2500,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "BBS server that includes its own ACME v2 client module with renewal.",
+    "slug": "synchronet"
   },
   {
     "name": "Synology DSM",
@@ -2515,8 +2555,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The provider issues and renews ACME v2 certificates as Terraform resources.",
+    "slug": "terraform-acme"
   },
   {
     "name": "tipi",
@@ -2524,8 +2565,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Ruby web server that requests certificates over ACME, although the README calls the feature work in progress.",
+    "slug": "tipi"
   },
   {
     "name": "tlsproxy",
@@ -2542,8 +2584,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its agents issue and renew certificates over ACME by running Certbot or acme.sh.",
+    "slug": "tokentimer"
   },
   {
     "name": "tokio-rustls-acme",
@@ -2551,8 +2594,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Rust library that issues and renews certificates over ACME for Tokio servers.",
+    "slug": "tokio-rustls-acme"
   },
   {
     "name": "torii",
@@ -2598,8 +2642,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Twisted ACME library with ACME v2 support on its main branch, now under twisted/txacme.",
+    "slug": "txacme"
   },
   {
     "name": "txsni",
@@ -2607,8 +2652,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It selects certificates by host name for Twisted servers and contains no ACME code."
   },
   {
     "name": "uacme",
@@ -2726,8 +2771,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Java application server with ACME certificate commands built into its management CLI.",
+    "slug": "wildfly"
   },
   {
     "name": "win-acme",
@@ -2755,8 +2801,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It is an Elixir library for handling X.509 certificates and has no ACME support."
   },
   {
     "name": "x/crypto/acme",
@@ -2764,8 +2810,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The Go project's acme and autocert packages obtain and renew certificates over ACME v2.",
+    "slug": "go-crypto-acme"
   },
   {
     "name": "Xray-core",
@@ -2801,8 +2848,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The built-in Let's Encrypt code still sends ACME v1 messages such as new-reg and new-cert, and the linked HTTP guide uses an external client."
   },
   {
     "name": "Zimbra",

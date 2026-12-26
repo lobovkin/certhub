@@ -1,0 +1,55 @@
+{
+  "slug": "terraform-acme",
+  "name": "Terraform ACME Provider",
+  "kind": "plugin",
+  "summary": "Terraform provider that treats ACME accounts and certificates as resources. It uses the lego library for DNS, HTTP and TLS challenges, and renews a certificate when a run finds it close to expiry.",
+  "website": "https://registry.terraform.io/providers/vancluever/acme/latest",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "vancluever/terraform-provider-acme"
+  },
+  "docs": "https://github.com/vancluever/terraform-provider-acme/blob/main/docs/resources/certificate.md",
+  "platforms": [
+    "Terraform"
+  ],
+  "language": "Go",
+  "license": "MPL-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "ansible-terraform"
+  ],
+  "alternatives": [
+    "pulumi-acme",
+    "lego",
+    "ansible-acme-certificate"
+  ],
+  "limits": "The provider is in long-term maintenance: fixes and lego updates continue, but no major features will be added.",
+  "sources": [
+    {
+      "url": "https://github.com/vancluever/terraform-provider-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/vancluever/terraform-provider-acme/blob/main/docs/resources/certificate.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/vancluever/terraform-provider-acme/blob/main/docs/resources/registration.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/vancluever/terraform-provider-acme/blob/main/docs/long-term-maintenance.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

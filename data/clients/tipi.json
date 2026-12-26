@@ -1,0 +1,51 @@
+{
+  "slug": "tipi",
+  "name": "Tipi",
+  "kind": "server",
+  "summary": "HTTP server for Ruby applications, including Rack apps, that ends TLS connections itself. In its full-service mode it requests a certificate from Let's Encrypt when a host name is first used and keeps it in a SQLite file.",
+  "website": "https://github.com/digital-fabric/tipi",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "digital-fabric/tipi"
+  },
+  "packages": [
+    {
+      "label": "RubyGems",
+      "url": "https://rubygems.org/gems/tipi"
+    }
+  ],
+  "platforms": [
+    "Ruby"
+  ],
+  "language": "Ruby",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik"
+  ],
+  "limits": "The README marks automatic certificates as work in progress, and the code does not renew them ahead of expiry.",
+  "sources": [
+    {
+      "url": "https://github.com/digital-fabric/tipi/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/digital-fabric/tipi/blob/master/lib/tipi/acme.rb",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/digital-fabric/tipi/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

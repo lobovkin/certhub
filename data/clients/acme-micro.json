@@ -1,0 +1,52 @@
+{
+  "slug": "acme-micro",
+  "name": "acme-micro",
+  "kind": "library",
+  "summary": "Fork of the Rust crate acme-lib with the storage layer removed: the calling program keeps the account key and the certificate itself. Calls are blocking and cryptography comes from OpenSSL.",
+  "website": "https://github.com/kpcyrd/acme-micro",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kpcyrd/acme-micro"
+  },
+  "docs": "https://docs.rs/acme-micro/latest/acme_micro/",
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "instant-acme",
+    "acme-lib",
+    "rustls-acme"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/kpcyrd/acme-micro/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-micro/blob/main/src/api.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-micro/blob/main/src/order/auth.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-micro/blob/main/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "txacme",
+  "name": "txacme",
+  "kind": "library",
+  "summary": "ACME client library for Twisted, the event-driven networking framework for Python. A background service checks stored certificates and reissues them before they expire; custom classes decide where certificates are kept and how challenges are answered.",
+  "website": "https://github.com/twisted/txacme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "twisted/txacme"
+  },
+  "docs": "https://txacme.readthedocs.io/en/stable/",
+  "platforms": [
+    "Python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "simple-acme-dns",
+    "certbot",
+    "lego"
+  ],
+  "limits": "ACME v2 support is only in the unreleased 2.0 code on GitHub; the PyPI release, 0.9.3 from 2020, speaks ACME v1.",
+  "sources": [
+    {
+      "url": "https://github.com/twisted/txacme/blob/trunk/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/twisted/txacme/blob/trunk/docs/using.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/twisted/txacme/blob/trunk/src/txacme/newsfragments/151.feature",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/twisted/txacme/blob/trunk/setup.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pypi.org/project/txacme/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

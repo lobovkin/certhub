@@ -1,0 +1,53 @@
+{
+  "slug": "node-acme-client",
+  "name": "acme-client (Node.js)",
+  "kind": "library",
+  "summary": "ACME client module for Node.js. An automatic mode runs the complete order through two callbacks, and separate methods cover each protocol step; keys are made with the native Node.js crypto functions.",
+  "website": "https://github.com/publishlab/node-acme-client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "publishlab/node-acme-client"
+  },
+  "docs": "https://github.com/publishlab/node-acme-client/blob/master/docs/client.md",
+  "platforms": [
+    "Node.js"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "fishball-acme",
+    "auto-encrypt",
+    "lego"
+  ],
+  "limits": "The latest release, 5.4.0, dates from July 2024.",
+  "sources": [
+    {
+      "url": "https://github.com/publishlab/node-acme-client/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/publishlab/node-acme-client/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/publishlab/node-acme-client/blob/master/src/verify.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/publishlab/node-acme-client/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

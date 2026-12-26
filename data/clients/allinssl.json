@@ -1,0 +1,55 @@
+{
+  "slug": "allinssl",
+  "name": "ALLinSSL",
+  "kind": "server",
+  "summary": "Web platform that chains requesting, renewing, deploying and monitoring certificates into workflows. Deployment targets include Chinese cloud providers, CDNs and hosting panels such as BaoTa and 1Panel. Issuing uses the lego library.",
+  "website": "https://allinssl.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "allinssl/allinssl"
+  },
+  "docs": "https://allinssl.com/guide/getting-started",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/allinssl/allinssl"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certmate",
+    "cert-warden",
+    "acmex"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/allinssl/allinssl/blob/HEAD/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/allinssl/allinssl/blob/HEAD/backend/internal/cert/apply/apply.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://allinssl.com/guide/getting-started",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

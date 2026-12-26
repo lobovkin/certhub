@@ -1,0 +1,59 @@
+{
+  "slug": "ansible-acme-certificate",
+  "name": "Ansible acme_certificate",
+  "kind": "plugin",
+  "summary": "Ansible module in the community.crypto collection that orders certificates from any ACME v2 authority. It runs twice: the first run returns the challenge data, your own tasks publish it, and the second run fetches the certificate.",
+  "website": "https://docs.ansible.com/ansible/latest/collections/community/crypto/acme_certificate_module.html",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "ansible-collections/community.crypto"
+  },
+  "docs": "https://docs.ansible.com/ansible/latest/collections/community/crypto/acme_certificate_module.html",
+  "platforms": [
+    "Ansible"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "ansible-terraform"
+  ],
+  "alternatives": [
+    "telekom-ansible-acme",
+    "ansible-acme-sh",
+    "geerlingguy-certbot"
+  ],
+  "limits": "The module does not publish the challenge itself; the playbook has to do that between the two runs.",
+  "sources": [
+    {
+      "url": "https://docs.ansible.com/ansible/latest/collections/community/crypto/acme_certificate_module.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ansible-collections/community.crypto/blob/main/plugins/modules/acme_certificate.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ansible-collections/community.crypto/blob/main/plugins/modules/acme_certificate_renewal_info.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ansible-collections/community.crypto/blob/main/plugins/modules/acme_account.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ansible-collections/community.crypto/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

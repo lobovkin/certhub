@@ -1,0 +1,49 @@
+{
+  "slug": "acmez",
+  "name": "ACMEz",
+  "kind": "library",
+  "summary": "Go implementation of the ACME protocol that obtains certificates but does not store or renew them. It has a high-level package for the whole order flow and a low-level one for single protocol operations; the program supplies the challenge solvers.",
+  "website": "https://github.com/mholt/acmez",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mholt/acmez"
+  },
+  "docs": "https://pkg.go.dev/github.com/mholt/acmez/v3",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certmagic",
+    "lego",
+    "eggsampler-acme"
+  ],
+  "limits": "It does not manage renewal; its author points to CertMagic for that.",
+  "sources": [
+    {
+      "url": "https://github.com/mholt/acmez/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mholt/acmez/blob/master/acme/authorization.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mholt/acmez/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

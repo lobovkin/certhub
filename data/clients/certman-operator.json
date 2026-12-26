@@ -1,0 +1,47 @@
+{
+  "slug": "certman-operator",
+  "name": "Certman Operator",
+  "kind": "client",
+  "summary": "Kubernetes operator that Red Hat uses to manage Let's Encrypt certificates for OpenShift Dedicated clusters. It reacts to cluster records of the Hive operator, answers the DNS challenge and reissues certificates before they expire.",
+  "website": "https://github.com/openshift/certman-operator",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "openshift/certman-operator"
+  },
+  "platforms": [
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cert-manager",
+    "kcert",
+    "math-nao-certs"
+  ],
+  "goodFor": "Fleets of OpenShift clusters that are managed with Hive.",
+  "limits": "It requires Hive, and its own README recommends other tools for general certificate management.",
+  "sources": [
+    {
+      "url": "https://github.com/openshift/certman-operator/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openshift/certman-operator/blob/master/controllers/clusterdeployment/clusterdeployment_controller.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openshift/certman-operator/blob/master/go.mod",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

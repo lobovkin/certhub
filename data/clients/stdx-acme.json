@@ -1,0 +1,54 @@
+{
+  "slug": "stdx-acme",
+  "name": "stdx acme",
+  "kind": "library",
+  "summary": "ACME client crate inside stdx, an unofficial extended standard library for Rust. It is asynchronous, uses reqwest for HTTP and the cryptography crates of the same project, and is imported from the Git repository instead of crates.io.",
+  "website": "https://github.com/rust-stdx/stdx",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "rust-stdx/stdx"
+  },
+  "docs": "https://rust-stdx.github.io/stdx/acme/",
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "instant-acme",
+    "acme-micro",
+    "rustls-acme"
+  ],
+  "goodFor": "Rust projects that already take other packages from stdx.",
+  "activityPath": "acme",
+  "sources": [
+    {
+      "url": "https://github.com/rust-stdx/stdx/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rust-stdx/stdx/blob/main/acme/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rust-stdx/stdx/blob/main/acme/types.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rust-stdx/stdx/blob/main/acme/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

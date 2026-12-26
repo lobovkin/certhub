@@ -1,0 +1,47 @@
+{
+  "slug": "sslmgr",
+  "name": "sslmgr",
+  "kind": "library",
+  "summary": "Small Go package that wraps the autocert manager and an HTTP server in one object. It answers challenges on the HTTP port, serves HTTPS, and shuts down cleanly on a stop signal.",
+  "website": "https://github.com/adrianosela/sslmgr",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "adrianosela/sslmgr"
+  },
+  "docs": "https://pkg.go.dev/github.com/adrianosela/sslmgr",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "gin-autotls",
+    "certmagic",
+    "go-crypto-acme"
+  ],
+  "limits": "The certificate authority cannot be changed from the autocert default, Let's Encrypt.",
+  "sources": [
+    {
+      "url": "https://github.com/adrianosela/sslmgr/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/adrianosela/sslmgr/blob/master/server.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/adrianosela/sslmgr/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

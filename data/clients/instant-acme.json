@@ -1,0 +1,53 @@
+{
+  "slug": "instant-acme",
+  "name": "instant-acme",
+  "kind": "library",
+  "summary": "Asynchronous ACME client crate for Rust, built on Tokio and rustls. Account credentials can be serialised and restored, and several orders can be processed at the same time.",
+  "website": "https://github.com/djc/instant-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "djc/instant-acme"
+  },
+  "docs": "https://docs.rs/instant-acme/latest/instant_acme/",
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "rustls-acme",
+    "acme-micro",
+    "tokio-rustls-acme"
+  ],
+  "goodFor": "Rust services that issue certificates for many customer domains.",
+  "sources": [
+    {
+      "url": "https://github.com/djc/instant-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/djc/instant-acme/blob/main/src/types.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/djc/instant-acme/blob/main/tests/pebble.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/djc/instant-acme/blob/main/examples/provision.rs",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

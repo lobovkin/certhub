@@ -1,0 +1,56 @@
+{
+  "slug": "openbao",
+  "name": "OpenBao",
+  "kind": "server",
+  "summary": "Secrets management server under the Linux Foundation. Its listener can get and renew its own TLS certificate over ACME, and its PKI engine can act as an ACME server for other clients.",
+  "website": "https://openbao.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "openbao/openbao"
+  },
+  "docs": "https://openbao.org/docs/configuration/listener/tcp/",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MPL-2.0",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "infisical",
+    "caddy",
+    "step-cli"
+  ],
+  "limits": "As a client, it obtains certificates only for its own listeners.",
+  "activityPath": "internal/helper/listenerutil/tls_acme.go",
+  "sources": [
+    {
+      "url": "https://openbao.org/docs/configuration/listener/tcp/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openbao/openbao/blob/main/internal/helper/listenerutil/tls_acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openbao/openbao/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://openbao.org/docs/install/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

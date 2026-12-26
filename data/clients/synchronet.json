@@ -1,0 +1,55 @@
+{
+  "slug": "synchronet",
+  "name": "Synchronet BBS",
+  "kind": "server",
+  "summary": "Bulletin board system with its own web, mail and terminal servers. Its LetSyncrypt module, run as a daily timed event, requests a certificate over ACME v2, renews it after two thirds of its lifetime and installs it for the TLS services.",
+  "website": "https://www.synchro.net",
+  "repo": {
+    "host": "gitlab",
+    "origin": "https://gitlab.synchro.net",
+    "path": "main/sbbs"
+  },
+  "docs": "https://wiki.synchro.net/module:letsyncrypt",
+  "platforms": [
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "language": "C++",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "certbot"
+  ],
+  "goodFor": "Operators of a Synchronet board who want HTTPS without a separate client.",
+  "limits": "The Synchronet web server must be reachable from the internet on TCP port 80.",
+  "activityPath": "exec/letsyncrypt.js",
+  "sources": [
+    {
+      "url": "https://wiki.synchro.net/module:letsyncrypt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.synchro.net/main/sbbs/-/blob/master/exec/letsyncrypt.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://wiki.synchro.net/install:index",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.synchro.net/copyright.html",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

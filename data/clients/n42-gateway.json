@@ -1,0 +1,51 @@
+{
+  "slug": "n42-gateway",
+  "name": "N42 Gateway",
+  "kind": "server",
+  "summary": "Ingress and Gateway API controller for Kubernetes that configures HAProxy, formerly named HAProxy Ingress. A built-in ACME signer can request and renew certificates for annotated ingress objects without another controller.",
+  "website": "https://n42-gateway.github.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "n42-gateway/n42-gateway"
+  },
+  "docs": "https://n42-gateway.github.io/docs/configuration/keys/#acme",
+  "platforms": [
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "kubernetes",
+    "haproxy"
+  ],
+  "alternatives": [
+    "cert-manager",
+    "traefik",
+    "kcert"
+  ],
+  "limits": "The ACME signer is off by default and needs extra cluster permissions to write secrets.",
+  "activityPath": "pkg/acme",
+  "sources": [
+    {
+      "url": "https://n42-gateway.github.io/docs/configuration/keys/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/n42-gateway/n42-gateway/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/n42-gateway/n42-gateway/blob/master/pkg/acme/client.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

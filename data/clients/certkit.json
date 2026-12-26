@@ -1,0 +1,58 @@
+{
+  "slug": "certkit",
+  "name": "CertKit",
+  "kind": "service",
+  "summary": "Commercial hosted service that orders certificates centrally over ACME. You delegate the challenge name with one CNAME record, and an agent on your network installs the renewed certificates on servers and appliances.",
+  "website": "https://www.certkit.io/",
+  "docs": "https://www.certkit.io/docs/",
+  "platforms": [
+    "Windows",
+    "Linux",
+    "Docker"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "certmate",
+    "cert-warden",
+    "allinssl"
+  ],
+  "goodFor": "Networks with appliances that cannot run an ACME client themselves.",
+  "limits": "The free plan is limited to personal, non-commercial use.",
+  "manual": {
+    "lastActivity": "2026-12-16",
+    "evidence": "https://www.certkit.io/blog/account-wide-deployment-templates",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.certkit.io/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certkit.io/how-it-works",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certkit.io/docs/issuers/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certkit.io/docs/ari-renewals/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.certkit.io/docs/agents/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "kcert",
+  "name": "KCert",
+  "kind": "client",
+  "summary": "Certificate manager for Kubernetes that runs as one service and needs no custom resource definitions. It watches labelled ingress objects, requests certificates for them, renews them and offers a small web page with status details.",
+  "website": "https://github.com/nabsul/kcert",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nabsul/kcert"
+  },
+  "platforms": [
+    "Kubernetes"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "kubernetes"
+  ],
+  "alternatives": [
+    "cert-manager",
+    "math-nao-certs",
+    "n42-gateway"
+  ],
+  "goodFor": "Small clusters where cert-manager is more than is needed.",
+  "limits": "DNS validation works only with AWS Route53 and Cloudflare.",
+  "sources": [
+    {
+      "url": "https://github.com/nabsul/kcert/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nabsul/kcert/blob/main/KCert/Services/AcmeClient.cs",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

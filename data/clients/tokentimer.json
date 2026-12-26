@@ -1,0 +1,49 @@
+{
+  "slug": "tokentimer",
+  "name": "TokenTimer",
+  "kind": "server",
+  "summary": "Self-hosted platform that tracks when certificates, secrets, tokens and licenses expire. Agents on your own hosts can issue and renew certificates by running Certbot or acme.sh, then install them and check what the server presents.",
+  "website": "https://tokentimer.ch/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tokentimerch/tokentimer-core"
+  },
+  "docs": "https://tokentimer.ch/docs/self-hosted/certificates",
+  "platforms": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "JavaScript",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certmate",
+    "allinssl",
+    "domain-admin"
+  ],
+  "wraps": "Certbot or acme.sh",
+  "limits": "The bundled agent supports only DNS validation.",
+  "sources": [
+    {
+      "url": "https://github.com/tokentimerch/tokentimer-core/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tokentimerch/tokentimer-core/blob/main/docs/certops/agent/dns-and-acme.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tokentimerch/tokentimer-core/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

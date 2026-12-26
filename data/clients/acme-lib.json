@@ -1,0 +1,53 @@
+{
+  "slug": "acme-lib",
+  "name": "acme-lib",
+  "kind": "library",
+  "summary": "Synchronous Rust crate for ordering certificates, based on OpenSSL and blocking HTTP calls. It can store account keys and certificates through a persistence interface, with a file-based implementation included.",
+  "website": "https://github.com/algesten/acme-lib",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "algesten/acme-lib"
+  },
+  "docs": "https://docs.rs/acme-lib/latest/acme_lib/",
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "instant-acme",
+    "acme-micro",
+    "rustls-acme"
+  ],
+  "limits": "The author states in the README that the code is old and that the project needs help with maintenance.",
+  "sources": [
+    {
+      "url": "https://github.com/algesten/acme-lib/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/algesten/acme-lib/blob/master/src/api.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/algesten/acme-lib/blob/master/src/order/auth.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/algesten/acme-lib/blob/master/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

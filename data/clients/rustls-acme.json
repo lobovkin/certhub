@@ -1,0 +1,47 @@
+{
+  "slug": "rustls-acme",
+  "name": "rustls-acme",
+  "kind": "library",
+  "summary": "Rust crate that adds certificate issuance and renewal to servers using rustls. It is not tied to one async runtime and starts no background tasks: the work happens while the program polls its stream of connections.",
+  "website": "https://github.com/FlorianUekermann/rustls-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "FlorianUekermann/rustls-acme"
+  },
+  "docs": "https://docs.rs/rustls-acme/latest/rustls_acme/",
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0 OR MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "tokio-rustls-acme",
+    "instant-acme",
+    "certmagic"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/FlorianUekermann/rustls-acme/blob/main/src/lib.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/FlorianUekermann/rustls-acme/blob/main/src/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/FlorianUekermann/rustls-acme/blob/main/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

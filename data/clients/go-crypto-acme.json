@@ -1,0 +1,58 @@
+{
+  "slug": "go-crypto-acme",
+  "name": "golang.org/x/crypto/acme",
+  "kind": "library",
+  "summary": "ACME packages maintained by the Go project. The acme package offers the individual protocol operations, while its autocert subpackage plugs into a TLS server and obtains and renews certificates on demand.",
+  "website": "https://pkg.go.dev/golang.org/x/crypto/acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "golang/crypto"
+  },
+  "docs": "https://pkg.go.dev/golang.org/x/crypto/acme/autocert",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "BSD-3-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certmagic",
+    "lego",
+    "acmez"
+  ],
+  "limits": "The autocert manager handles only http-01 and tls-alpn-01; for dns-01 you must write the flow with the lower-level package.",
+  "activityPath": "acme",
+  "sources": [
+    {
+      "url": "https://pkg.go.dev/golang.org/x/crypto/acme",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pkg.go.dev/golang.org/x/crypto/acme/autocert",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/types.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/acme/autocert/autocert.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/golang/crypto/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

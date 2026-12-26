@@ -1,0 +1,52 @@
+{
+  "slug": "rancher",
+  "name": "Rancher",
+  "kind": "server",
+  "summary": "Platform for managing Kubernetes clusters. When it runs as a single Docker container, the acme-domain option makes the server request a Let's Encrypt certificate for its own web interface.",
+  "website": "https://www.rancher.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "rancher/rancher"
+  },
+  "docs": "https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade/other-installation-methods/rancher-on-a-single-node-with-docker",
+  "platforms": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cert-manager",
+    "traefik",
+    "caddy"
+  ],
+  "limits": "The built-in ACME option belongs to the Docker install, which the documentation recommends only for testing and development.",
+  "sources": [
+    {
+      "url": "https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade/other-installation-methods/rancher-on-a-single-node-with-docker",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rancher/rancher/blob/main/main.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rancher/rancher/blob/main/pkg/tls/tls.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/rancher/dynamiclistener/blob/HEAD/server/server.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

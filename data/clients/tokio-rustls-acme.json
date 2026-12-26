@@ -1,0 +1,50 @@
+{
+  "slug": "tokio-rustls-acme",
+  "name": "tokio-rustls-acme",
+  "kind": "library",
+  "summary": "Rust crate derived from rustls-acme and written for the Tokio runtime only. It obtains and renews certificates inside the server's own stream of TLS connections and answers challenges on the same port as normal traffic.",
+  "website": "https://github.com/n0-computer/tokio-rustls-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "n0-computer/tokio-rustls-acme"
+  },
+  "platforms": [
+    "Rust"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0 OR MIT",
+  "challenges": [
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "rustls-acme",
+    "instant-acme",
+    "certmagic"
+  ],
+  "goodFor": "Tokio servers that can expose port 443 but not port 80.",
+  "sources": [
+    {
+      "url": "https://github.com/n0-computer/tokio-rustls-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/n0-computer/tokio-rustls-acme/blob/main/src/config.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/n0-computer/tokio-rustls-acme/blob/main/src/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/n0-computer/tokio-rustls-acme/blob/main/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

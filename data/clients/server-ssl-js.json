@@ -1,0 +1,47 @@
+{
+  "slug": "server-ssl-js",
+  "name": "Server-SSL.js",
+  "kind": "server",
+  "summary": "Template for a Node.js HTTPS web server that you clone and adapt. A configuration file switches on Let's Encrypt; the server then requests and renews the certificate itself, over HTTP or through Cloudflare DNS.",
+  "website": "https://github.com/FirstTimeEZ/server-ssl",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "FirstTimeEZ/server-ssl"
+  },
+  "platforms": [
+    "Node.js"
+  ],
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "auto-encrypt",
+    "certmagic"
+  ],
+  "limits": "Cloudflare is the only DNS provider it supports, and wildcard certificates depend on it.",
+  "sources": [
+    {
+      "url": "https://github.com/FirstTimeEZ/server-ssl/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/FirstTimeEZ/server-ssl/blob/main/server-ssl.sc",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/FirstTimeEZ/server-ssl/blob/main/package.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

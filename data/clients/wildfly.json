@@ -1,0 +1,51 @@
+{
+  "slug": "wildfly",
+  "name": "WildFly",
+  "kind": "server",
+  "summary": "Java application server whose Elytron security subsystem contains an ACME client. Administrators create an account, obtain, revoke and check certificates with management CLI commands, and the result goes directly into a server key store.",
+  "website": "https://www.wildfly.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "wildfly/wildfly"
+  },
+  "docs": "https://docs.wildfly.org/42/WildFly_Elytron_Security.html",
+  "platforms": [
+    "JVM"
+  ],
+  "language": "Java",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "certbot"
+  ],
+  "limits": "External Account Binding is a preview feature that needs the server to start with --stability=preview.",
+  "sources": [
+    {
+      "url": "https://docs.wildfly.org/42/WildFly_Elytron_Security.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/wildfly/wildfly/blob/main/docs/src/main/asciidoc/_elytron/Using_the_Elytron_Subsystem.adoc",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/wildfly/wildfly-core/blob/main/elytron/src/main/java/org/wildfly/extension/elytron/_private/WildFlyAcmeClient.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://wildfly-security.github.io/wildfly-elytron/blog/obtaining-and-managing-certificates-from-let-s-encrypt-using-the-wildfly-cli/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

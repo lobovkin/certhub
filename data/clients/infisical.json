@@ -1,0 +1,52 @@
+{
+  "slug": "infisical",
+  "name": "Infisical",
+  "kind": "server",
+  "summary": "Secrets management platform, self-hosted or as a cloud service, with a certificate manager. It can use an external ACME authority to issue certificates, proving domain control through a connected DNS provider.",
+  "website": "https://infisical.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Infisical/infisical"
+  },
+  "docs": "https://infisical.com/docs/documentation/platform/pki/ca/acme-ca",
+  "platforms": [
+    "Docker"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "openbao",
+    "certmate",
+    "cert-warden"
+  ],
+  "limits": "Code in the ee directories is under a separate license, not MIT.",
+  "activityPath": "backend/src/services/certificate-authority/acme",
+  "sources": [
+    {
+      "url": "https://infisical.com/docs/documentation/platform/pki/ca/acme-ca",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Infisical/infisical/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Infisical/infisical/blob/main/backend/src/services/certificate-authority/acme/acme-certificate-authority-fns.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Infisical/infisical/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

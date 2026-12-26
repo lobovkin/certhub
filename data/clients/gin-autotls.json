@@ -1,0 +1,53 @@
+{
+  "slug": "gin-autotls",
+  "name": "autotls",
+  "kind": "library",
+  "summary": "Helper package from the Gin web framework project that starts a Go HTTP handler on HTTPS in one call. Certificates are obtained and renewed by Go's autocert package while the server runs.",
+  "website": "https://github.com/gin-gonic/autotls",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "gin-gonic/autotls"
+  },
+  "docs": "https://pkg.go.dev/github.com/gin-gonic/autotls",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certmagic",
+    "go-crypto-acme",
+    "sslmgr"
+  ],
+  "goodFor": "Gin applications that are reachable from the internet on ports 80 and 443.",
+  "limits": "External Account Binding has to be set on a custom autocert manager.",
+  "sources": [
+    {
+      "url": "https://github.com/gin-gonic/autotls/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gin-gonic/autotls/blob/master/config.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gin-gonic/autotls/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pkg.go.dev/golang.org/x/crypto/acme/autocert",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

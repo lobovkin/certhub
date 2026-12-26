@@ -1,0 +1,49 @@
+{
+  "slug": "math-nao-certs",
+  "name": "Certs",
+  "kind": "client",
+  "summary": "Helm chart that runs acme.sh as a scheduled Kubernetes job. You mark an ingress with annotations that name the DNS provider, and the job requests or renews the certificate and stores it as a secret.",
+  "website": "https://github.com/math-nao/certs",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "math-nao/certs"
+  },
+  "platforms": [
+    "Kubernetes"
+  ],
+  "language": "Shell",
+  "license": "Apache-2.0",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "kubernetes"
+  ],
+  "alternatives": [
+    "kcert",
+    "cert-manager",
+    "certman-operator"
+  ],
+  "wraps": "acme.sh",
+  "limits": "Only DNS validation is supported.",
+  "sources": [
+    {
+      "url": "https://github.com/math-nao/certs/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/math-nao/certs/blob/master/scripts/certs.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/math-nao/certs/blob/master/Dockerfile",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

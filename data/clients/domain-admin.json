@@ -1,0 +1,60 @@
+{
+  "slug": "domain-admin",
+  "name": "Domain Admin",
+  "kind": "server",
+  "summary": "Self-hosted web panel that watches the expiry dates of domains and certificates and sends alerts. It can also request certificates over ACME, renew them and copy them to hosts. Interface in Chinese and English.",
+  "website": "https://domain-admin.readthedocs.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mouday/domain-admin"
+  },
+  "docs": "https://domain-admin.readthedocs.io/zh-cn/latest/",
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/domain-admin/"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "allinssl",
+    "certmate",
+    "acmex"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/mouday/domain-admin/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mouday/domain-admin/blob/master/domain_admin/utils/acme_util/acme_v2_api.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mouday/domain-admin/blob/master/domain_admin/service/issue_certificate_service.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://domain-admin.readthedocs.io/zh-cn/latest/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

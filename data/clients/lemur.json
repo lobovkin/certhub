@@ -1,0 +1,52 @@
+{
+  "slug": "lemur",
+  "name": "Lemur",
+  "kind": "server",
+  "summary": "Web portal from Netflix through which teams request and track certificates from several authorities. A plugin orders them over ACME with DNS or HTTP validation. The repository was archived in July 2026.",
+  "website": "https://github.com/Netflix/lemur",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Netflix/lemur"
+  },
+  "docs": "https://lemur.readthedocs.io/en/latest/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certmate",
+    "infisical",
+    "cert-warden"
+  ],
+  "limits": "The project is archived and no longer maintained.",
+  "sources": [
+    {
+      "url": "https://github.com/Netflix/lemur/blob/main/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Netflix/lemur/blob/main/docs/production/index.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Netflix/lemur/blob/main/lemur/plugins/lemur_acme/plugin.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Netflix/lemur/blob/main/lemur/plugins/lemur_acme/acme_handlers.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

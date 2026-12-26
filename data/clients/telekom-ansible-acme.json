@@ -1,0 +1,58 @@
+{
+  "slug": "telekom-ansible-acme",
+  "name": "telekom_mms.acme",
+  "kind": "plugin",
+  "summary": "Ansible collection with one role that creates the keys and the request, publishes the challenge and fetches the certificate. It has ready-made tasks for several DNS providers and, for HTTP, for S3, Azure Blob Storage or local files.",
+  "website": "https://github.com/telekom-mms/ansible-collection-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "telekom-mms/ansible-collection-acme"
+  },
+  "docs": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/docs/role-acme.md",
+  "platforms": [
+    "Ansible"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "ansible-terraform"
+  ],
+  "alternatives": [
+    "ansible-acme-certificate",
+    "ansible-acme-sh",
+    "geerlingguy-certbot"
+  ],
+  "limits": "The role only creates certificates; distributing them to servers is left to your own playbooks.",
+  "sources": [
+    {
+      "url": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/docs/role-acme.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/docs/dns-challenge/hetzner.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/roles/acme/tasks/create-challenge.yml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/telekom-mms/ansible-collection-acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -338,5 +338,240 @@
     "date": "2026-12-26",
     "slug": "yaac",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-html-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-lib",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-micro",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmex",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmez",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "allinssl",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ansible-acme-certificate",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ansible-acme-sh",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "auto-encrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cert-warden",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certkit",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certmagic",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certman-operator",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certmate",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "chef-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "domain-admin",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "eggsampler-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "fishball-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "geerlingguy-certbot",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gin-autotls",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "go-crypto-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "infisical",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "instant-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kcert",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lemur",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mako-server",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "math-nao-certs",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "n42-gateway",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "node-acme-client",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "openbao",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pulumi-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "puppet-letsencrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rancher",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rustls-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "server-ssl-js",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "simple-acme-dns",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sslmgr",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "stdx-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "step-cli",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "synchronet",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "telekom-ansible-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "terraform-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "tipi",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "tokentimer",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "tokio-rustls-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "txacme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "wildfly",
+    "type": "added"
   }
 ]

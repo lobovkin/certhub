@@ -1,0 +1,57 @@
+{
+  "slug": "eggsampler-acme",
+  "name": "eggsampler/acme",
+  "kind": "library",
+  "summary": "Go library that wraps the ACME endpoints in plain structures and uses nothing outside the standard library. The calling program drives each step itself, or it can use the bundled autocert-style manager.",
+  "website": "https://github.com/eggsampler/acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "eggsampler/acme"
+  },
+  "docs": "https://pkg.go.dev/github.com/eggsampler/acme/v3",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acmez",
+    "lego",
+    "certmagic"
+  ],
+  "limits": "Current releases need Go 1.26 or later; the README points to 3.8.x for older versions.",
+  "sources": [
+    {
+      "url": "https://github.com/eggsampler/acme/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/eggsampler/acme/blob/master/types.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/eggsampler/acme/blob/master/options.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/eggsampler/acme/blob/master/ari.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/eggsampler/acme/blob/master/misc_test.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

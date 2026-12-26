@@ -1,0 +1,54 @@
+{
+  "slug": "chef-acme",
+  "name": "chef-acme",
+  "kind": "plugin",
+  "summary": "Chef cookbook that adds a resource for requesting and renewing Let's Encrypt certificates inside a recipe. A second resource creates a temporary self-signed certificate so that the web server can start first.",
+  "website": "https://github.com/schubergphilis/chef-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "schubergphilis/chef-acme"
+  },
+  "packages": [
+    {
+      "label": "Chef Supermarket",
+      "url": "https://supermarket.chef.io/cookbooks/acme"
+    }
+  ],
+  "platforms": [
+    "Chef",
+    "Linux"
+  ],
+  "language": "Ruby",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "puppet-letsencrypt",
+    "ansible-acme-certificate",
+    "certbot"
+  ],
+  "limits": "DNS validation works only if you write the code that adds and removes the record.",
+  "sources": [
+    {
+      "url": "https://github.com/schubergphilis/chef-acme/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/schubergphilis/chef-acme/blob/master/libraries/acme.rb",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/schubergphilis/chef-acme/blob/master/metadata.rb",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

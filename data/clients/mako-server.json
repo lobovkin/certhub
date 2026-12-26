@@ -1,0 +1,62 @@
+{
+  "slug": "mako-server",
+  "name": "Mako Server",
+  "kind": "server",
+  "summary": "Lua application server delivered as one executable plus a resource file, aimed at embedded Linux devices. Its built-in ACME client can validate through a SharkTrust portal, so a device on a private network can get a public certificate.",
+  "website": "https://makoserver.net/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "RealTimeLogic/BAS-Resources"
+  },
+  "docs": "https://realtimelogic.com/ba/doc/en/Mako.html",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "QNX",
+    "VxWorks"
+  ],
+  "language": "C",
+  "license": "GPL-2.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "acme-sh"
+  ],
+  "goodFor": "Device makers whose products need trusted HTTPS on a private network.",
+  "limits": "Each public certificate covers one name, and automatic dns-01 needs a SharkTrust portal.",
+  "activityPath": "src/core/.lua/acme",
+  "sources": [
+    {
+      "url": "https://realtimelogic.com/ba/doc/en/Mako.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://realtimelogic.com/ba/doc/en/lua/acme.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://makoserver.net/articles/Lets-Encrypt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RealTimeLogic/BAS-Resources/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RealTimeLogic/BAS/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

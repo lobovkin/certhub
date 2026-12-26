@@ -1,0 +1,61 @@
+{
+  "slug": "certmate",
+  "name": "CertMate",
+  "kind": "server",
+  "summary": "Self-hosted certificate manager with a web interface, a REST API and an MCP server for AI agents. It runs Certbot to issue and renew, keeps an inventory of certificates, and can act as an ACME server for internal names.",
+  "website": "https://www.certmate.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fabriziosalmi/certmate"
+  },
+  "docs": "https://github.com/fabriziosalmi/certmate/blob/main/docs/README.md",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/fabriziosalmi/certmate"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "cert-warden",
+    "allinssl",
+    "acmex"
+  ],
+  "wraps": "Certbot",
+  "limits": "It runs as a single instance; a second replica is not supported.",
+  "sources": [
+    {
+      "url": "https://github.com/fabriziosalmi/certmate/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fabriziosalmi/certmate/blob/main/docs/ca-providers.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fabriziosalmi/certmate/blob/main/docs/guide.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fabriziosalmi/certmate/blob/main/docs/architecture.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

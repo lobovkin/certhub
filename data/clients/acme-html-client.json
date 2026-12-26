@@ -1,0 +1,44 @@
+{
+  "slug": "acme-html-client",
+  "name": "ACME HTML Web Browser Client",
+  "kind": "client",
+  "summary": "ACME client contained in one static HTML file. You open it in a browser, complete the DNS or file challenge by hand and copy the certificate as PEM text, so nothing has to be installed on a server.",
+  "website": "https://github.com/xiangyuecn/ACME-HTML-Web-Browser-Client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "xiangyuecn/ACME-HTML-Web-Browser-Client"
+  },
+  "platforms": [
+    "Web browser"
+  ],
+  "language": "JavaScript",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certbot",
+    "acme-sh",
+    "lego"
+  ],
+  "goodFor": "Getting a single certificate by hand without installing software.",
+  "limits": "It cannot renew certificates automatically; the whole procedure is repeated by hand before expiry.",
+  "sources": [
+    {
+      "url": "https://github.com/xiangyuecn/ACME-HTML-Web-Browser-Client/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/xiangyuecn/ACME-HTML-Web-Browser-Client/blob/main/ACME-HTML-Web-Browser-Client.html",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

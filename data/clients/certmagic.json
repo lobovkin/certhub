@@ -1,0 +1,49 @@
+{
+  "slug": "certmagic",
+  "name": "CertMagic",
+  "kind": "library",
+  "summary": "The certificate library that Caddy uses, for embedding in other Go programs. It obtains, stores and renews certificates, can request them during the TLS handshake, and coordinates several servers through shared storage.",
+  "website": "https://github.com/caddyserver/certmagic",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "caddyserver/certmagic"
+  },
+  "docs": "https://pkg.go.dev/github.com/caddyserver/certmagic",
+  "platforms": [
+    "Go"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acmez",
+    "go-crypto-acme"
+  ],
+  "goodFor": "Go services that run on several servers and share certificates.",
+  "sources": [
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/acmeissuer.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caddyserver/certmagic/blob/master/LICENSE.txt",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
