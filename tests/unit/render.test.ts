@@ -86,6 +86,16 @@ describe('client page', () => {
     const manual = { lastActivity: '2026-03-01', evidence: 'https://x.dev/changelog', checkedAt: '2026-04-01' }
     expect(text(client(row({ repo: undefined, manual }, null)))).toContain('needs recheck')
   })
+  test('the table shows the stars of a project', () => {
+    const page = home([row({}, { stars: 4321 })])
+    expect(page).toContain('<th scope="col" class="stars">Stars</th>')
+    expect(page).toMatch(/<td class="stars" data-label="Stars"><span data-volatile>4,321<\/span><\/td>/)
+  })
+  test('the table says when there is no star count', () => {
+    for (const r of [row({ kind: 'server', activityPath: 'acme' }, { stars: 4321 }), row({}, { stars: null })]) {
+      expect(home([r])).toMatch(/<td class="stars none" data-label="Stars"><span aria-hidden="true">–<\/span><span class="visually-hidden">no count<\/span><\/td>/)
+    }
+  })
   test('stars of a whole product are not shown for its ACME part', () => {
     const part = row({ kind: 'server', activityPath: 'modules/acme' }, { stars: 4321 })
     expect(text(client(row({}, { stars: 4321 })))).toContain('4,321')

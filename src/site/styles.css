@@ -85,9 +85,11 @@ main { overflow-x: clip; }
 .catalog th, .catalog td { text-align: left; vertical-align: top; padding: 0.9rem 1.25rem 0.9rem 0; font-weight: 400; }
 .catalog thead th { font-size: 0.85rem; color: var(--soft); padding-block: 0.6rem; vertical-align: bottom; border-bottom: 2px solid var(--ink); }
 .catalog tbody tr { border-bottom: 1px solid var(--line); }
-.catalog thead th:nth-child(1) { width: 42%; }
-.catalog thead th:nth-child(2) { width: 18%; }
-.catalog thead th:nth-child(3) { width: 14%; }
+.catalog thead th:nth-child(1) { width: 38%; }
+.catalog thead th:nth-child(2) { width: 17%; }
+.catalog thead th:nth-child(3) { width: 12%; }
+.catalog thead th:nth-child(4) { width: 9%; }
+.catalog .stars { text-align: right; padding-right: 2rem; font-variant-numeric: tabular-nums; }
 .catalog tbody th a { font-weight: 700; font-stretch: 108%; font-size: 1.1rem; }
 .catalog tbody th p { margin: 0.2rem 0 0; font-size: 0.93rem; line-height: 1.42; color: var(--soft); }
 .catalog td { font-size: 0.95rem; padding-top: 1.05rem; }
@@ -147,12 +149,17 @@ code { font: 500 0.92em/1.4 Archivo, system-ui, sans-serif; overflow-wrap: anywh
 .sources ul { padding-left: 1.1rem; }
 .sources a { overflow-wrap: anywhere; }
 
+@media (max-width: 62rem) {
+  .activity-head .axis > :nth-child(2) { visibility: hidden; }
+}
 @media (max-width: 46rem) {
   .catalog, .catalog tbody, .catalog tr, .catalog tbody th, .catalog td { display: block; }
   .catalog thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .catalog tbody tr { padding-block: 1rem; }
   .catalog tbody th, .catalog td { padding: 0; }
   .catalog td { margin-top: 0.4rem; }
+  .catalog .stars { text-align: left; padding-right: 0; }
+  .catalog .stars.none { display: none; }
   .catalog td:not(.activity)::before { content: attr(data-label) ": "; color: var(--soft); }
   .catalog .activity { margin-top: 0.7rem; }
   .filters label { flex-basis: 9rem; }

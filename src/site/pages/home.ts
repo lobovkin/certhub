@@ -8,10 +8,10 @@ export function table(rows: Row[], c: SiteConfig, caption: string, groups?: read
   return html`<table class="catalog">
 <caption class="visually-hidden">${caption}</caption>
 <thead><tr>
-<th scope="col">Project</th><th scope="col">Runs on</th><th scope="col">Validation</th>
+<th scope="col">Project</th><th scope="col">Runs on</th><th scope="col">Validation</th><th scope="col" class="stars">Stars</th>
 <th scope="col" class="activity-head">Last activity<span class="axis" aria-hidden="true"><span>24 months ago</span><span>12</span><span>today</span></span></th>
 </tr></thead>
-${(groups ?? [[null, rows] as const]).map(([name, members]) => html`<tbody>${name ? html`<tr class="group"><th scope="rowgroup" colspan="4">${name}</th></tr>` : null}${[...members].sort(byName).map(r => tableRow(r, c))}</tbody>`)}
+${(groups ?? [[null, rows] as const]).map(([name, members]) => html`<tbody>${name ? html`<tr class="group"><th scope="rowgroup" colspan="5">${name}</th></tr>` : null}${[...members].sort(byName).map(r => tableRow(r, c))}</tbody>`)}
 </table>`
 }
 
@@ -24,8 +24,14 @@ function tableRow(r: Row, c: SiteConfig): Html {
 <th scope="row"><a href="/clients/${e.slug}/">${e.name}</a>${ourLabel(r)}<p>${e.summary}</p></th>
 <td data-label="Runs on">${orUnknown(e.platforms)}</td>
 <td data-label="Validation">${challenges(e.challenges)}</td>
+${starsCell(stars(r))}
 <td class="activity" data-label="Last activity">${last ? html`${scale([{ date: last, shape: quiet ? 'ring' : 'dot' }], c.today)}<span class="when">${quiet ? 'No updates since ' : null}${time(last)}</span>` : orUnknown(null)}</td>
 </tr>`
+}
+
+function starsCell(count: number | null): Html {
+  if (count === null) return html`<td class="stars none" data-label="Stars"><span aria-hidden="true">–</span><span class="visually-hidden">no count</span></td>`
+  return html`<td class="stars" data-label="Stars"><span data-volatile>${count.toLocaleString('en')}</span></td>`
 }
 
 function select(name: string, label: string, options: (readonly [string, string])[]): Html {
