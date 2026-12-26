@@ -1,0 +1,60 @@
+{
+  "slug": "angie",
+  "name": "Angie",
+  "kind": "server",
+  "summary": "Web server forked from nginx, with an ACME client built into its HTTP and stream modules. Certificates are declared in the server configuration, and Angie can answer DNS challenges itself or hand validation to an external hook.",
+  "website": "https://en.angie.software/angie/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "webserver-llc/angie"
+  },
+  "docs": "https://en.angie.software/angie/docs/configuration/acme/",
+  "platforms": [
+    "Linux",
+    "BSD",
+    "Docker"
+  ],
+  "language": "C",
+  "license": "BSD-2-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "nginx-acme",
+    "apache-httpd"
+  ],
+  "limits": "Domains given as regular expressions are skipped, and wildcard names need DNS validation.",
+  "activityPath": "src/http/modules/ngx_http_acme_module.c",
+  "sources": [
+    {
+      "url": "https://en.angie.software/angie/docs/configuration/modules/http/http_acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://en.angie.software/angie/docs/configuration/acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://en.angie.software/angie/docs/installation/oss_packages/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webserver-llc/angie/blob/master/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webserver-llc/angie/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

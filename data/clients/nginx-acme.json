@@ -1,0 +1,50 @@
+{
+  "slug": "nginx-acme",
+  "name": "ngx_http_acme_module (nginx-acme)",
+  "kind": "plugin",
+  "summary": "Official nginx module, written in Rust, that requests and renews certificates inside the web server. An acme_issuer block in the nginx configuration defines the certificate authority, so no external client or reload hook is needed.",
+  "website": "https://nginx.org/en/docs/http/ngx_http_acme_module.html",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nginx/nginx-acme"
+  },
+  "docs": "https://nginx.org/en/docs/http/ngx_http_acme_module.html",
+  "platforms": [
+    "nginx"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "angie",
+    "certbot",
+    "caddy"
+  ],
+  "limits": "It has no dns-01 support, so wildcard names cannot be used, and server names given as regular expressions are not supported.",
+  "sources": [
+    {
+      "url": "https://github.com/nginx/nginx-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://nginx.org/en/docs/http/ngx_http_acme_module.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx/nginx-acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

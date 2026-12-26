@@ -1,0 +1,52 @@
+{
+  "slug": "haproxy-manager",
+  "name": "HAProxy Cluster Manager",
+  "kind": "server",
+  "summary": "Self-hosted web interface for HAProxy that also runs a cluster of nodes with Keepalived. It requests and renews certificates through acme.sh and copies them to every node; the whole configuration is one JSON file.",
+  "website": "https://ham.iothing.net",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "avandeputte/haproxy-manager"
+  },
+  "docs": "https://ham.iothing.net/docs/",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "haproxy"
+  ],
+  "alternatives": [
+    "haproxy-openmanager",
+    "haproxy",
+    "nginx-proxy-manager"
+  ],
+  "wraps": "acme.sh",
+  "goodFor": "HAProxy clusters with a shared virtual IP address.",
+  "sources": [
+    {
+      "url": "https://github.com/avandeputte/haproxy-manager/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://ham.iothing.net/docs/certificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/avandeputte/haproxy-manager/blob/main/ham/acme.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

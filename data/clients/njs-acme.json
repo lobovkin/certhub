@@ -1,0 +1,49 @@
+{
+  "slug": "njs-acme",
+  "name": "njs-acme",
+  "kind": "plugin",
+  "summary": "JavaScript implementation of ACME for njs, the scripting module of nginx. It issues and renews certificates from inside the web server. The nginx team no longer works on it and points to ngx_http_acme_module instead.",
+  "website": "https://github.com/nginx/njs-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nginx/njs-acme"
+  },
+  "docs": "https://github.com/nginx/njs-acme#readme",
+  "platforms": [
+    "nginx"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "nginx-acme",
+    "angie",
+    "lua-resty-acme"
+  ],
+  "limits": "The README marks the repository as unsupported and recommends the native nginx module.",
+  "sources": [
+    {
+      "url": "https://github.com/nginx/njs-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx/njs-acme/blob/main/src/client.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx/njs-acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

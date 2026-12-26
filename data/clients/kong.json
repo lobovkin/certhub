@@ -1,0 +1,53 @@
+{
+  "slug": "kong",
+  "name": "Kong Gateway",
+  "kind": "server",
+  "summary": "API gateway with a bundled ACME plugin, built on lua-resty-acme. The plugin requests certificates for a list of allowed domains, serves them to TLS clients, and stores them in Kong, Redis, Consul, Vault or shared memory.",
+  "website": "https://konghq.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Kong/kong"
+  },
+  "docs": "https://developer.konghq.com/plugins/acme/",
+  "platforms": [
+    "Linux",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Lua",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "traefik",
+    "lua-resty-acme",
+    "caddy"
+  ],
+  "limits": "The plugin supports http-01 only, cannot obtain wildcard certificates, and can only be enabled globally.",
+  "sources": [
+    {
+      "url": "https://developer.konghq.com/plugins/acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Kong/kong/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Kong/kong/blob/master/kong/plugins/acme/schema.lua",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Kong/kong/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

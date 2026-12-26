@@ -1,0 +1,51 @@
+{
+  "slug": "haproxy-openmanager",
+  "name": "HAProxy OpenManager",
+  "kind": "server",
+  "summary": "Web platform that manages several HAProxy servers through agents that poll it for changes. Its own ACME client requests certificates, renews them in an hourly task and sends them to the agents.",
+  "website": "https://github.com/taylanbakircioglu/haproxy-openmanager",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "taylanbakircioglu/haproxy-openmanager"
+  },
+  "docs": "https://github.com/taylanbakircioglu/haproxy-openmanager#acme-auto-ssl---automated-certificate-management",
+  "platforms": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "haproxy"
+  ],
+  "alternatives": [
+    "haproxy-manager",
+    "haproxy",
+    "nginx-proxy-manager"
+  ],
+  "limits": "Automated dns-01 covers Cloudflare and GoDaddy; other providers need the TXT record set by hand.",
+  "sources": [
+    {
+      "url": "https://github.com/taylanbakircioglu/haproxy-openmanager/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/taylanbakircioglu/haproxy-openmanager/blob/main/backend/services/acme_service.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/taylanbakircioglu/haproxy-openmanager/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "webinoly",
+  "name": "Webinoly",
+  "kind": "server",
+  "summary": "Set of commands that installs and manages an nginx, PHP and MariaDB or MySQL server on Ubuntu. Its site command requests a Let’s Encrypt certificate through Certbot and writes the matching nginx configuration.",
+  "website": "https://webinoly.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "QROkes/webinoly"
+  },
+  "docs": "https://webinoly.com/documentation/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "slickstack",
+    "nginx-ui",
+    "certbot"
+  ],
+  "wraps": "Certbot",
+  "limits": "Wildcard certificates use a manual DNS step and are not renewed automatically.",
+  "sources": [
+    {
+      "url": "https://github.com/QROkes/webinoly/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/QROkes/webinoly/blob/master/lib/site-ssl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/QROkes/webinoly/blob/master/lib/install",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://webinoly.com/documentation/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/QROkes/webinoly/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

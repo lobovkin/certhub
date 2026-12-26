@@ -1,0 +1,49 @@
+{
+  "slug": "dokku-letsencrypt",
+  "name": "dokku-letsencrypt",
+  "kind": "plugin",
+  "summary": "Official plugin that adds HTTPS to apps on the Dokku platform. It runs lego in a container to request a certificate per app, installs it in the nginx proxy, and renews it from a cron job.",
+  "website": "https://github.com/dokku/dokku-letsencrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "dokku/dokku-letsencrypt"
+  },
+  "docs": "https://github.com/dokku/dokku-letsencrypt#readme",
+  "platforms": [
+    "Dokku"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-companion",
+    "lego",
+    "caddy"
+  ],
+  "wraps": "lego",
+  "limits": "Renewal runs only after you add the cron job with a separate command.",
+  "sources": [
+    {
+      "url": "https://github.com/dokku/dokku-letsencrypt/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/dokku/dokku-letsencrypt/blob/master/Dockerfile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/dokku/dokku-letsencrypt/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

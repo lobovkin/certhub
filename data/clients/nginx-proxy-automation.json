@@ -1,0 +1,57 @@
+{
+  "slug": "nginx-proxy-automation",
+  "name": "nginx-proxy-automation",
+  "kind": "server",
+  "summary": "Set of shell scripts and a Compose file that install nginx, docker-gen and acme-companion on a Linux server. After the setup script, containers that name a host in their environment variables are published with a certificate.",
+  "website": "https://github.com/evertramos/nginx-proxy-automation",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "evertramos/nginx-proxy-automation"
+  },
+  "docs": "https://github.com/evertramos/nginx-proxy-automation/tree/main/docs",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "acme-companion",
+    "nginx-proxy-manager",
+    "letsproxy"
+  ],
+  "wraps": "acme-companion",
+  "limits": "The server needs a public IP address, and ports 80 and 443 must be free.",
+  "sources": [
+    {
+      "url": "https://github.com/evertramos/nginx-proxy-automation/blob/main/docs/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evertramos/nginx-proxy-automation/blob/main/docker-compose.yml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evertramos/nginx-proxy-automation/blob/main/docs/requirements.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evertramos/nginx-proxy-automation/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

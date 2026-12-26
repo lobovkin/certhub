@@ -1,0 +1,55 @@
+{
+  "slug": "lua-resty-acme",
+  "name": "lua-resty-acme",
+  "kind": "library",
+  "summary": "Lua library for OpenResty that implements ACME v2 without an external client. One module offers the protocol functions, another requests, stores and renews certificates automatically when a TLS connection asks for an allowed domain.",
+  "website": "https://github.com/fffonion/lua-resty-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fffonion/lua-resty-acme"
+  },
+  "docs": "https://github.com/fffonion/lua-resty-acme#readme",
+  "packages": [
+    {
+      "label": "LuaRocks",
+      "url": "https://luarocks.org/modules/fffonion/lua-resty-acme"
+    },
+    {
+      "label": "OPM",
+      "url": "https://opm.openresty.org/package/fffonion/lua-resty-acme/"
+    }
+  ],
+  "platforms": [
+    "OpenResty"
+  ],
+  "language": "Lua",
+  "license": "BSD-2-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lua-resty-auto-ssl",
+    "kong",
+    "nginx-acme"
+  ],
+  "limits": "The built-in dns-01 providers are Cloudflare, dynv6 and DNSPod.",
+  "sources": [
+    {
+      "url": "https://github.com/fffonion/lua-resty-acme/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://luarocks.org/modules/fffonion/lua-resty-acme",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

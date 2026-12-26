@@ -130,8 +130,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Companion container whose purpose is to issue and renew certificates for sites behind nginx-proxy, using acme.sh.",
+    "slug": "acme-companion"
   },
   {
     "name": "acme component",
@@ -441,8 +442,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Angie is a web server with a built-in ACME client module.",
+    "slug": "angie"
   },
   {
     "name": "Ansible acme_certificate module",
@@ -490,8 +492,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Apache HTTP Server ships mod_md, an ACME client module.",
+    "slug": "apache-httpd"
   },
   {
     "name": "ApisCP",
@@ -508,8 +511,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its documentation only describes using acme.sh or cert-manager alongside it, and the code has no ACME client."
   },
   {
     "name": "App Service Acmebot",
@@ -620,8 +623,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Web application firewall with a built-in Let’s Encrypt plugin that issues and renews certificates.",
+    "slug": "bunkerweb"
   },
   {
     "name": "cactus-tests",
@@ -1038,8 +1042,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx image whose stated purpose is automatic certificate issue and renewal with acme.sh.",
+    "slug": "docker-nginx-acme"
   },
   {
     "name": "docker-nginx-certbot",
@@ -1047,8 +1052,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Docker image whose purpose is to issue and renew certificates for nginx with Certbot.",
+    "slug": "docker-nginx-certbot"
   },
   {
     "name": "docker-openresty (xiaojun207)",
@@ -1056,8 +1062,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "OpenResty image that issues and renews certificates with acme.sh, but its last commit is more than 24 months old and it has 9 stars."
   },
   {
     "name": "dokku-letsencrypt",
@@ -1065,8 +1071,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Official Dokku plugin whose purpose is to issue and renew certificates with lego.",
+    "slug": "dokku-letsencrypt"
   },
   {
     "name": "dokploy",
@@ -1139,8 +1146,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "No ACME client exists in its source code; certificates must come from another program."
   },
   {
     "name": "esp32-acme-client",
@@ -1314,8 +1321,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Load balancer with a native, still experimental, ACME v2 client.",
+    "slug": "haproxy"
   },
   {
     "name": "haproxy-ingress",
@@ -1333,8 +1341,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "HAProxy web interface that issues and renews certificates itself through acme.sh.",
+    "slug": "haproxy-manager"
   },
   {
     "name": "haproxy-openmanager",
@@ -1342,8 +1351,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "HAProxy management platform with its own ACME client written in Python.",
+    "slug": "haproxy-openmanager"
   },
   {
     "name": "HCL Domino",
@@ -1378,8 +1388,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Home server management tool that issues and renews wildcard certificates itself over dns-01.",
+    "slug": "homelab-horizon"
   },
   {
     "name": "hysteria",
@@ -1480,8 +1491,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "A Kubernetes distribution that only ships Traefik as its ingress; it has no ACME client of its own."
   },
   {
     "name": "kamal-proxy",
@@ -1546,8 +1557,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "API gateway with a bundled ACME plugin that issues and renews certificates.",
+    "slug": "kong"
   },
   {
     "name": "kubernetes-ingress",
@@ -1643,8 +1655,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx-proxy image that adds issuing and renewing certificates with acme.sh.",
+    "slug": "letsproxy"
   },
   {
     "name": "Lets-proxy2",
@@ -1698,8 +1711,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Lua library that implements the ACME v2 protocol for OpenResty.",
+    "slug": "lua-resty-acme"
   },
   {
     "name": "lua-resty-auto-ssl",
@@ -1707,8 +1721,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "OpenResty plugin that issues and renews certificates on demand with dehydrated; its last commit is from January 2026.",
+    "slug": "lua-resty-auto-ssl"
   },
   {
     "name": "lucky",
@@ -1789,8 +1804,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "A small web server whose documentation only explains how to use certificates from an external Certbot."
   },
   {
     "name": "mesh",
@@ -1798,8 +1813,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "A service mesh for traffic inside a Kubernetes cluster; it has no certificate issuance, and lego appears only as an indirect dependency."
   },
   {
     "name": "micronaut-acme",
@@ -1881,8 +1896,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx image whose stated purpose is automatic certificate issue and renewal with Certbot.",
+    "slug": "nginx-le"
   },
   {
     "name": "nginx-proxy-automation",
@@ -1890,8 +1906,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Scripts whose stated purpose is a Docker proxy that automatically renews certificates, using acme-companion.",
+    "slug": "nginx-proxy-automation"
   },
   {
     "name": "nginx-proxy-manager",
@@ -1899,8 +1916,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Proxy manager with built-in certificate issue and renewal through Certbot.",
+    "slug": "nginx-proxy-manager"
   },
   {
     "name": "nginx-ui",
@@ -1908,8 +1926,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx web interface that issues and renews certificates itself with the lego library.",
+    "slug": "nginx-ui"
   },
   {
     "name": "ngx_http_acme_module",
@@ -1917,8 +1936,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Official nginx module that implements ACME v2.",
+    "slug": "nginx-acme"
   },
   {
     "name": "njs-acme",
@@ -1926,8 +1946,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx script that implements ACME v2; its README redirects users to the native module.",
+    "slug": "njs-acme"
   },
   {
     "name": "openbao",
@@ -2147,8 +2168,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "A container management interface; its source code has no ACME client or certificate issuance."
   },
   {
     "name": "Posh-ACME",
@@ -2310,8 +2331,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Web application firewall whose release notes confirm built-in ACME issue and renewal.",
+    "slug": "safeline"
   },
   {
     "name": "Server-SSL.js",
@@ -2406,8 +2428,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "WordPress server stack with a built-in Certbot workflow for issue and renewal.",
+    "slug": "slickstack"
   },
   {
     "name": "sozu",
@@ -2482,8 +2505,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Docker image that combines nginx with automatic certificate issue and renewal by Certbot.",
+    "slug": "swag"
   },
   {
     "name": "synapse",
@@ -2690,8 +2714,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Web application firewall that issues and renews Let’s Encrypt certificates itself.",
+    "slug": "uusec-waf"
   },
   {
     "name": "uwas",
@@ -2762,8 +2787,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "nginx server toolset with a built-in Certbot workflow for issue and renewal.",
+    "slug": "webinoly"
   },
   {
     "name": "WildFly Application Server",

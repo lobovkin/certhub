@@ -1,0 +1,61 @@
+{
+  "slug": "bunkerweb",
+  "name": "BunkerWeb",
+  "kind": "server",
+  "summary": "Reverse proxy and web application firewall based on nginx. A core plugin runs Certbot to request and renew certificates from Let’s Encrypt or ZeroSSL for the configured sites, including certificates for public IPv4 addresses.",
+  "website": "https://www.bunkerweb.io",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "bunkerity/bunkerweb"
+  },
+  "docs": "https://docs.bunkerweb.io/latest/features/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/bunkerity/bunkerweb-all-in-one"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "docker",
+    "kubernetes"
+  ],
+  "alternatives": [
+    "safeline",
+    "uusec-waf",
+    "swag"
+  ],
+  "wraps": "Certbot",
+  "limits": "The documented certificate authorities are Let’s Encrypt and ZeroSSL only.",
+  "activityPath": "src/common/core/letsencrypt",
+  "sources": [
+    {
+      "url": "https://github.com/bunkerity/bunkerweb/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/bunkerity/bunkerweb/blob/master/src/common/core/letsencrypt/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/bunkerity/bunkerweb/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "haproxy",
+  "name": "HAProxy",
+  "kind": "server",
+  "summary": "TCP and HTTP load balancer with an ACME client in the program itself since version 3.2. An \"acme\" section names the certificate authority, and HAProxy requests and renews the certificates that refer to it.",
+  "website": "https://www.haproxy.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "haproxy/haproxy"
+  },
+  "docs": "https://github.com/haproxy/wiki/wiki/ACME:--native-haproxy",
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS",
+    "Solaris"
+  ],
+  "language": "C",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "haproxy"
+  ],
+  "alternatives": [
+    "haproxy-manager",
+    "haproxy-openmanager",
+    "acme-sh"
+  ],
+  "limits": "The feature is marked experimental, new certificates stay in memory until an external tool saves them, and dns-01 needs a tool that talks to the DNS provider.",
+  "activityPath": "src/acme.c",
+  "sources": [
+    {
+      "url": "https://github.com/haproxy/wiki/wiki/ACME:--native-haproxy",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/haproxy/haproxy/blob/master/doc/configuration.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/haproxy/haproxy/blob/master/src/acme.c",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/haproxy/haproxy/blob/master/INSTALL",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/haproxy/haproxy/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

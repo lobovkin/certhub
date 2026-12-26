@@ -1,0 +1,60 @@
+{
+  "slug": "apache-httpd",
+  "name": "Apache HTTP Server (mod_md)",
+  "kind": "server",
+  "summary": "Web server with an ACME client in its mod_md module. MDomain directives list the names to cover, and the server requests and renews the certificates and passes them to mod_ssl without a separate client.",
+  "website": "https://httpd.apache.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "apache/httpd"
+  },
+  "docs": "https://httpd.apache.org/docs/2.4/mod/mod_md.html",
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS",
+    "Windows"
+  ],
+  "language": "C",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "apache"
+  ],
+  "alternatives": [
+    "certbot",
+    "caddy",
+    "angie"
+  ],
+  "goodFor": "Existing Apache servers that should get certificates without an extra program.",
+  "limits": "The documentation marks mod_md as experimental, and dns-01 needs a script of your own for the DNS provider.",
+  "activityPath": "modules/md",
+  "sources": [
+    {
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_md.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/apache/httpd/blob/trunk/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/apache/httpd/blob/trunk/INSTALL",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/apache/httpd/blob/trunk/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "uusec-waf",
+  "name": "UUSEC WAF",
+  "kind": "server",
+  "summary": "Web application firewall that works as a reverse proxy, built on nginx and LuaJIT. Its certificate menu can request a Let’s Encrypt certificate and renews it automatically before it expires.",
+  "website": "https://waf.uusec.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Safe3/uusec-waf"
+  },
+  "docs": "https://waf.uusec.com/",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": null,
+  "license": "BSD-2-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "bunkerweb",
+    "safeline",
+    "nginx-proxy-manager"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/Safe3/uusec-waf/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/uusec-waf/blob/main/docs/guide/problems.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/uusec-waf/blob/main/docs/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/uusec-waf/blob/main/docker/docker-compose.yml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/uusec-waf/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

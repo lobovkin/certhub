@@ -573,5 +573,135 @@
     "date": "2026-12-26",
     "slug": "wildfly",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-companion",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "angie",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "apache-httpd",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "bunkerweb",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "docker-nginx-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "docker-nginx-certbot",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "dokku-letsencrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "haproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "haproxy-manager",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "haproxy-openmanager",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "homelab-horizon",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kong",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "letsproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lua-resty-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lua-resty-auto-ssl",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nginx-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nginx-le",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nginx-proxy-automation",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nginx-proxy-manager",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nginx-ui",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "njs-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "safeline",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "slickstack",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "swag",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "uusec-waf",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "webinoly",
+    "type": "added"
   }
 ]

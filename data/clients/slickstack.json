@@ -1,0 +1,53 @@
+{
+  "slug": "slickstack",
+  "name": "SlickStack",
+  "kind": "server",
+  "summary": "Bash scripts that set up and maintain a WordPress server with nginx on Ubuntu. Besides its default self-signed certificate it can request Let’s Encrypt certificates through Certbot and checks them for renewal every week.",
+  "website": "https://slickstack.io",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "littlebizzy/slickstack"
+  },
+  "docs": "https://github.com/littlebizzy/slickstack/blob/master/docs/ssl.md",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "webinoly",
+    "certbot",
+    "caddy"
+  ],
+  "wraps": "Certbot",
+  "limits": "Wildcard certificates are requested only for WordPress Multisite with subdomains, through Cloudflare DNS.",
+  "sources": [
+    {
+      "url": "https://github.com/littlebizzy/slickstack/blob/master/readme.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/littlebizzy/slickstack/blob/master/docs/ssl.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/littlebizzy/slickstack/blob/master/bash/ss-encrypt-certbot.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/littlebizzy/slickstack/blob/master/license",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

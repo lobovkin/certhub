@@ -1,0 +1,62 @@
+{
+  "slug": "docker-nginx-certbot",
+  "name": "docker-nginx-certbot",
+  "kind": "server",
+  "summary": "Docker image that adds Certbot to the official nginx image. It reads the certificate paths and server names from your nginx configuration files, requests the matching certificates and checks them for renewal on a schedule.",
+  "website": "https://github.com/JonasAlfredsson/docker-nginx-certbot",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "JonasAlfredsson/docker-nginx-certbot"
+  },
+  "docs": "https://github.com/JonasAlfredsson/docker-nginx-certbot/tree/master/docs",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/jonasal/nginx-certbot"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "swag",
+    "nginx-le",
+    "nginx-proxy-manager"
+  ],
+  "wraps": "Certbot",
+  "goodFor": "A single nginx container with configuration files written by hand.",
+  "sources": [
+    {
+      "url": "https://github.com/JonasAlfredsson/docker-nginx-certbot/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/JonasAlfredsson/docker-nginx-certbot/blob/master/docs/certbot_authenticators.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/JonasAlfredsson/docker-nginx-certbot/blob/master/docs/good_to_know.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/JonasAlfredsson/docker-nginx-certbot/blob/master/src/scripts/run_certbot.sh",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

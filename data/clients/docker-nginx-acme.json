@@ -1,0 +1,61 @@
+{
+  "slug": "docker-nginx-acme",
+  "name": "docker-nginx (xiaojun207)",
+  "kind": "server",
+  "summary": "nginx Docker image with acme.sh inside, documented mostly in Chinese. It requests one certificate for a list of domains from environment variables, installs it at a fixed path and renews it from a cron job.",
+  "website": "https://github.com/xiaojun207/docker-nginx",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "xiaojun207/docker-nginx"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/xiaojun207/nginx"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "docker-nginx-certbot",
+    "nginx-le",
+    "letsproxy"
+  ],
+  "wraps": "acme.sh",
+  "limits": "The image on Docker Hub was last updated in November 2024, and the repository has no license file.",
+  "sources": [
+    {
+      "url": "https://github.com/xiaojun207/docker-nginx/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/xiaojun207/docker-nginx/blob/master/docker-entrypoint.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/xiaojun207/docker-nginx/blob/master/Dockerfile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://hub.docker.com/r/xiaojun207/nginx",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

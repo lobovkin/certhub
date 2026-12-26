@@ -1,0 +1,62 @@
+{
+  "slug": "swag",
+  "name": "SWAG",
+  "kind": "server",
+  "summary": "Docker image from LinuxServer.io, formerly called letsencrypt. It combines nginx with PHP, Certbot with many DNS plugins, and fail2ban, and requests certificates from Let’s Encrypt or ZeroSSL according to environment variables.",
+  "website": "https://docs.linuxserver.io/general/swag/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "linuxserver/docker-swag"
+  },
+  "docs": "https://docs.linuxserver.io/general/swag/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/linuxserver/swag"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "nginx-proxy-manager",
+    "docker-nginx-certbot",
+    "caddy"
+  ],
+  "wraps": "Certbot",
+  "limits": "Certificates come from Let’s Encrypt or ZeroSSL; wildcard certificates need dns validation.",
+  "sources": [
+    {
+      "url": "https://github.com/linuxserver/docker-swag/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/linuxserver/docker-swag/blob/master/root/etc/s6-overlay/s6-rc.d/init-certbot-config/run",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.linuxserver.io/general/swag/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/linuxserver/docker-swag/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

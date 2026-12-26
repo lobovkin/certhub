@@ -1,0 +1,56 @@
+{
+  "slug": "letsproxy",
+  "name": "letsproxy",
+  "kind": "server",
+  "summary": "Docker image based on nginx-proxy with acme.sh included in the same container. A web container gets a certificate when it sets the ENABLE_ACME variable, and no companion container is needed.",
+  "website": "https://github.com/Neilpang/letsproxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Neilpang/letsproxy"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/neilpang/letsproxy"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": null,
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "acme-companion",
+    "nginx-proxy-automation",
+    "traefik"
+  ],
+  "wraps": "acme.sh",
+  "limits": "Host names with a wildcard are skipped, and the repository has no license file.",
+  "sources": [
+    {
+      "url": "https://github.com/Neilpang/letsproxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Neilpang/letsproxy/blob/master/updatessl.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Neilpang/letsproxy/blob/master/Dockerfile",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

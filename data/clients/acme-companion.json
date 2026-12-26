@@ -1,0 +1,63 @@
+{
+  "slug": "acme-companion",
+  "name": "acme-companion",
+  "kind": "client",
+  "summary": "Companion container for nginx-proxy. It watches Docker containers, requests and renews a certificate for each host name they declare in environment variables, and reloads the proxy. acme.sh does the ACME work inside.",
+  "website": "https://github.com/nginx-proxy/acme-companion",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "nginx-proxy/acme-companion"
+  },
+  "docs": "https://github.com/nginx-proxy/acme-companion/tree/main/docs",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/nginxproxy/acme-companion"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "nginx-proxy-automation",
+    "letsproxy",
+    "traefik"
+  ],
+  "wraps": "acme.sh",
+  "goodFor": "Docker hosts that already run nginx-proxy.",
+  "limits": "It works together with an nginx-proxy container and needs access to the Docker socket.",
+  "sources": [
+    {
+      "url": "https://github.com/nginx-proxy/acme-companion/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx-proxy/acme-companion/blob/main/docs/Let's-Encrypt-and-ACME.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx-proxy/acme-companion/blob/main/app/letsencrypt_service.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/nginx-proxy/acme-companion/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "nginx-proxy-manager",
+  "name": "Nginx Proxy Manager",
+  "kind": "server",
+  "summary": "Docker image with a web interface for nginx reverse proxy hosts. Certificates are requested in the same interface and renewed automatically; it runs Certbot and installs the matching Certbot plugin for the chosen DNS provider.",
+  "website": "https://nginxproxymanager.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "NginxProxyManager/nginx-proxy-manager"
+  },
+  "docs": "https://nginxproxymanager.com/guide/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/jc21/nginx-proxy-manager"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "nginx-ui",
+    "swag",
+    "caddy"
+  ],
+  "wraps": "Certbot",
+  "goodFor": "People who prefer a web interface to editing nginx files.",
+  "limits": "The documentation warns that several DNS providers in one instance may cause conflicts between Certbot plugins.",
+  "sources": [
+    {
+      "url": "https://nginxproxymanager.com/certbot/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://nginxproxymanager.com/setup/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/backend/internal/certificate.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/frontend/src/locale/src/HelpDoc/en/Certificates.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "nginx-ui",
+  "name": "Nginx UI",
+  "kind": "server",
+  "summary": "Web interface that manages an nginx server: configuration files, sites, logs and several nodes. It issues and renews certificates with the lego library and can sync them to other nodes; DNS providers come from an official plugin.",
+  "website": "https://nginxui.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "0xJacky/nginx-ui"
+  },
+  "docs": "https://nginxui.com/guide/config-cert.html",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/uozi/nginx-ui"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "nginx-proxy-manager",
+    "certbot",
+    "webinoly"
+  ],
+  "activityPath": "internal/cert",
+  "sources": [
+    {
+      "url": "https://github.com/0xJacky/nginx-ui/blob/dev/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://nginxui.com/guide/config-cert.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/0xJacky/nginx-ui/blob/dev/internal/cert/renewal_schedule.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/0xJacky/nginx-ui/blob/dev/internal/cert/identifiers.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/0xJacky/nginx-ui/blob/dev/app/src/views/certificate/acmeUserColumns.tsx",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

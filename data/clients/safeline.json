@@ -1,0 +1,53 @@
+{
+  "slug": "safeline",
+  "name": "SafeLine",
+  "kind": "server",
+  "summary": "Self-hosted web application firewall that works as a reverse proxy in front of web applications. Its management interface can request a free certificate for a protected domain and renews it automatically.",
+  "website": "https://waf.chaitin.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "chaitin/SafeLine"
+  },
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "bunkerweb",
+    "uusec-waf",
+    "nginx-proxy-manager"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/chaitin/SafeLine/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/chaitin/SafeLine/releases/tag/v9.4.1",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/chaitin/SafeLine/releases/tag/v9.4.3",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/chaitin/SafeLine/blob/main/compose.yaml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/chaitin/SafeLine/blob/main/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

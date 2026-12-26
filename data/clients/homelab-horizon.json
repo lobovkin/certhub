@@ -1,0 +1,50 @@
+{
+  "slug": "homelab-horizon",
+  "name": "Homelab Horizon",
+  "kind": "server",
+  "summary": "Management tool for a home server that combines a WireGuard VPN, split-horizon DNS and an HAProxy reverse proxy. It obtains one wildcard certificate per DNS zone with the lego library, so internal services need no public port.",
+  "website": "https://homelab-horizon.iodesystems.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "IodeSystems/homelab-horizon"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "nginx-proxy-manager",
+    "caddy",
+    "traefik"
+  ],
+  "limits": "It uses dns-01 only, so the zone must be at a supported DNS provider.",
+  "sources": [
+    {
+      "url": "https://github.com/IodeSystems/homelab-horizon/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/IodeSystems/homelab-horizon/blob/main/internal/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/IodeSystems/homelab-horizon/blob/main/go.mod",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/IodeSystems/homelab-horizon/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
