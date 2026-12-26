@@ -2,7 +2,7 @@
   "slug": "sewer",
   "name": "Sewer",
   "kind": "client",
-  "summary": "Python program that works both as a command-line client and as a library for your own code. It includes drivers for DNS services such as Cloudflare, Route 53 and PowerDNS, and you can write your own.",
+  "summary": "Python program that works both as a command-line client and as a library for your own code. It includes drivers for DNS services such as Cloudflare, Aliyun and PowerDNS, and you can write your own. The Route 53 driver works only from code.",
   "website": "https://github.com/komuw/sewer",
   "repo": {
     "host": "github",
@@ -16,7 +16,9 @@
       "url": "https://pypi.org/project/sewer/"
     }
   ],
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Python",
   "license": "MIT",
   "challenges": [
@@ -50,6 +52,10 @@
     },
     {
       "url": "https://github.com/komuw/sewer/blob/master/sewer/client.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/komuw/sewer/blob/master/.github/workflows/build.yml",
       "checkedAt": "2026-12-26"
     }
   ]

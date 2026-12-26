@@ -10,7 +10,9 @@
     "path": "aptise/peter_sslers"
   },
   "docs": "https://github.com/aptise/peter_sslers/blob/main/docs/QuickStart.md",
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Python",
   "license": "MIT",
   "challenges": [
@@ -45,6 +47,10 @@
     },
     {
       "url": "https://github.com/aptise/peter_sslers/blob/main/src/peter_sslers/web/lib/form_utils.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aptise/peter_sslers/blob/main/.github/workflows/core-tests.yml",
       "checkedAt": "2026-12-26"
     }
   ]

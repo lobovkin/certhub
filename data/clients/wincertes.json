@@ -20,8 +20,8 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
-    "ari": null
+    "eab": false,
+    "ari": false
   },
   "topics": [
     "windows-iis"

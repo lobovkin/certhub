@@ -19,10 +19,12 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
-    "ari": null
+    "eab": false,
+    "ari": false
   },
-  "topics": [],
+  "topics": [
+    "kubernetes"
+  ],
   "alternatives": [
     "cert-manager",
     "kcert",

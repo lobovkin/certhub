@@ -30,7 +30,7 @@
     "acme-redirect"
   ],
   "goodFor": "OpenBSD servers, because no extra package is needed.",
-  "limits": "ACME Renewal Information was added after OpenBSD 8.0 and is so far only in the development version.",
+  "limits": "Wildcard names work only when the certificate authority asks for no challenge, because the client answers http-01 only.",
   "activityPath": "usr.sbin/acme-client",
   "sources": [
     {
@@ -51,6 +51,10 @@
     },
     {
       "url": "https://github.com/openbsd/src/blob/master/usr.sbin/acme-client/main.c",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openbsd/src/commit/8544b5341789a71fe7aa7c0af3125d98dc062a6c",
       "checkedAt": "2026-12-26"
     }
   ]

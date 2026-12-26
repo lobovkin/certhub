@@ -23,7 +23,7 @@
   "features": {
     "wildcard": null,
     "eab": false,
-    "ari": null
+    "ari": false
   },
   "topics": [],
   "alternatives": [

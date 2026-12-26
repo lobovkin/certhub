@@ -31,7 +31,9 @@
     "eab": null,
     "ari": null
   },
-  "topics": [],
+  "topics": [
+    "ansible-terraform"
+  ],
   "alternatives": [
     "chef-acme",
     "geerlingguy-certbot",

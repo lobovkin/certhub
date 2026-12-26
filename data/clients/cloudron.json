@@ -4,11 +4,6 @@
   "kind": "server",
   "summary": "Subscription platform that installs and updates self-hosted web apps on an Ubuntu server. It requests wildcard certificates by default when it has API access to the DNS provider, and individual ones over HTTP otherwise.",
   "website": "https://www.cloudron.io/",
-  "repo": {
-    "host": "gitlab",
-    "origin": "https://git.cloudron.io",
-    "path": "platform/box"
-  },
   "docs": "https://docs.cloudron.io/domains/",
   "platforms": [
     "Linux"
@@ -31,7 +26,11 @@
     "caprover"
   ],
   "limits": "Wildcard certificates require one of the DNS providers that Cloudron can control through an API.",
-  "activityPath": "src/acme2.js",
+  "manual": {
+    "lastActivity": "2026-10-26",
+    "evidence": "https://blog.cloudron.io/cloudron-10-1/",
+    "checkedAt": "2026-12-26"
+  },
   "sources": [
     {
       "url": "https://docs.cloudron.io/domains/",

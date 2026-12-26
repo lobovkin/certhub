@@ -9,7 +9,10 @@
     "origin": "https://github.com",
     "path": "diafygi/acme-tiny"
   },
-  "platforms": [],
+  "platforms": [
+    "Linux",
+    "BSD"
+  ],
   "language": "Python",
   "license": "MIT",
   "challenges": [
@@ -35,6 +38,14 @@
     },
     {
       "url": "https://github.com/diafygi/acme-tiny/blob/main/acme_tiny.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://packages.debian.org/stable/acme-tiny",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.freshports.org/security/py-acme-tiny/",
       "checkedAt": "2026-12-26"
     }
   ]

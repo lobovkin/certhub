@@ -30,7 +30,9 @@
     "eab": true,
     "ari": true
   },
-  "topics": [],
+  "topics": [
+    "kubernetes"
+  ],
   "alternatives": [
     "traefik"
   ],

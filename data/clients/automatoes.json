@@ -15,7 +15,9 @@
       "url": "https://pypi.org/project/automatoes/"
     }
   ],
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Python",
   "license": "Apache-2.0",
   "challenges": [
@@ -50,6 +52,10 @@
     },
     {
       "url": "https://pypi.org/project/automatoes/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/candango/automatoes/blob/develop/.github/workflows/run_tests.yml",
       "checkedAt": "2026-12-26"
     }
   ]

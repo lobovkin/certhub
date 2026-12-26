@@ -41,7 +41,10 @@
     "eab": true,
     "ari": true
   },
-  "topics": [],
+  "topics": [
+    "nginx",
+    "apache"
+  ],
   "alternatives": [
     "acme-sh",
     "lego",

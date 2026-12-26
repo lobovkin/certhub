@@ -9,7 +9,9 @@
     "origin": "https://github.com",
     "path": "moepman/acertmgr"
   },
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Python",
   "license": "ISC",
   "challenges": [
@@ -43,6 +45,10 @@
     },
     {
       "url": "https://github.com/moepman/acertmgr/blob/master/setup.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/moepman/acertmgr/blob/master/docs/archlinux/python-acertmgr/PKGBUILD",
       "checkedAt": "2026-12-26"
     }
   ]

@@ -31,7 +31,9 @@
     "eab": true,
     "ari": true
   },
-  "topics": [],
+  "topics": [
+    "windows-iis"
+  ],
   "alternatives": [
     "simple-acme",
     "posh-acme"

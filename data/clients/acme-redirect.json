@@ -2,7 +2,7 @@
   "slug": "acme-redirect",
   "name": "acme-redirect",
   "kind": "client",
-  "summary": "Small daemon written in Rust that takes over port 80, answers the ACME challenge there and redirects every other request to HTTPS. A separate systemd timer renews the certificates and can reload any web server afterwards.",
+  "summary": "Rust program that combines two jobs on a web server: it owns port 80, where it serves ACME challenge files and sends all other visitors to HTTPS, and a systemd timer uses it to renew certificates and reload the services that need them.",
   "website": "https://github.com/kpcyrd/acme-redirect",
   "repo": {
     "host": "github",

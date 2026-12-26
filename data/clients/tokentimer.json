@@ -12,7 +12,9 @@
   "docs": "https://tokentimer.ch/docs/self-hosted/certificates",
   "platforms": [
     "Docker",
-    "Kubernetes"
+    "Kubernetes",
+    "Linux",
+    "Windows"
   ],
   "language": "JavaScript",
   "license": "AGPL-3.0-or-later",
@@ -21,7 +23,7 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
+    "eab": true,
     "ari": null
   },
   "topics": [],
@@ -43,6 +45,10 @@
     },
     {
       "url": "https://github.com/tokentimerch/tokentimer-core/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tokentimerch/tokentimer-core/blob/main/docs/certops/agent/configuration.md",
       "checkedAt": "2026-12-26"
     }
   ]

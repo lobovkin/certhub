@@ -10,7 +10,9 @@
     "path": "adrien/acme-dns-tiny"
   },
   "docs": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/documentations/howto-use.md",
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Python",
   "license": "MIT",
   "challenges": [
@@ -43,6 +45,10 @@
     },
     {
       "url": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/documentations/howto-use.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/.gitlab-ci.yml",
       "checkedAt": "2026-12-26"
     }
   ]

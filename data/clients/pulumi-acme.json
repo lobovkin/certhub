@@ -25,7 +25,9 @@
     "eab": true,
     "ari": true
   },
-  "topics": [],
+  "topics": [
+    "ansible-terraform"
+  ],
   "alternatives": [
     "terraform-acme",
     "lego",

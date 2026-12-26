@@ -22,8 +22,8 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
-    "ari": null
+    "eab": false,
+    "ari": false
   },
   "topics": [],
   "alternatives": [
@@ -31,7 +31,7 @@
     "acme-lw-d",
     "uacme"
   ],
-  "limits": "Calls block while they wait for the network, so the authors advise using a separate thread.",
+  "limits": "It works only with Let's Encrypt, whose addresses are fixed in the code.",
   "sources": [
     {
       "url": "https://github.com/jmccl/acme-lw/blob/master/README.md",

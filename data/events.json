@@ -1093,5 +1093,10 @@
     "date": "2026-12-26",
     "slug": "yunohost",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cloudron",
+    "type": "added"
   }
 ]

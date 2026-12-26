@@ -40,7 +40,10 @@
     "eab": true,
     "ari": false
   },
-  "topics": [],
+  "topics": [
+    "docker",
+    "kubernetes"
+  ],
   "alternatives": [
     "caddy",
     "cert-manager"

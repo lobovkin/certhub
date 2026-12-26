@@ -35,7 +35,9 @@
     "eab": true,
     "ari": true
   },
-  "topics": [],
+  "topics": [
+    "docker"
+  ],
   "alternatives": [
     "traefik"
   ],
