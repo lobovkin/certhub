@@ -1,0 +1,62 @@
+{
+  "slug": "acmephp",
+  "name": "Acme PHP",
+  "kind": "client",
+  "summary": "Command-line client shipped as a single PHAR file and driven by a configuration file. Its core and SSL parts are also published as separate PHP libraries, and it can request the EAB credentials for ZeroSSL by itself.",
+  "website": "https://acmephp.github.io",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "acmephp/acmephp"
+  },
+  "docs": "https://acmephp.github.io/documentation/",
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/acmephp/acmephp"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmecert",
+    "rw-acme-client",
+    "certbot"
+  ],
+  "limits": "The latest release, 2.1.0, dates from June 2022.",
+  "sources": [
+    {
+      "url": "https://github.com/acmephp/acmephp/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://acmephp.github.io/documentation/guides/dns-challenge.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/acmephp/acmephp/blob/master/src/Cli/Command/RunCommand.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/acmephp/acmephp/blob/master/src/Core/AcmeClient.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/acmephp/acmephp/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

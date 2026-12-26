@@ -1,0 +1,54 @@
+{
+  "slug": "intercert",
+  "name": "intercert",
+  "kind": "client",
+  "summary": "Go server and agent for machines that a public certificate authority cannot reach. The server obtains certificates through dns-01 and keeps them encrypted in PostgreSQL, and agents on each machine fetch them, write the files and run hooks.",
+  "website": "https://github.com/evenh/intercert",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "evenh/intercert"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acmetk",
+    "cert-manager",
+    "dnsrobocert"
+  ],
+  "goodFor": "Private networks where the domain's DNS is at DigitalOcean, Amazon Route 53 or Google Cloud DNS.",
+  "limits": "The author states that the project is not stable yet.",
+  "sources": [
+    {
+      "url": "https://github.com/evenh/intercert/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evenh/intercert/blob/master/docs/configuration.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evenh/intercert/blob/master/docs/monitoring.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/evenh/intercert/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

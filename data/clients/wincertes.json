@@ -1,0 +1,53 @@
+{
+  "slug": "wincertes",
+  "name": "WinCertes",
+  "kind": "client",
+  "summary": "Command-line client for Windows, built on the Certes library. One command can request a certificate, bind it to an IIS site and create a scheduled task for renewal. PowerShell scripts can handle deployment to other services.",
+  "website": "https://github.com/aloopkin/WinCertes",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "aloopkin/WinCertes"
+  },
+  "platforms": [
+    "Windows"
+  ],
+  "language": "C#",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "windows-iis"
+  ],
+  "alternatives": [
+    "simple-acme",
+    "win-acme",
+    "posh-acme"
+  ],
+  "limits": "The latest release, 1.4.4, dates from March 2022.",
+  "sources": [
+    {
+      "url": "https://github.com/aloopkin/WinCertes/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aloopkin/WinCertes/blob/master/WinCertes/CertesWrapper.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aloopkin/WinCertes/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aloopkin/WinCertes/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

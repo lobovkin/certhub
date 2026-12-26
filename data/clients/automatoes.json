@@ -1,0 +1,56 @@
+{
+  "slug": "automatoes",
+  "name": "Automatoes",
+  "kind": "client",
+  "summary": "Python client that replaces the older ManuaLE and keeps its manuale command. You register, authorise the domains and issue the certificate step by step, from any machine and without root rights.",
+  "website": "https://github.com/candango/automatoes",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "candango/automatoes"
+  },
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/automatoes/"
+    }
+  ],
+  "platforms": [],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-tiny",
+    "certbot",
+    "lego"
+  ],
+  "goodFor": "People who want to obtain a certificate by hand on a machine other than the server.",
+  "limits": "It does not renew certificates automatically, so you repeat the steps before they expire.",
+  "sources": [
+    {
+      "url": "https://github.com/candango/automatoes/blob/develop/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/candango/automatoes/blob/develop/automatoes/authorize.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/candango/automatoes/blob/develop/tests/acme_integration_test.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pypi.org/project/automatoes/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

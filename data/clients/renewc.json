@@ -1,0 +1,46 @@
+{
+  "slug": "renewc",
+  "name": "renewc",
+  "kind": "client",
+  "summary": "Static Linux binary written in Rust that obtains or renews a certificate and, when something fails, looks for the cause. For example, it names the program that occupies the port or reads the HAProxy configuration to suggest another one.",
+  "website": "https://github.com/yara-blue/renewc",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "yara-blue/renewc"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-redirect",
+    "uacme",
+    "lego"
+  ],
+  "goodFor": "Linux servers, including Raspberry Pi and other ARM boards, where nothing should be installed.",
+  "sources": [
+    {
+      "url": "https://github.com/yara-blue/renewc/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yara-blue/renewc/blob/main/renewc/src/renew.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yara-blue/renewc/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

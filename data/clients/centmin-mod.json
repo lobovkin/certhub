@@ -1,0 +1,50 @@
+{
+  "slug": "centmin-mod",
+  "name": "Centmin Mod",
+  "kind": "server",
+  "summary": "Shell-based installer and menu that sets up nginx, PHP-FPM and MariaDB on AlmaLinux and Rocky Linux. When you add a website, its acmetool.sh addon can request a certificate through acme.sh, validated by webroot or Cloudflare DNS.",
+  "website": "https://centminmod.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "centminmod/centminmod"
+  },
+  "docs": "https://centminmod.com/letsencrypt-freessl",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "acme-nginx",
+    "caddy"
+  ],
+  "wraps": "acme-sh",
+  "limits": "Certificate support must be switched on in its configuration file; otherwise new sites get a self-signed certificate.",
+  "activityPath": "addons/acmetool.sh",
+  "sources": [
+    {
+      "url": "https://centminmod.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://centminmod.com/letsencrypt-freessl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/centminmod/centminmod/blob/master/addons/acmetool.sh",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "kelunik-acme-client",
+  "name": "kelunik/acme-client",
+  "kind": "client",
+  "summary": "Command-line client written in PHP and shipped as a single PHAR file. One YAML file lists the certificates, and the auto command issues or renews what is due and returns exit codes that a cron script can use.",
+  "website": "https://github.com/kelunik/acme-client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kelunik/acme-client"
+  },
+  "platforms": [
+    "Linux",
+    "Windows"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "certsage",
+    "acme-tiny",
+    "getssl"
+  ],
+  "goodFor": "Servers that already have PHP 8.1 or later.",
+  "limits": "It needs a running web server with a document root to answer the challenge.",
+  "sources": [
+    {
+      "url": "https://github.com/kelunik/acme-client/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kelunik/acme-client/blob/master/src/Commands/Issue.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kelunik/acme-client/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

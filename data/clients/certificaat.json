@@ -1,0 +1,55 @@
+{
+  "slug": "certificaat",
+  "name": "Certificaat",
+  "kind": "client",
+  "summary": "Command-line client for the JVM, written in Clojure on top of the acme4j library. One repeatable command covers both the first request and later renewals, with a configuration file for each domain and plugins that act before and after issuance.",
+  "website": "https://github.com/danielsz/certificaat",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "danielsz/certificaat"
+  },
+  "docs": "https://danielsz.github.io/certificaat/",
+  "packages": [
+    {
+      "label": "Clojars",
+      "url": "https://clojars.org/org.danielsz/certificaat"
+    }
+  ],
+  "platforms": [
+    "JVM"
+  ],
+  "language": "Clojure",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certbot",
+    "lego",
+    "pjac"
+  ],
+  "limits": "The documentation says that licensing terms have not been decided yet.",
+  "sources": [
+    {
+      "url": "https://danielsz.github.io/certificaat/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/danielsz/certificaat/blob/master/docs/index.org",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/danielsz/certificaat/blob/master/src/certificaat/domain.clj",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "acme-yg",
+  "name": "acme-yg",
+  "kind": "client",
+  "summary": "Menu-driven shell script in Chinese that installs acme.sh on a VPS and requests certificates for an IP address or a domain. It can use port 80 or the DNS services of Cloudflare, DNSPod and Aliyun, and sets up daily renewal with cron.",
+  "website": "https://github.com/yonggekkk/acme-yg",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "yonggekkk/acme-yg"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "getssl",
+    "dehydrated"
+  ],
+  "wraps": "acme-sh",
+  "limits": "In port 80 mode the script stops any program that uses that port, and the menus are in Chinese only.",
+  "sources": [
+    {
+      "url": "https://github.com/yonggekkk/acme-yg/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yonggekkk/acme-yg/blob/main/acme.sh",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

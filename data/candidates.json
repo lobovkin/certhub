@@ -23,8 +23,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python ACME v2 client that issues and renews certificates itself.",
+    "slug": "acertmgr"
   },
   {
     "name": "acme",
@@ -32,8 +33,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Perl command-line client that orders certificates over ACME v2 and has a cron mode for renewal.",
+    "slug": "rapsys-acme"
   },
   {
     "name": "acme",
@@ -68,8 +70,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Java library that implements the RFC 8555 client side.",
+    "slug": "acme4j"
   },
   {
     "name": "acmebot",
@@ -77,8 +80,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python certificate manager that speaks ACME v2 itself.",
+    "slug": "acmebot-python"
   },
   {
     "name": "acmebot",
@@ -86,8 +90,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It issues and renews certificates over ACME v2 for Azure and has its own ACME client code.",
+    "slug": "acmebot-azure"
   },
   {
     "name": "ACMECert PHP library",
@@ -95,8 +100,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PHP library that obtains certificates from any RFC 8555 authority.",
+    "slug": "acmecert"
   },
   {
     "name": "acme-cert-tool",
@@ -104,8 +110,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a single-file Python ACME v2 client.",
+    "slug": "acme-cert-tool"
   },
   {
     "name": "acme-client-portable",
@@ -113,8 +120,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Development moved in January 2024 to the author's own git server, which refuses automated access, so we cannot confirm a current release date."
   },
   {
     "name": "acme-companion",
@@ -131,8 +138,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "ACME v2 client component for the 4D development platform, with 8 stars and no commits since September 2024."
   },
   {
     "name": "acmed",
@@ -140,8 +147,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is an ACME v2 client daemon; it is archived but has more than 100 stars.",
+    "slug": "acmed"
   },
   {
     "name": "acme-dns",
@@ -158,8 +166,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It is a Certbot hook that creates DNS validation accounts and does not request certificates itself."
   },
   {
     "name": "acme-dns-tiny",
@@ -167,8 +175,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python ACME v2 client for DNS validation, with a release in December 2026.",
+    "slug": "acme-dns-tiny"
   },
   {
     "name": "acme_email",
@@ -176,8 +185,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It obtains S/MIME certificates for email addresses, not TLS certificates for servers."
   },
   {
     "name": "ACME-HTML-Web-Browser-Client",
@@ -203,8 +212,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "C++ library that orders certificates from Let's Encrypt over ACME v2.",
+    "slug": "acme-lw"
   },
   {
     "name": "acme-lw-d",
@@ -212,8 +222,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Command-line client written in D that orders certificates over RFC 8555.",
+    "slug": "acme-lw-d"
   },
   {
     "name": "acme-micro",
@@ -230,8 +241,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python ACME v2 client made for nginx.",
+    "slug": "acme-nginx"
   },
   {
     "name": "Acme PHP",
@@ -239,8 +251,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PHP command-line client and library set that obtains and renews certificates; inactive but it has over 100 stars.",
+    "slug": "acmephp"
   },
   {
     "name": "ACME-PS",
@@ -257,8 +270,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is an ACME v2 client combined with a daemon that redirects HTTP to HTTPS.",
+    "slug": "acme-redirect"
   },
   {
     "name": "acme.sh",
@@ -277,8 +291,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": ".NET Standard library that implements an ACME v2 client; inactive but it has over 100 stars.",
+    "slug": "acmesharpcore"
   },
   {
     "name": "acmesmith",
@@ -286,8 +301,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Ruby ACME v2 client that stores certificates in cloud storage.",
+    "slug": "acmesmith"
   },
   {
     "name": "AcmeSwift",
@@ -295,8 +311,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Swift library that orders certificates over ACME v2.",
+    "slug": "acmeswift"
   },
   {
     "name": "ACME Tiny",
@@ -304,8 +321,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a small Python ACME v2 client.",
+    "slug": "acme-tiny"
   },
   {
     "name": "acmetk",
@@ -313,8 +331,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Its broker and proxy modes obtain certificates from an external authority with a built-in ACME v2 client.",
+    "slug": "acmetk"
   },
   {
     "name": "acmetool",
@@ -322,8 +341,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Go ACME client whose current code uses ACME v2; it is inactive but has more than 100 stars.",
+    "slug": "acmetool"
   },
   {
     "name": "acmex",
@@ -340,8 +360,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a wrapper around acme.sh whose stated purpose is to issue and renew certificates.",
+    "slug": "acme-yg"
   },
   {
     "name": "ACMEz",
@@ -385,8 +406,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It supports only ACME v1 and has not changed since 2015."
   },
   {
     "name": "agnos",
@@ -394,8 +415,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Rust ACME v2 client with its own DNS server for dns-01.",
+    "slug": "agnos"
   },
   {
     "name": "allinssl",
@@ -484,8 +506,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It issues and renews certificates over ACME v2 for Azure App Service.",
+    "slug": "appservice-acmebot"
   },
   {
     "name": "authelia",
@@ -529,8 +552,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python ACME v2 client for step-by-step use.",
+    "slug": "automatoes"
   },
   {
     "name": "autotls",
@@ -556,8 +580,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "It is an ACME v2 shell script with 19 stars and no commits since July 2024."
   },
   {
     "name": "bore",
@@ -621,8 +645,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a web server stack whose acmetool.sh addon issues and renews certificates through acme.sh.",
+    "slug": "centmin-mod"
   },
   {
     "name": "Certbot",
@@ -649,8 +674,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": ".NET library and command-line tool for RFC 8555.",
+    "slug": "certes"
   },
   {
     "name": "Certhub",
@@ -676,8 +702,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Clojure command-line client that obtains and renews certificates; inactive but it has over 100 stars.",
+    "slug": "certificaat"
   },
   {
     "name": "certify",
@@ -778,8 +805,9 @@
     "from": [
       "acmeclients"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a PHP ACME v2 client for shared hosting, with a release in December 2026.",
+    "slug": "certsage"
   },
   {
     "name": "Cert Warden",
@@ -895,8 +923,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Perl ACME v2 client and library; it is inactive but has more than 100 stars.",
+    "slug": "crypt-le"
   },
   {
     "name": "CyberPanel",
@@ -913,8 +942,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "C library with an RFC 8555 client for embedded devices, and its source is on GitHub.",
+    "slug": "cycloneacme"
   },
   {
     "name": "dehydrated",
@@ -932,8 +962,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Commercial Delphi component that requests Let's Encrypt certificates over ACME v2.",
+    "slug": "delphiacme"
   },
   {
     "name": "DirectAdmin",
@@ -968,8 +999,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a wrapper around Certbot whose stated purpose is to issue and renew certificates through DNS validation.",
+    "slug": "dnsrobocert"
   },
   {
     "name": "DnsServer",
@@ -1094,8 +1126,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Library that lets ESP32 devices obtain their own certificates over RFC 8555, with a release in September 2026.",
+    "slug": "esp32-acme-client"
   },
   {
     "name": "ferron",
@@ -1130,8 +1163,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its code and instructions use only ACME v1 calls and the ACME v1 address of Let's Encrypt."
   },
   {
     "name": "fritz-tls",
@@ -1195,8 +1228,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a shell ACME v2 client.",
+    "slug": "ght-acme-sh"
   },
   {
     "name": "gitea",
@@ -1357,8 +1391,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It obtains certificates over ACME v2 on a central server and distributes them to machines on a private network.",
+    "slug": "intercert"
   },
   {
     "name": "ISPConfig",
@@ -1375,8 +1410,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "PHP library with ACME v2 support, 26 stars and no commits since May 2024."
   },
   {
     "name": "J8a",
@@ -1447,8 +1482,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Non-blocking PHP library that implements the RFC 8555 client side.",
+    "slug": "kelunik-acme"
   },
   {
     "name": "kelunik/acme-client",
@@ -1456,8 +1492,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a PHP command-line ACME v2 client.",
+    "slug": "kelunik-acme-client"
   },
   {
     "name": "Key Vault Acmebot",
@@ -1501,8 +1538,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Laravel package that issues and renews certificates over ACME v2 with code from Acme PHP.",
+    "slug": "laravel-lets-encrypt"
   },
   {
     "name": "le-acme2-php library",
@@ -1510,8 +1548,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PHP library that issues and renews Let's Encrypt certificates over ACME v2.",
+    "slug": "le-acme2-php"
   },
   {
     "name": "Lego",
@@ -1548,8 +1587,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Java library that obtains and renews certificates inside a Spring Boot application.",
+    "slug": "letsencrypt-helper"
   },
   {
     "name": "letsencrypt-rails-heroku",
@@ -1557,8 +1597,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Ruby gem that issues and renews certificates for Rails apps on Heroku; deprecated but it has over 100 stars.",
+    "slug": "letsencrypt-rails-heroku"
   },
   {
     "name": "letsproxy",
@@ -1593,8 +1634,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "ASP.NET Core library that obtains certificates over ACME; archived but it has over 100 stars.",
+    "slug": "lettuceencrypt"
   },
   {
     "name": "LettuceEncrypt",
@@ -1737,8 +1779,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Micronaut module that obtains and refreshes certificates over ACME.",
+    "slug": "micronaut-acme"
   },
   {
     "name": "MikroTik RouterOS",
@@ -1782,8 +1825,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Perl library that implements the RFC 8555 client side, and its source is on GitHub.",
+    "slug": "net-acme2"
   },
   {
     "name": "NethServer",
@@ -1872,8 +1916,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is the ACME v2 client of the OpenBSD base system.",
+    "slug": "openbsd-acme-client"
   },
   {
     "name": "OPNsense ACME client",
@@ -1908,8 +1953,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Erlang library that orders certificates over RFC 8555; the ejabberd server depends on it.",
+    "slug": "p1-acme"
   },
   {
     "name": "packages",
@@ -1944,8 +1990,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a certificate manager with its own ACME v2 client.",
+    "slug": "peter-sslers"
   },
   {
     "name": "pfSense",
@@ -2007,8 +2054,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Java command-line client for ACME v2; inactive but it has over 100 stars.",
+    "slug": "pjac"
   },
   {
     "name": "Plesk Web Hosting Control Panel",
@@ -2135,8 +2183,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Rails engine that issues and renews certificates over ACME v2.",
+    "slug": "rails-letsencrypt"
   },
   {
     "name": "rancher",
@@ -2153,8 +2202,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Rust ACME v2 client; the repository moved to yara-blue/renewc.",
+    "slug": "renewc"
   },
   {
     "name": "reproxy",
@@ -2207,8 +2257,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PHP library that requests, renews and revokes Let's Encrypt certificates.",
+    "slug": "rw-acme-client"
   },
   {
     "name": "s3www",
@@ -2243,8 +2294,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "It is a Python ACME v2 client and library; it is inactive but has more than 100 stars.",
+    "slug": "sewer"
   },
   {
     "name": "sftpgo",
@@ -2308,8 +2360,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Elixir library whose native client obtains and renews certificates inside the application.",
+    "slug": "site-encrypt"
   },
   {
     "name": "slickstack",
@@ -2381,8 +2434,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It is a set of Certbot hooks that create DNS records at Strato and does not request certificates itself."
   },
   {
     "name": "SWAG - Secure Web Application Gateway",
@@ -2582,8 +2635,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Ruby library that implements the RFC 8555 client side.",
+    "slug": "unixcharles-acme-client"
   },
   {
     "name": "uusec-waf",
@@ -2691,8 +2745,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Windows command-line client that issues and renews certificates over ACME v2; inactive but it has over 100 stars.",
+    "slug": "wincertes"
   },
   {
     "name": "x509",
@@ -2727,8 +2782,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PHP library that orders Let's Encrypt certificates over ACME v2.",
+    "slug": "yaac"
   },
   {
     "name": "yunohost",

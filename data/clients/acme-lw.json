@@ -1,0 +1,49 @@
+{
+  "slug": "acme-lw",
+  "name": "acme-lw",
+  "kind": "library",
+  "summary": "C++ static library that creates certificates inside the calling process, without starting other programs or writing files. A small command-line client is included, mainly as a testbed for the library.",
+  "website": "https://github.com/jmccl/acme-lw",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "jmccl/acme-lw"
+  },
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cycloneacme",
+    "acme-lw-d",
+    "uacme"
+  ],
+  "limits": "Calls block while they wait for the network, so the authors advise using a separate thread.",
+  "sources": [
+    {
+      "url": "https://github.com/jmccl/acme-lw/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jmccl/acme-lw/blob/master/lib/acme-lw.cpp",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jmccl/acme-lw/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

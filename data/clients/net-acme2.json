@@ -1,0 +1,51 @@
+{
+  "slug": "net-acme2",
+  "name": "Net::ACME2",
+  "kind": "library",
+  "summary": "Perl module with the client logic for RFC 8555. It covers accounts, orders, key rollover and revocation, while the calling program satisfies the challenges. Non-blocking network access is available as an experimental option.",
+  "website": "https://github.com/cpan-authors/Net-ACME2",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "cpan-authors/Net-ACME2"
+  },
+  "platforms": [
+    "Perl"
+  ],
+  "language": "Perl",
+  "license": "Artistic-1.0-Perl OR GPL-1.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "rapsys-acme",
+    "unixcharles-acme-client",
+    "acmecert"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/cpan-authors/Net-ACME2/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cpan-authors/Net-ACME2/blob/main/Changes",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cpan-authors/Net-ACME2/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://fastapi.metacpan.org/v1/release/Net-ACME2",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

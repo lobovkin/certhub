@@ -1,0 +1,58 @@
+{
+  "slug": "agnos",
+  "name": "Agnos",
+  "kind": "client",
+  "summary": "Rust client that runs its own small DNS server to answer dns-01 challenges. You delegate the challenge name to it once with an NS record, so it needs no access to your DNS provider's API.",
+  "website": "https://github.com/krtab/agnos",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "krtab/agnos"
+  },
+  "packages": [
+    {
+      "label": "Docker Hub (third party)",
+      "url": "https://hub.docker.com/r/epiceric/agnos"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-dns-tiny",
+    "lego",
+    "dnsrobocert"
+  ],
+  "goodFor": "Wildcard certificates for domains whose DNS provider has no API.",
+  "limits": "UDP port 53 of the machine must be free and reachable from the internet.",
+  "sources": [
+    {
+      "url": "https://github.com/krtab/agnos/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/krtab/agnos/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/krtab/agnos/blob/main/config_example.toml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://hub.docker.com/r/epiceric/agnos",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

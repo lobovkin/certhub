@@ -1,0 +1,51 @@
+{
+  "slug": "rapsys-acme",
+  "name": "acme (Rapsys)",
+  "kind": "client",
+  "summary": "Perl command-line client with three subcommands: conf writes a configuration file for a set of domains, cert requests the certificates listed in it, and cron requests them again once they are more than 60 days old.",
+  "website": "https://git.rapsys.eu/acme",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Perl",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "getssl",
+    "acme-sh"
+  ],
+  "goodFor": "Servers with a Debian or Red Hat file layout, whose certificate paths the configuration command can fill in.",
+  "manual": {
+    "lastActivity": "2026-11-25",
+    "evidence": "https://git.rapsys.eu/acme",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://git.rapsys.eu/acme",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.rapsys.eu/acme/blob_plain/HEAD:/README",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.rapsys.eu/acme/blob_plain/HEAD:/Acme.pm",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.rapsys.eu/acme/blob_plain/HEAD:/acme-cron.1",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

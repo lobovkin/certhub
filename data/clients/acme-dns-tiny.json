@@ -1,0 +1,49 @@
+{
+  "slug": "acme-dns-tiny",
+  "name": "acme-dns-tiny",
+  "kind": "client",
+  "summary": "Python script of about 400 lines, forked from acme-tiny, that validates domains only through DNS. It takes a certificate signing request, so it never needs the domain's private key, and it runs without root rights.",
+  "website": "https://acme-dns-tiny.adorsaz.ch",
+  "repo": {
+    "host": "gitlab",
+    "origin": "https://gitlab.adorsaz.ch",
+    "path": "adrien/acme-dns-tiny"
+  },
+  "docs": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/documentations/howto-use.md",
+  "platforms": [],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-tiny",
+    "agnos",
+    "dehydrated"
+  ],
+  "limits": "It needs a DNS server that accepts dynamic updates authenticated with a TSIG key.",
+  "sources": [
+    {
+      "url": "https://acme-dns-tiny.adorsaz.ch",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.adorsaz.ch/adrien/acme-dns-tiny/-/blob/main/documentations/howto-use.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

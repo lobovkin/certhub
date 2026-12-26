@@ -1,0 +1,49 @@
+{
+  "slug": "micronaut-acme",
+  "name": "Micronaut ACME",
+  "kind": "library",
+  "summary": "Official module that lets applications built with the Micronaut framework order and refresh their own certificates. A background task checks the certificate at intervals. The protocol work is done by acme4j.",
+  "website": "https://github.com/micronaut-projects/micronaut-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "micronaut-projects/micronaut-acme"
+  },
+  "docs": "https://micronaut-projects.github.io/micronaut-acme/latest/guide/index.html",
+  "platforms": [
+    "JVM",
+    "Micronaut"
+  ],
+  "language": "Java",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme4j",
+    "letsencrypt-helper"
+  ],
+  "limits": "By default the DNS challenge prints the record for you to create by hand; automating it needs a custom class.",
+  "sources": [
+    {
+      "url": "https://github.com/micronaut-projects/micronaut-acme/blob/6.2.x/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://micronaut-projects.github.io/micronaut-acme/latest/guide/index.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/micronaut-projects/micronaut-acme/blob/6.2.x/acme/src/main/java/io/micronaut/acme/AcmeConfiguration.java",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

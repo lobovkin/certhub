@@ -1,0 +1,59 @@
+{
+  "slug": "acme4j",
+  "name": "acme4j",
+  "kind": "library",
+  "summary": "Java library for the full RFC 8555 client flow, from account creation to revocation. It also covers certificates for IP addresses, renewal information and, as experimental features, S/MIME certificates and certificate profiles.",
+  "website": "https://acme4j.shredzone.org",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "shred/acme4j"
+  },
+  "docs": "https://shredzone.org/maven/acme4j/",
+  "packages": [
+    {
+      "label": "Maven Central",
+      "url": "https://central.sonatype.com/artifact/org.shredzone.acme4j/acme4j-client"
+    }
+  ],
+  "platforms": [
+    "JVM"
+  ],
+  "language": "Java",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "micronaut-acme",
+    "letsencrypt-helper",
+    "certes"
+  ],
+  "limits": "It requires Java 17 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/shred/acme4j/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shred/acme4j/blob/master/src/doc/docs/usage/account.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shred/acme4j/blob/master/src/doc/docs/usage/order.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shred/acme4j/blob/master/src/doc/docs/usage/renewal.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

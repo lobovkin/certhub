@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "acme component",
+    "url": "https://github.com/blegay/acme_component",
+    "lastActivity": "2024-09-05"
+  },
+  {
+    "name": "bacme",
+    "url": "https://gitlab.com/sinclair2/bacme",
+    "lastActivity": "2024-07-17"
+  },
+  {
+    "name": "itr-acme-client PHP library",
+    "url": "https://github.com/ITronic/itr-acme-client",
+    "lastActivity": "2024-05-25"
+  }
+]

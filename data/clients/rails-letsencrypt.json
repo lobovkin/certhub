@@ -1,0 +1,52 @@
+{
+  "slug": "rails-letsencrypt",
+  "name": "rails-letsencrypt",
+  "kind": "library",
+  "summary": "Rails engine that keeps domains and their certificates as database records, answers the HTTP challenge through a mounted route, and renews with a rake task or a background job. Certificates can also be copied to Redis.",
+  "website": "https://github.com/elct9620/rails-letsencrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "elct9620/rails-letsencrypt"
+  },
+  "packages": [
+    {
+      "label": "RubyGems",
+      "url": "https://rubygems.org/gems/rails-letsencrypt"
+    }
+  ],
+  "platforms": [
+    "Ruby on Rails"
+  ],
+  "language": "Ruby",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "unixcharles-acme-client",
+    "letsencrypt-rails-heroku"
+  ],
+  "goodFor": "Setups where ngx_mruby or Kong loads certificates dynamically.",
+  "limits": "It requires Rails 7.2 and Ruby 3.2 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/elct9620/rails-letsencrypt/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/elct9620/rails-letsencrypt/blob/main/lib/letsencrypt/verify_service.rb",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/elct9620/rails-letsencrypt/blob/main/rails-letsencrypt.gemspec",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

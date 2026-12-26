@@ -1,0 +1,58 @@
+{
+  "slug": "acmesharpcore",
+  "name": "ACMESharpCore",
+  "kind": "library",
+  "summary": "ACME v2 client library for .NET Standard 2.0, written as the successor to the older ACMESharp library for .NET Framework. The repository includes sample programs, among them a command-line tool.",
+  "website": "https://github.com/PKISharp/ACMESharpCore",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "PKISharp/ACMESharpCore"
+  },
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/ACMESharpCore"
+    }
+  ],
+  "platforms": [
+    ".NET"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certes",
+    "posh-acme",
+    "simple-acme"
+  ],
+  "limits": "Its documentation describes tls-alpn-01 support as initial.",
+  "sources": [
+    {
+      "url": "https://github.com/PKISharp/ACMESharpCore/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACMESharpCore/blob/master/src/ACMESharp/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACMESharpCore/blob/master/src/examples/ACMECLI/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACMESharpCore/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

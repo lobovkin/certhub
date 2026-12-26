@@ -1,0 +1,58 @@
+{
+  "slug": "acmesmith",
+  "name": "Acmesmith",
+  "kind": "client",
+  "summary": "Ruby command-line client that stores account keys, private keys and certificates in Amazon S3 or on disk, so that many servers can fetch the certificates from one place. Plugins add other storage and DNS services.",
+  "website": "https://github.com/sorah/acmesmith",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "sorah/acmesmith"
+  },
+  "packages": [
+    {
+      "label": "RubyGems",
+      "url": "https://rubygems.org/gems/acmesmith"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Ruby",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acme-sh",
+    "certbot"
+  ],
+  "goodFor": "Groups of servers on AWS that share certificates.",
+  "limits": "Route 53 is the only DNS service supported without a plugin, and http-01 also needs a plugin.",
+  "sources": [
+    {
+      "url": "https://github.com/sorah/acmesmith/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sorah/acmesmith/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sorah/acmesmith/blob/master/lib/acmesmith/command.rb",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://rubygems.org/gems/acmesmith",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

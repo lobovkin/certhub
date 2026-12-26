@@ -1,0 +1,56 @@
+{
+  "slug": "acme-nginx",
+  "name": "acme-nginx",
+  "kind": "client",
+  "summary": "Python client made for servers that run nginx. During HTTP validation it adds a temporary virtual host, reloads nginx and removes the host again. It can also validate through the DNS services of Cloudflare, DigitalOcean or AWS Route 53.",
+  "website": "https://github.com/kshcherban/acme-nginx",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kshcherban/acme-nginx"
+  },
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/acme-nginx/"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "certbot",
+    "acme-redirect",
+    "acme-tiny"
+  ],
+  "limits": "A wildcard name and another name of the same domain cannot be in one certificate.",
+  "sources": [
+    {
+      "url": "https://github.com/kshcherban/acme-nginx/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kshcherban/acme-nginx/blob/master/acme_nginx/AcmeV2.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pypi.org/project/acme-nginx/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

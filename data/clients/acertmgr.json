@@ -1,0 +1,49 @@
+{
+  "slug": "acertmgr",
+  "name": "acertmgr",
+  "kind": "client",
+  "summary": "Python program meant to run from cron or a systemd timer. It reads one configuration file per set of domains, obtains or renews what is due, writes the files with the owner and mode you choose, and runs an action such as a service reload.",
+  "website": "https://github.com/moepman/acertmgr",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "moepman/acertmgr"
+  },
+  "platforms": [],
+  "language": "Python",
+  "license": "ISC",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-tiny",
+    "dehydrated",
+    "certbot"
+  ],
+  "limits": "The only built-in DNS method is RFC 2136 dynamic updates (nsupdate).",
+  "sources": [
+    {
+      "url": "https://github.com/moepman/acertmgr/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/moepman/acertmgr/blob/master/docs/domain.yaml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/moepman/acertmgr/blob/master/acertmgr/authority/v2.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/moepman/acertmgr/blob/master/setup.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

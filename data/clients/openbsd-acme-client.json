@@ -1,0 +1,57 @@
+{
+  "slug": "openbsd-acme-client",
+  "name": "OpenBSD acme-client",
+  "kind": "client",
+  "summary": "ACME client that is part of the OpenBSD base system. It reads the certificate definitions from acme-client.conf and writes the challenge file to a directory that httpd or another local web server serves.",
+  "website": "https://man.openbsd.org/acme-client.1",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "openbsd/src"
+  },
+  "docs": "https://man.openbsd.org/acme-client.conf.5",
+  "platforms": [
+    "OpenBSD"
+  ],
+  "language": "C",
+  "license": "ISC",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "uacme",
+    "acme-tiny",
+    "acme-redirect"
+  ],
+  "goodFor": "OpenBSD servers, because no extra package is needed.",
+  "limits": "ACME Renewal Information was added after OpenBSD 8.0 and is so far only in the development version.",
+  "activityPath": "usr.sbin/acme-client",
+  "sources": [
+    {
+      "url": "https://man.openbsd.org/acme-client.1",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://man.openbsd.org/acme-client.conf.5",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://cvsweb.openbsd.org/src/usr.sbin/acme-client/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.openbsd.org/80.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openbsd/src/blob/master/usr.sbin/acme-client/main.c",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

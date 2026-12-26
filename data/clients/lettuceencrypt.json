@@ -1,0 +1,58 @@
+{
+  "slug": "lettuceencrypt",
+  "name": "LettuceEncrypt",
+  "kind": "library",
+  "summary": "Library for ASP.NET Core that requests a certificate while the application starts and configures the Kestrel web server to use it. The repository is archived, after a period of maintenance for security fixes only.",
+  "website": "https://github.com/natemcmaster/LettuceEncrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "natemcmaster/LettuceEncrypt"
+  },
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/LettuceEncrypt"
+    }
+  ],
+  "platforms": [
+    ".NET"
+  ],
+  "language": "C#",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certes",
+    "caddy",
+    "simple-acme"
+  ],
+  "limits": "It works only when Kestrel faces the internet directly, not with IIS or HTTP.sys.",
+  "sources": [
+    {
+      "url": "https://github.com/natemcmaster/LettuceEncrypt/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/natemcmaster/LettuceEncrypt/blob/main/src/LettuceEncrypt/releasenotes.props",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/natemcmaster/LettuceEncrypt/blob/main/src/LettuceEncrypt/LettuceEncryptOptions.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/natemcmaster/LettuceEncrypt/blob/main/src/LettuceEncrypt/Internal/OptionsValidation.cs",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "certes",
+  "name": "Certes",
+  "kind": "library",
+  "summary": ".NET library for ACME v2 accounts, orders and revocation, with export to PEM and PFX. The same project publishes a command-line tool named certes, which installs as a .NET tool.",
+  "website": "https://github.com/fszlin/certes",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fszlin/certes"
+  },
+  "docs": "https://github.com/fszlin/certes/blob/main/docs/README.md",
+  "packages": [
+    {
+      "label": "NuGet",
+      "url": "https://www.nuget.org/packages/Certes"
+    }
+  ],
+  "platforms": [
+    ".NET"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acmesharpcore",
+    "posh-acme",
+    "simple-acme"
+  ],
+  "limits": "The application has to publish challenge responses and schedule renewals itself.",
+  "sources": [
+    {
+      "url": "https://github.com/fszlin/certes/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fszlin/certes/blob/main/docs/APIv2.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fszlin/certes/blob/main/docs/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

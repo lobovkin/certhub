@@ -1,0 +1,58 @@
+{
+  "slug": "acmebot-python",
+  "name": "acmebot (plinss)",
+  "kind": "client",
+  "summary": "Certificate manager written in Python that can split the work between two machines: a master proves control of the domains and a follower requests the certificates. It also maintains TLSA records, OCSP response files and parallel RSA and ECDSA certificates.",
+  "website": "https://github.com/plinss/acmebot",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "plinss/acmebot"
+  },
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/acmebot/"
+    }
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "certbot",
+    "lego"
+  ],
+  "goodFor": "Isolated servers that need certificates but cannot complete domain validation themselves.",
+  "limits": "It does not edit web server configuration and has no built-in server for HTTP validation.",
+  "sources": [
+    {
+      "url": "https://github.com/plinss/acmebot/blob/main/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/plinss/acmebot/blob/main/src/acmebot/acmebot.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/plinss/acmebot/blob/main/pyproject.toml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pypi.org/project/acmebot/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

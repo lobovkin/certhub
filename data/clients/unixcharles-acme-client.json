@@ -1,0 +1,56 @@
+{
+  "slug": "unixcharles-acme-client",
+  "name": "acme-client (Ruby)",
+  "kind": "library",
+  "summary": "Ruby gem that exposes accounts, orders and challenges as objects, for programs that need to request certificates themselves. Other gems, such as rails-letsencrypt, use it for the protocol part.",
+  "website": "https://github.com/unixcharles/acme-client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "unixcharles/acme-client"
+  },
+  "packages": [
+    {
+      "label": "RubyGems",
+      "url": "https://rubygems.org/gems/acme-client"
+    }
+  ],
+  "platforms": [
+    "Ruby"
+  ],
+  "language": "Ruby",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "rails-letsencrypt",
+    "letsencrypt-rails-heroku"
+  ],
+  "limits": "It has no renewal logic: a renewal is simply a new order.",
+  "sources": [
+    {
+      "url": "https://github.com/unixcharles/acme-client/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/unixcharles/acme-client/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/unixcharles/acme-client/blob/master/lib/acme/client.rb",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/elct9620/rails-letsencrypt/blob/main/rails-letsencrypt.gemspec",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

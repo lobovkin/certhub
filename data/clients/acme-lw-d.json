@@ -1,0 +1,52 @@
+{
+  "slug": "acme-lw-d",
+  "name": "acme-lw-d",
+  "kind": "client",
+  "summary": "Command-line client written in the D language. It creates missing keys on the first run, then calls a script of your choice to publish the HTTP challenge file before it writes the certificate to disk.",
+  "website": "https://github.com/cschlote/acme-lw-d",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "cschlote/acme-lw-d"
+  },
+  "packages": [
+    {
+      "label": "DUB",
+      "url": "https://code.dlang.org/packages/acme-lw-d"
+    }
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "language": "D",
+  "license": "BSL-1.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "uacme",
+    "dehydrated",
+    "getssl"
+  ],
+  "limits": "Only the HTTP challenge works, and external account binding is still on the to-do list.",
+  "sources": [
+    {
+      "url": "https://github.com/cschlote/acme-lw-d/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cschlote/acme-lw-d/blob/master/source/acme/client.d",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/cschlote/acme-lw-d/blob/master/dub.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

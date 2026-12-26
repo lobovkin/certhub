@@ -1,0 +1,55 @@
+{
+  "slug": "p1-acme",
+  "name": "p1_acme",
+  "kind": "library",
+  "summary": "Erlang library for ordering certificates, published by ProcessOne. The ejabberd messaging server, from the same company, lists it as a dependency. It answers the HTTP challenge only.",
+  "website": "https://github.com/processone/p1_acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "processone/p1_acme"
+  },
+  "packages": [
+    {
+      "label": "Hex",
+      "url": "https://hex.pm/packages/p1_acme"
+    }
+  ],
+  "platforms": [
+    "Erlang/OTP"
+  ],
+  "language": "Erlang",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "site-encrypt",
+    "lego"
+  ],
+  "limits": "The README offers no usage documentation, so the source code is the reference.",
+  "sources": [
+    {
+      "url": "https://github.com/processone/p1_acme/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/processone/p1_acme/blob/master/src/p1_acme.erl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/processone/p1_acme/blob/master/src/p1_acme_codec.erl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/processone/ejabberd/blob/master/rebar.config",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

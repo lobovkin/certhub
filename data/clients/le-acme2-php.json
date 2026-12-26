@@ -1,0 +1,53 @@
+{
+  "slug": "le-acme2-php",
+  "name": "le-acme2-php",
+  "kind": "library",
+  "summary": "PHP library for Let's Encrypt, inspired by LEClient and rewritten. It keeps orders in a working directory, caches server responses, handles renewal and avoids blocking while it waits for the server.",
+  "website": "https://github.com/fbett/le-acme2-php",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fbett/le-acme2-php"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/fbett/le_acme2"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmecert",
+    "rw-acme-client",
+    "yaac"
+  ],
+  "limits": "It requires PHP 8.2 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/fbett/le-acme2-php/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fbett/le-acme2-php/blob/master/src/LE_ACME2/Order.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fbett/le-acme2-php/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

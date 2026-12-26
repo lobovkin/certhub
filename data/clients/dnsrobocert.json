@@ -1,0 +1,67 @@
+{
+  "slug": "dnsrobocert",
+  "name": "DNSroboCert",
+  "kind": "client",
+  "summary": "Python program and Docker image that runs Certbot for you and uses the Lexicon library to create DNS records at many providers. One YAML file describes all certificates, and it can restart containers after a renewal.",
+  "website": "https://github.com/adferrand/dnsrobocert",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "adferrand/dnsrobocert"
+  },
+  "docs": "https://adferrand.github.io/dnsrobocert/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/adferrand/dnsrobocert"
+    },
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/dnsrobocert/"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [
+    "docker"
+  ],
+  "alternatives": [
+    "certbot",
+    "lego",
+    "acme-sh"
+  ],
+  "wraps": "certbot",
+  "goodFor": "Docker services behind a firewall, and services that are not websites, such as mail or LDAP.",
+  "sources": [
+    {
+      "url": "https://github.com/adferrand/dnsrobocert/blob/main/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://adferrand.github.io/dnsrobocert/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/adferrand/dnsrobocert/blob/main/docs/configuration_reference.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/adferrand/dnsrobocert/blob/main/TODO.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

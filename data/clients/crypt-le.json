@@ -1,0 +1,65 @@
+{
+  "slug": "crypt-le",
+  "name": "Crypt::LE",
+  "kind": "client",
+  "summary": "Perl module and command-line client (le.pl) that can create the keys, the signing request and the certificate without openssl. Ready-made Windows programs run without installation and can export PFX files for IIS.",
+  "website": "https://github.com/do-know/Crypt-LE",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "do-know/Crypt-LE"
+  },
+  "packages": [
+    {
+      "label": "CPAN",
+      "url": "https://metacpan.org/dist/Crypt-LE"
+    },
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/zerossl/client"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS",
+    "Windows",
+    "Docker"
+  ],
+  "language": "Perl",
+  "license": "Artistic-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "posh-acme",
+    "win-acme",
+    "acme-sh"
+  ],
+  "limits": "By default it uses a test server, and you must add the --live option to get a trusted certificate.",
+  "sources": [
+    {
+      "url": "https://github.com/do-know/Crypt-LE/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/do-know/Crypt-LE/blob/master/Changes",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/do-know/Crypt-LE/blob/master/lib/Crypt/LE.pm",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://metacpan.org/dist/Crypt-LE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

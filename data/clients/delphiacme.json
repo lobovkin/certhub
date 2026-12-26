@@ -1,0 +1,46 @@
+{
+  "slug": "delphiacme",
+  "name": "DelphiACME",
+  "kind": "library",
+  "summary": "Closed-source component for Delphi that requests certificates from Let's Encrypt and reports each step through events. The repository holds demo source code and compiled units that work only with the staging environment.",
+  "website": "https://github.com/tothpaul/DelphiACME",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tothpaul/DelphiACME"
+  },
+  "platforms": [
+    "Delphi",
+    "Windows",
+    "Linux"
+  ],
+  "language": "Pascal",
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certes",
+    "acme4j",
+    "lego"
+  ],
+  "limits": "Commercial use needs a paid license, and the component source code is sold separately from the public demo.",
+  "sources": [
+    {
+      "url": "https://github.com/tothpaul/DelphiACME/blob/master/readme.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tothpaul/DelphiACME/blob/master/lib/Execute.ACME.Interface.pas",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

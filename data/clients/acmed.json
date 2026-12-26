@@ -1,0 +1,53 @@
+{
+  "slug": "acmed",
+  "name": "ACMEd",
+  "kind": "client",
+  "summary": "Daemon written in Rust that stays running and renews certificates on its own schedule, without cron. Each domain in a certificate can use a different challenge type, and hooks define how challenges are answered. The repository is archived.",
+  "website": "https://codeberg.org/rbd/acmed",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "breard-r/acmed"
+  },
+  "docs": "https://codeberg.org/rbd/acmed/wiki",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Rust",
+  "license": "MIT OR Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "uacme",
+    "acme-sh"
+  ],
+  "limits": "Both the Codeberg repository and its GitHub mirror are archived, so no further changes are published there.",
+  "sources": [
+    {
+      "url": "https://github.com/breard-r/acmed/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/breard-r/acmed/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/breard-r/acmed/blob/main/man/en/acmed.toml.5",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/rbd/acmed",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

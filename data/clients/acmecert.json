@@ -1,0 +1,54 @@
+{
+  "slug": "acmecert",
+  "name": "ACMECert",
+  "kind": "library",
+  "summary": "Self-contained PHP library that runs a whole order through one function call. Your code supplies a callback that publishes and removes the challenge tokens, and different domains in one certificate can use different challenge types.",
+  "website": "https://github.com/skoerfgen/ACMECert",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "skoerfgen/ACMECert"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/skoerfgen/acmecert"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "rw-acme-client",
+    "yaac",
+    "le-acme2-php"
+  ],
+  "limits": "It needs the OpenSSL extension, and renewal information requires PHP 7.1.2 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/skoerfgen/ACMECert/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/skoerfgen/ACMECert/blob/master/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/skoerfgen/ACMECert/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "letsencrypt-helper",
+  "name": "letsencrypt-helper",
+  "kind": "library",
+  "summary": "Spring Boot add-on that requests a certificate when the application starts, stores it in the configured keystore and renews it without a restart. It supports embedded Tomcat and Jetty and uses acme4j for the protocol.",
+  "website": "https://github.com/valb3r/letsencrypt-helper",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "valb3r/letsencrypt-helper"
+  },
+  "docs": "https://valb3r.github.io/letsencrypt-helper/",
+  "platforms": [
+    "JVM",
+    "Spring Boot"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "micronaut-acme",
+    "acme4j"
+  ],
+  "limits": "The application has to be reachable on port 80, because only the HTTP challenge is implemented.",
+  "sources": [
+    {
+      "url": "https://github.com/valb3r/letsencrypt-helper/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/valb3r/letsencrypt-helper/blob/master/tomcat/src/main/java/com/github/valb3r/letsencrypthelper/tomcat/TomcatWellKnownLetsEncryptChallengeEndpointConfig.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/valb3r/letsencrypt-helper/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

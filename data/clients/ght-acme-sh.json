@@ -1,0 +1,45 @@
+{
+  "slug": "ght-acme-sh",
+  "name": "ght-acme.sh",
+  "kind": "client",
+  "summary": "Shell script, called letsencrypt.sh, that registers an account and signs, renews or revokes certificates through separate commands. A web server can answer the challenges with one fixed rule, so the script can run on another machine.",
+  "website": "https://github.com/bruncsak/ght-acme.sh",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "bruncsak/ght-acme.sh"
+  },
+  "platforms": [],
+  "language": "Shell",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "acme-sh",
+    "getssl"
+  ],
+  "limits": "It has no scheduler and no built-in DNS provider support; DNS records are created by a script that you supply.",
+  "sources": [
+    {
+      "url": "https://github.com/bruncsak/ght-acme.sh/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/bruncsak/ght-acme.sh/blob/master/letsencrypt.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/bruncsak/ght-acme.sh/blob/master/doc/verification.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "acmebot-azure",
+  "name": "Acmebot for Microsoft Azure",
+  "kind": "client",
+  "summary": "Application that runs in your own Azure subscription as a Function App and keeps certificates in Azure Key Vault, where App Service, Front Door, Application Gateway and other Azure services can use them. It has a web dashboard and an HTTP API.",
+  "website": "https://acmebot.dev/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "polymind-inc/acmebot"
+  },
+  "docs": "https://acmebot.dev/guide/getting-started",
+  "platforms": [
+    "Azure"
+  ],
+  "language": "C#",
+  "license": "Apache-2.0",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "azure"
+  ],
+  "alternatives": [
+    "appservice-acmebot",
+    "cert-manager",
+    "posh-acme"
+  ],
+  "goodFor": "Teams that use one set of certificates across several Azure services.",
+  "limits": "The version 5 deployment template supports only the Azure public cloud, not Azure China or Azure Government.",
+  "sources": [
+    {
+      "url": "https://github.com/polymind-inc/acmebot/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://acmebot.dev/guide/getting-started",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/polymind-inc/acmebot/blob/master/docs/guide/faq.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

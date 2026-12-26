@@ -1,0 +1,44 @@
+{
+  "slug": "acme-cert-tool",
+  "name": "acme-cert-tool",
+  "kind": "client",
+  "summary": "Single Python script that depends only on the cryptography module and never calls the openssl command. One command can create the account key and the certificate, with P-384 keys by default, and hooks can run at every step.",
+  "website": "https://github.com/mk-fg/acme-cert-tool",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "mk-fg/acme-cert-tool"
+  },
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS"
+  ],
+  "language": "Python",
+  "license": "WTFPL",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-tiny",
+    "uacme",
+    "acertmgr"
+  ],
+  "limits": "It supports http-01 validation only and does not configure web servers.",
+  "sources": [
+    {
+      "url": "https://github.com/mk-fg/acme-cert-tool/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mk-fg/acme-cert-tool/blob/master/acme-cert-tool.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

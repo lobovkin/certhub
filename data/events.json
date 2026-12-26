@@ -58,5 +58,285 @@
     "date": "2026-12-25",
     "slug": "win-acme",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acertmgr",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-cert-tool",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-dns-tiny",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-lw",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-lw-d",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-nginx",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-redirect",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-tiny",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-yg",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme4j",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmebot-azure",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmebot-python",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmecert",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmed",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmephp",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmesharpcore",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmesmith",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmeswift",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmetk",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmetool",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "agnos",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "appservice-acmebot",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "automatoes",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "centmin-mod",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certes",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certificaat",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certsage",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "crypt-le",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cycloneacme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "delphiacme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "dnsrobocert",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "esp32-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ght-acme-sh",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "intercert",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kelunik-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kelunik-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "laravel-lets-encrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "le-acme2-php",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "letsencrypt-helper",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "letsencrypt-rails-heroku",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lettuceencrypt",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "micronaut-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "net-acme2",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "openbsd-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "p1-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "peter-sslers",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pjac",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rails-letsencrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rapsys-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "renewc",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rw-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sewer",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "site-encrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "unixcharles-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "wincertes",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "yaac",
+    "type": "added"
   }
 ]

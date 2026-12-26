@@ -1,0 +1,47 @@
+{
+  "slug": "certsage",
+  "name": "CertSage",
+  "kind": "client",
+  "summary": "Single PHP file that you upload to a website and open in the browser to request a certificate. On hosting with cPanel it installs the certificate and creates a cron job for renewal, so no shell or root access is needed.",
+  "website": "https://certsage.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "GriffinSoftware/CertSage"
+  },
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": null,
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "kelunik-acme-client",
+    "getssl",
+    "acme-sh"
+  ],
+  "goodFor": "Shared hosting with cPanel but no root access.",
+  "limits": "It rejects wildcard names, and its licence does not allow modified versions to be distributed.",
+  "sources": [
+    {
+      "url": "https://certsage.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/GriffinSoftware/CertSage/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/GriffinSoftware/CertSage/blob/main/certsage.php",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

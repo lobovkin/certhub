@@ -1,0 +1,58 @@
+{
+  "slug": "site-encrypt",
+  "name": "SiteEncrypt",
+  "kind": "library",
+  "summary": "Elixir library that obtains and renews the certificate of a Phoenix site from within the application. You can choose between its native client and an installed copy of Certbot, and it includes a local test server for development.",
+  "website": "https://github.com/sasa1977/site_encrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "sasa1977/site_encrypt"
+  },
+  "docs": "https://hexdocs.pm/site_encrypt/",
+  "packages": [
+    {
+      "label": "Hex",
+      "url": "https://hex.pm/packages/site_encrypt"
+    }
+  ],
+  "platforms": [
+    "Elixir",
+    "Phoenix"
+  ],
+  "language": "Elixir",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "p1-acme",
+    "caddy"
+  ],
+  "goodFor": "Small and medium Elixir sites that do not sit behind a reverse proxy.",
+  "limits": "The project describes its native client as immature and recommends Certbot where reliability matters.",
+  "sources": [
+    {
+      "url": "https://github.com/sasa1977/site_encrypt/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sasa1977/site_encrypt/blob/master/lib/site_encrypt.ex",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sasa1977/site_encrypt/blob/master/lib/site_encrypt/acme/client.ex",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sasa1977/site_encrypt/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

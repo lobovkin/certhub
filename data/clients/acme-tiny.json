@@ -1,0 +1,41 @@
+{
+  "slug": "acme-tiny",
+  "name": "acme-tiny",
+  "kind": "client",
+  "summary": "Python script of fewer than 200 lines, short enough to read in full before you trust it with your account key. It takes a certificate signing request and prints the signed certificate chain. It needs only Python and openssl.",
+  "website": "https://github.com/diafygi/acme-tiny",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "diafygi/acme-tiny"
+  },
+  "platforms": [],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-dns-tiny",
+    "uacme",
+    "dehydrated"
+  ],
+  "goodFor": "Administrators who want to audit the whole client themselves.",
+  "limits": "You create the keys and the signing request with openssl and write the renewal cron job yourself.",
+  "sources": [
+    {
+      "url": "https://github.com/diafygi/acme-tiny/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/diafygi/acme-tiny/blob/main/acme_tiny.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "yaac",
+  "name": "yaac",
+  "kind": "library",
+  "summary": "PHP library that returns the certificate and private key as data and does not touch any web server configuration. Account data is stored through Flysystem, so it can be kept on any storage that Flysystem has an adapter for.",
+  "website": "https://github.com/afosto/yaac",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "afosto/yaac"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/afosto/yaac"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmecert",
+    "rw-acme-client",
+    "le-acme2-php"
+  ],
+  "goodFor": "Hosted services that fetch certificates for customer domains.",
+  "sources": [
+    {
+      "url": "https://github.com/afosto/yaac/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/afosto/yaac/blob/master/src/Client.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/afosto/yaac/blob/master/LICENSE.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/afosto/yaac/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

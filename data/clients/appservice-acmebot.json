@@ -1,0 +1,54 @@
+{
+  "slug": "appservice-acmebot",
+  "name": "App Service Acmebot",
+  "kind": "client",
+  "summary": "Azure Functions application that issues certificates and binds them to Azure App Service sites, including deployment slots and several apps at once. It does not use Key Vault, unlike the newer Acmebot for Microsoft Azure.",
+  "website": "https://github.com/shibayan/appservice-acmebot",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "shibayan/appservice-acmebot"
+  },
+  "docs": "https://github.com/shibayan/appservice-acmebot/wiki",
+  "platforms": [
+    "Azure"
+  ],
+  "language": "C#",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": false
+  },
+  "topics": [
+    "azure"
+  ],
+  "alternatives": [
+    "acmebot-azure",
+    "posh-acme",
+    "win-acme"
+  ],
+  "limits": "The author recommends Acmebot for Microsoft Azure for new deployments, and wildcard certificates require Azure DNS.",
+  "sources": [
+    {
+      "url": "https://github.com/shibayan/appservice-acmebot/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shibayan/appservice-acmebot/blob/master/AppService.Acmebot/Functions/SharedOrchestrator.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shibayan/appservice-acmebot/blob/master/AppService.Acmebot/Functions/RenewCertificates.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/shibayan/appservice-acmebot/wiki",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "acmetk",
+  "name": "ACME Toolkit (acmetk)",
+  "kind": "server",
+  "summary": "Python server that looks like an ACME certificate authority to clients inside an organisation and passes their orders to an external authority. It has broker and proxy modes, can require external account binding, and stores its data in PostgreSQL.",
+  "website": "https://github.com/noahkw/acmetk",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "noahkw/acmetk"
+  },
+  "docs": "https://acmetk.readthedocs.io/en/latest/",
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/acmetk/"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "intercert",
+    "cert-manager",
+    "peter-sslers"
+  ],
+  "goodFor": "Large networks, such as universities, where many machines request certificates through one central service.",
+  "sources": [
+    {
+      "url": "https://github.com/noahkw/acmetk/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://acmetk.readthedocs.io/en/latest/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/noahkw/acmetk/blob/master/docs/configuration.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/noahkw/acmetk/blob/master/acmetk/server/server.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/noahkw/acmetk/blob/master/acmetk/client/client.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

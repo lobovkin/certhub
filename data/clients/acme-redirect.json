@@ -1,0 +1,60 @@
+{
+  "slug": "acme-redirect",
+  "name": "acme-redirect",
+  "kind": "client",
+  "summary": "Small daemon written in Rust that takes over port 80, answers the ACME challenge there and redirects every other request to HTTPS. A separate systemd timer renews the certificates and can reload any web server afterwards.",
+  "website": "https://github.com/kpcyrd/acme-redirect",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kpcyrd/acme-redirect"
+  },
+  "packages": [
+    {
+      "label": "Arch Linux",
+      "url": "https://archlinux.org/packages/extra/x86_64/acme-redirect/"
+    }
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acmetool",
+    "uacme",
+    "renewc"
+  ],
+  "goodFor": "Linux web servers where port 80 is only needed to redirect visitors to HTTPS.",
+  "sources": [
+    {
+      "url": "https://github.com/kpcyrd/acme-redirect/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-redirect/blob/main/Cargo.toml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-redirect/blob/main/contrib/confs/acme-redirect.conf",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kpcyrd/acme-redirect/blob/main/src/acme.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://archlinux.org/packages/extra/x86_64/acme-redirect/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "acmeswift",
+  "name": "AcmeSwift",
+  "kind": "library",
+  "summary": "ACME v2 library for Swift programs, built on async/await. It lists the pending challenges for an order and leaves it to your code to publish the DNS record or the HTTP file.",
+  "website": "https://github.com/m-barthelemy/AcmeSwift",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "m-barthelemy/AcmeSwift"
+  },
+  "platforms": [
+    "Linux",
+    "macOS"
+  ],
+  "language": "Swift",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "acme4j",
+    "unixcharles-acme-client",
+    "lego"
+  ],
+  "limits": "It has no support for external account binding, which some certificate authorities require.",
+  "sources": [
+    {
+      "url": "https://github.com/m-barthelemy/AcmeSwift/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/m-barthelemy/AcmeSwift/blob/main/Sources/AcmeSwift/APIs/AcmeSwift+Orders.swift",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/m-barthelemy/AcmeSwift/blob/main/Sources/AcmeSwift/APIs/AcmeSwift+Certificates.swift",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

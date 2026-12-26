@@ -1,0 +1,54 @@
+{
+  "slug": "esp32-acme-client",
+  "name": "esp32-acme-client",
+  "kind": "library",
+  "summary": "Component for the ESP-IDF framework that lets an ESP32 device request its own certificate. The device can answer the challenge from its own web server or upload the token by FTP to another server on the network.",
+  "website": "https://components.espressif.com/components/dannybackx/acmeclient",
+  "platforms": [
+    "ESP32"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "cycloneacme",
+    "uacme",
+    "acme-lw"
+  ],
+  "limits": "External account binding works only with the scheme that Google uses.",
+  "manual": {
+    "lastActivity": "2026-09-12",
+    "evidence": "https://components.espressif.com/api/components/dannybackx/acmeclient",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://components.espressif.com/components/dannybackx/acmeclient",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://components.espressif.com/api/components/dannybackx/acmeclient",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://components-file.espressif.com/components/dannybackx/acmeclient/1.1.1/readme.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://components-file.espressif.com/components/dannybackx/acmeclient/1.1.1/license.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/osirisinferi/esp32-acme-client-code/blob/master/components/acmeclient/Acme.cpp",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

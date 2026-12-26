@@ -1,0 +1,58 @@
+{
+  "slug": "kelunik-acme",
+  "name": "kelunik/acme",
+  "kind": "library",
+  "summary": "Asynchronous PHP library for RFC 8555, built on the Amp framework, so an order does not block the rest of the program. It includes helpers that check HTTP and DNS challenges before the authority does. The author offers a separate client based on it.",
+  "website": "https://github.com/kelunik/acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kelunik/acme"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/kelunik/acme"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmecert",
+    "rw-acme-client",
+    "yaac"
+  ],
+  "goodFor": "PHP applications that already use Amp or the Revolt event loop.",
+  "limits": "It requires PHP 8.1 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/kelunik/acme/blob/2.x/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kelunik/acme/blob/2.x/composer.json",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kelunik/acme/blob/2.x/src/Verifiers/Http01.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kelunik/acme/blob/2.x/src/Verifiers/Dns01.php",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

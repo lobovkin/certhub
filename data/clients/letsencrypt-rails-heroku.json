@@ -1,0 +1,52 @@
+{
+  "slug": "letsencrypt-rails-heroku",
+  "name": "letsencrypt-rails-heroku",
+  "kind": "library",
+  "summary": "Ruby gem that requests a certificate for a Rails application on Heroku and installs it through the Heroku API. Middleware in the application answers the HTTP challenge. Its authors have deprecated it.",
+  "website": "https://github.com/pixielabs/letsencrypt-rails-heroku",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "pixielabs/letsencrypt-rails-heroku"
+  },
+  "packages": [
+    {
+      "label": "RubyGems",
+      "url": "https://rubygems.org/gems/letsencrypt-rails-heroku"
+    }
+  ],
+  "platforms": [
+    "Heroku",
+    "Ruby on Rails"
+  ],
+  "language": "Ruby",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "rails-letsencrypt",
+    "unixcharles-acme-client"
+  ],
+  "limits": "The authors recommend the automated certificates that Heroku now provides, except where those have known limitations.",
+  "sources": [
+    {
+      "url": "https://github.com/pixielabs/letsencrypt-rails-heroku/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pixielabs/letsencrypt-rails-heroku/blob/master/lib/tasks/letsencrypt.rake",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pixielabs/letsencrypt-rails-heroku/blob/master/lib/letsencrypt-rails-heroku/letsencrypt.rb",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

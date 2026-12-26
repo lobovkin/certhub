@@ -1,0 +1,48 @@
+{
+  "slug": "cycloneacme",
+  "name": "CycloneACME",
+  "kind": "library",
+  "summary": "ACME client library in C for microcontrollers such as STM32 and PIC32, made by Oryx Embedded alongside its own TCP/IP and TLS stacks. It is offered under the GPL or a commercial license.",
+  "website": "https://www.oryx-embedded.com/products/CycloneACME.html",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Oryx-Embedded/CycloneACME"
+  },
+  "platforms": [
+    "Embedded devices"
+  ],
+  "language": "C",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "esp32-acme-client",
+    "uacme",
+    "acme-lw"
+  ],
+  "limits": "The tls-alpn-01 challenge is switched off in the default build settings.",
+  "sources": [
+    {
+      "url": "https://www.oryx-embedded.com/products/CycloneACME.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Oryx-Embedded/CycloneACME/blob/master/acme/acme_client.h",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Oryx-Embedded/CycloneACME/blob/master/acme/acme_client.c",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

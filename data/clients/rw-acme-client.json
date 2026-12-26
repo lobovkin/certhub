@@ -1,0 +1,57 @@
+{
+  "slug": "rw-acme-client",
+  "name": "RW ACME client",
+  "kind": "library",
+  "summary": "PHP library for requesting, renewing and revoking certificates from Let's Encrypt. It separates the local account key from its storage, so the key can live in a file or a database, and an order can name a certificate profile.",
+  "website": "https://github.com/RogierW/rw-acme-client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "RogierW/rw-acme-client"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/rogierw/rw-acme-client"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmecert",
+    "le-acme2-php",
+    "yaac"
+  ],
+  "limits": "It requires PHP 8.2 or later.",
+  "sources": [
+    {
+      "url": "https://github.com/RogierW/rw-acme-client/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-client/blob/master/src/Enums/AuthorizationChallengeEnum.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-client/blob/master/src/Endpoints/Order.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-client/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

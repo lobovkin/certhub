@@ -1,0 +1,58 @@
+{
+  "slug": "acmetool",
+  "name": "acmetool",
+  "kind": "client",
+  "summary": "Go client that works like the make tool: you list the names you want in a directory of plain files, and each run obtains or renews what is missing. It can answer challenges through a webroot, a proxy or its own redirector on port 80.",
+  "website": "https://hlandau.github.io/acmetool/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "hlandau/acmetool"
+  },
+  "docs": "https://hlandau.github.io/acmetool/userguide",
+  "platforms": [
+    "Linux",
+    "BSD",
+    "macOS"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acme-redirect",
+    "dehydrated"
+  ],
+  "limits": "DNS validation works only through hook scripts, and the newest version on the releases page dates from 2018.",
+  "sources": [
+    {
+      "url": "https://github.com/hlandau/acmetool/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hlandau/acmetool/blob/master/_doc/SCHEMA.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hlandau/acmetool/blob/master/responder/responder.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://hlandau.github.io/acmetool/userguide",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hlandau/acmetool/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

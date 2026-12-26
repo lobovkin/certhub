@@ -1,0 +1,51 @@
+{
+  "slug": "pjac",
+  "name": "PJAC (Porunov Java ACME Client)",
+  "kind": "client",
+  "summary": "Command-line client packed into one JAR file, where every step of an order is a separate command. This lets scripts or configuration management tools place their own actions between the steps. It is based on acme4j.",
+  "website": "https://github.com/porunov/acme_client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "porunov/acme_client"
+  },
+  "platforms": [
+    "JVM"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "certbot",
+    "certificaat"
+  ],
+  "limits": "The latest release, 3.0.1, dates from August 2019.",
+  "sources": [
+    {
+      "url": "https://github.com/porunov/acme_client/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/porunov/acme_client/blob/master/src/main/java/com/jblur/acme_client/Parameters.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/porunov/acme_client/blob/master/src/main/java/com/jblur/acme_client/command/certificate/CertificateCommand.java",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/porunov/acme_client/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

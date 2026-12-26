@@ -1,0 +1,55 @@
+{
+  "slug": "laravel-lets-encrypt",
+  "name": "Laravel Let's Encrypt",
+  "kind": "library",
+  "summary": "Laravel package that issues and renews certificates through queued jobs and keeps them in the application database. It builds on Acme PHP, and your own jobs can be chained to run after a certificate is issued.",
+  "website": "https://github.com/Daanra/laravel-lets-encrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Daanra/laravel-lets-encrypt"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/daanra/laravel-lets-encrypt"
+    }
+  ],
+  "platforms": [
+    "PHP",
+    "Laravel"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acmephp",
+    "acmecert",
+    "rw-acme-client"
+  ],
+  "wraps": "Acme PHP",
+  "goodFor": "Laravel applications that manage certificates for many domains.",
+  "limits": "It uses the Let's Encrypt staging server until you set the production address.",
+  "sources": [
+    {
+      "url": "https://github.com/Daanra/laravel-lets-encrypt/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Daanra/laravel-lets-encrypt/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Daanra/laravel-lets-encrypt/blob/master/src/Jobs/RequestAuthorization.php",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

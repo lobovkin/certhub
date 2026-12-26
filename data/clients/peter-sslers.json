@@ -1,0 +1,51 @@
+{
+  "slug": "peter-sslers",
+  "name": "Peter SSLers",
+  "kind": "client",
+  "summary": "Python web application, API and command-line tools that keep every account, order and certificate in an SQL database. A companion OpenResty module lets nginx load certificates dynamically for large numbers of domains.",
+  "website": "https://github.com/aptise/peter_sslers",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "aptise/peter_sslers"
+  },
+  "docs": "https://github.com/aptise/peter_sslers/blob/main/docs/QuickStart.md",
+  "platforms": [],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "intercert",
+    "caddy",
+    "certbot"
+  ],
+  "goodFor": "Hosting platforms that manage certificates for many customer domains.",
+  "limits": "Its README states that it has no security measures of its own, and dns-01 works only through an acme-dns server.",
+  "sources": [
+    {
+      "url": "https://github.com/aptise/peter_sslers/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aptise/peter_sslers/blob/main/docs/QuickStart.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aptise/peter_sslers/blob/main/LICENSE.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aptise/peter_sslers/blob/main/src/peter_sslers/web/lib/form_utils.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

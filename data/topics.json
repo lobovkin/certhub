@@ -1,1 +1,10 @@
-[]
+[
+  { "slug": "windows-iis", "title": "ACME clients for Windows and IIS", "intro": "Programs and PowerShell modules that get certificates on Windows, put them into the certificate store or bind them to IIS sites, and renew them from a scheduled task or a service." },
+  { "slug": "nginx", "title": "ACME clients for nginx", "intro": "Modules that let nginx request its own certificates, clients that edit its configuration, and container images that combine nginx with a client." },
+  { "slug": "apache", "title": "ACME clients for Apache httpd", "intro": "Apache httpd can get certificates by itself through the module mod_md. The other projects here run next to it and change its configuration or reload it." },
+  { "slug": "docker", "title": "ACME clients for Docker", "intro": "Containers and proxies that watch other containers, get a certificate for each host name and renew it without a client on the host." },
+  { "slug": "kubernetes", "title": "ACME clients for Kubernetes", "intro": "Controllers and ingress proxies that request certificates for cluster resources and keep them in Secrets or in their own storage." },
+  { "slug": "haproxy", "title": "ACME clients for HAProxy", "intro": "HAProxy has had its own ACME support since version 3.2. The other projects here get certificates for it or manage it as a whole." },
+  { "slug": "azure", "title": "ACME clients for Microsoft Azure", "intro": "Tools that get certificates from an ACME authority and store them in Azure Key Vault or attach them to Azure services." },
+  { "slug": "ansible-terraform", "title": "ACME for Ansible, Terraform and similar tools", "intro": "Modules, roles and providers that make certificates part of the configuration you already keep in code." }
+]
