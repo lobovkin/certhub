@@ -1,0 +1,48 @@
+{
+  "slug": "fortios",
+  "name": "FortiOS",
+  "kind": "server",
+  "summary": "Operating system of FortiGate firewalls, with an ACME client that obtains and renews a certificate for the public hostname of the device. It answers the challenge itself on an interface that is reachable from the internet, using TLS-ALPN-01 by default.",
+  "website": "https://www.fortinet.com/products/fortigate/fortios",
+  "manual": {
+    "lastActivity": "2026-11-30",
+    "evidence": "https://docs.fortinet.com/document/fortigate/8.0.3/fortios-release-notes/4/change-log",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://docs.fortinet.com/document/fortigate/8.0.0/administration-guide/822087/acme-certificate-support",
+  "platforms": [
+    "FortiGate"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "opnsense-acme-client",
+    "pfsense-acme",
+    "mikrotik-routeros"
+  ],
+  "limits": "A certificate covers only the hostname of the FortiGate itself: wildcards and additional names are not possible.",
+  "sources": [
+    {
+      "url": "https://docs.fortinet.com/document/fortigate/8.0.0/administration-guide/822087/acme-certificate-support",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.fortinet.com/document/fortigate/7.6.0/new-features/669286/acme-external-account-binding-support-7-6-3",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.fortinet.com/document/fortigate/8.0.3/fortios-release-notes/4/change-log",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

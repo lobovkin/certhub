@@ -1,0 +1,68 @@
+{
+  "slug": "certify-the-web",
+  "name": "Certify The Web",
+  "kind": "client",
+  "summary": "Desktop application and background service for Windows that requests certificates, binds them to IIS sites and renews them. A separate self-hosted web console, Certify Management Hub, manages many machines and also runs on Linux, macOS and Docker.",
+  "website": "https://certifytheweb.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "webprofusion/certify"
+  },
+  "docs": "https://docs.certifytheweb.com/docs/intro",
+  "packages": [
+    {
+      "label": "Chocolatey",
+      "url": "https://community.chocolatey.org/packages/certifytheweb"
+    }
+  ],
+  "platforms": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "Docker"
+  ],
+  "language": "C#",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [
+    "windows-iis"
+  ],
+  "alternatives": [
+    "win-acme",
+    "simple-acme",
+    "posh-acme"
+  ],
+  "goodFor": "Windows administrators who prefer a graphical interface for IIS certificates.",
+  "limits": "Commercial users and funded organisations must buy a license key after evaluating it.",
+  "sources": [
+    {
+      "url": "https://certifytheweb.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.certifytheweb.com/docs/intro",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.certifytheweb.com/docs/guides/certificate-authorities",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.certifytheweb.com/docs/hub/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webprofusion/certify/blob/development/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

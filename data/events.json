@@ -703,5 +703,125 @@
     "date": "2026-12-26",
     "slug": "webinoly",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acme-ps",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "az-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "certify-the-web",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "fortios",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "fritz-tls",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "getcert2",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "hcl-domino",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "home-assistant-lets-encrypt",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "key-manager-plus",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kojot-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "letsencrypt-esxi",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lua-resty-auto-ssl",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "mikrotik-routeros",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "netscaler-console",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "njs-acme",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "openwrt-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "opnsense-acme-client",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pfsense-acme",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "proxmox-ve",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "qnap-qts",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "synology-dsm",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "tailscale",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "truenas",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "udm-le",
+    "type": "added"
   }
 ]

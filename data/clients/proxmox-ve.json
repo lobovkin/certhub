@@ -1,0 +1,56 @@
+{
+  "slug": "proxmox-ve",
+  "name": "Proxmox Virtual Environment",
+  "kind": "server",
+  "summary": "Virtualisation platform with its own ACME client for the web interface and API of each node. DNS validation reuses the provider plugins of acme.sh, and a daily update job renews certificates in their last 30 days.",
+  "website": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
+  "manual": {
+    "lastActivity": "2026-11-25",
+    "evidence": "https://pve.proxmox.com/wiki/Roadmap",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://pve.proxmox.com/wiki/Certificate_Management",
+  "platforms": [
+    "Proxmox VE"
+  ],
+  "language": "Perl",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "letsencrypt-esxi",
+    "truenas",
+    "acme-sh"
+  ],
+  "limits": "It covers the certificate of the Proxmox VE node, whose ACME domain field does not accept wildcard names.",
+  "sources": [
+    {
+      "url": "https://pve.proxmox.com/wiki/Certificate_Management",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pve.proxmox.com/wiki/Roadmap",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pve-manager/blob/master/PVE/API2/ACMEAccount.pm",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pve-manager/blob/master/PVE/NodeConfig.pm",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pve-manager/blob/master/debian/copyright",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

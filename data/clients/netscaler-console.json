@@ -1,0 +1,44 @@
+{
+  "slug": "netscaler-console",
+  "name": "NetScaler Console",
+  "kind": "service",
+  "summary": "Cloud service for managing NetScaler appliances that can also request and renew their certificates. It runs acme.sh internally, creates the DNS records at a mapped provider and can roll out renewed certificates to the appliances.",
+  "website": "https://www.netscaler.com/",
+  "manual": {
+    "lastActivity": "2026-12-10",
+    "evidence": "https://docs.netscaler.com/us/en/netscaler-console-service/release-notes/whats-new.html",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://docs.netscaler.com/us/en/netscaler-console-service/infrastructure/ssl-certificate-dashboard/automated-certificate-management-environment.html",
+  "platforms": [
+    "NetScaler"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "kojot-acme",
+    "key-manager-plus"
+  ],
+  "wraps": "acme.sh",
+  "limits": "Renewed certificates are deployed automatically only from the Zero-touch store; those in the regular certificate store must be deployed by hand.",
+  "sources": [
+    {
+      "url": "https://docs.netscaler.com/us/en/netscaler-console-service/infrastructure/ssl-certificate-dashboard/automated-certificate-management-environment.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.netscaler.com/us/en/netscaler-console-service/release-notes/whats-new.html",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

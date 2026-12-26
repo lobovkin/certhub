@@ -1,0 +1,58 @@
+{
+  "slug": "pfsense-acme",
+  "name": "pfSense ACME package",
+  "kind": "plugin",
+  "summary": "Optional package for the pfSense firewall that manages acme.sh from the web interface. A nightly job checks all certificates, renews the ones that are due and then runs the actions you defined, such as restarting a service.",
+  "website": "https://docs.netgate.com/pfsense/en/latest/packages/acme/index.html",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "pfsense/FreeBSD-ports"
+  },
+  "activityPath": "security/pfSense-pkg-acme",
+  "docs": "https://docs.netgate.com/pfsense/en/latest/packages/acme/index.html",
+  "platforms": [
+    "pfSense"
+  ],
+  "language": "PHP",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "opnsense-acme-client",
+    "acme-sh",
+    "openwrt-acme"
+  ],
+  "wraps": "acme.sh",
+  "sources": [
+    {
+      "url": "https://docs.netgate.com/pfsense/en/latest/packages/acme/settings.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.netgate.com/pfsense/en/latest/packages/acme/wildcard.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pfsense/FreeBSD-ports/blob/devel/security/pfSense-pkg-acme/files/usr/local/pkg/acme/acme.inc",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pfsense/FreeBSD-ports/blob/devel/security/pfSense-pkg-acme/files/usr/local/www/acme/acme_accountkeys_edit.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pfsense/FreeBSD-ports/blob/devel/security/pfSense-pkg-acme/Makefile",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

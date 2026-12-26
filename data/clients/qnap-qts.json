@@ -1,0 +1,47 @@
+{
+  "slug": "qnap-qts",
+  "name": "QNAP QTS",
+  "kind": "server",
+  "summary": "Operating system of QNAP network storage devices that can request a Let's Encrypt certificate from its control panel. The certificate then secures HTTPS access to the device under a myQNAPcloud name or your own domain.",
+  "website": "https://www.qnap.com/en/operating-system/qts",
+  "manual": {
+    "lastActivity": "2026-12-24",
+    "evidence": "https://www.qnap.com/en/release-notes/qts/overview/5.2.0",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://www.qnap.com/en/how-to/faq/article/how-do-i-install-a-lets-encrypt-ssl-certificate-for-a-custom-ddns-domain-in-qts",
+  "platforms": [
+    "QNAP NAS"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "synology-dsm",
+    "truenas",
+    "acme-sh"
+  ],
+  "limits": "For a custom domain, port 80 must be forwarded from the router to the device.",
+  "sources": [
+    {
+      "url": "https://www.qnap.com/en/how-to/faq/article/how-do-i-install-a-lets-encrypt-ssl-certificate-for-a-custom-ddns-domain-in-qts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.qnap.com/en/how-to/tutorial/article/how-to-purchase-and-install-a-myqnapcloud-ssl-certificate",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.qnap.com/en/release-notes/qts/overview/5.2.0",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "fritz-tls",
+  "name": "fritz-tls",
+  "kind": "client",
+  "summary": "Command-line tool that obtains a certificate through the lego library and uploads it to an AVM FRITZ!Box router. By default it requests a new certificate only when the installed one has less than 30 days left.",
+  "website": "https://github.com/tisba/fritz-tls",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tisba/fritz-tls"
+  },
+  "platforms": [
+    "Linux",
+    "macOS"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acme-sh",
+    "udm-le"
+  ],
+  "goodFor": "FRITZ!Box owners who want a certificate for their own domain on the router.",
+  "limits": "The author has tested it only with the FRITZ!Box 7530 and 7490.",
+  "sources": [
+    {
+      "url": "https://github.com/tisba/fritz-tls/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tisba/fritz-tls/blob/main/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tisba/fritz-tls/releases",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tisba/fritz-tls/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

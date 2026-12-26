@@ -1,0 +1,55 @@
+{
+  "slug": "truenas",
+  "name": "TrueNAS",
+  "kind": "server",
+  "summary": "Storage operating system that issues and renews certificates for its own services after you create a signing request in the web interface. Domains are validated through Cloudflare, DigitalOcean, OVH, Route 53 or a custom shell script.",
+  "website": "https://www.truenas.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "truenas/middleware"
+  },
+  "docs": "https://www.truenas.com/docs/scale/25.10/scaletutorials/credentials/certificates/settingupletsencryptcertificates/",
+  "platforms": [
+    "TrueNAS"
+  ],
+  "language": "Python",
+  "license": "LGPL-3.0-only",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "proxmox-ve",
+    "synology-dsm",
+    "qnap-qts"
+  ],
+  "limits": "HTTP validation is not available: every domain needs a configured DNS authenticator.",
+  "sources": [
+    {
+      "url": "https://www.truenas.com/docs/scale/25.10/scaletutorials/credentials/certificates/settingupletsencryptcertificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/truenas/middleware/blob/master/src/middlewared/middlewared/plugins/acme_protocol/issue_cert.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/truenas/middleware/blob/master/src/middlewared/middlewared/plugins/certificate/renew_certs.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/truenas/middleware/blob/master/src/middlewared/middlewared/plugins/acme_registration/crud.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/truenas/middleware/blob/master/src/middlewared/middlewared/api/v28_0_0/acme_dns_authenticator.py",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

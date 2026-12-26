@@ -1,0 +1,43 @@
+{
+  "slug": "synology-dsm",
+  "name": "Synology DSM",
+  "kind": "server",
+  "summary": "Operating system of Synology network storage devices that requests and renews Let's Encrypt certificates by itself. Wildcard certificates are available for hostnames from Synology's own dynamic DNS service.",
+  "website": "https://www.synology.com/en-global/dsm",
+  "manual": {
+    "lastActivity": "2026-11-20",
+    "evidence": "https://www.synology.com/en-us/releaseNote/DSM",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://www.synology.com/en-us/dsm/7.4/software_spec/signin_protection",
+  "platforms": [
+    "Synology NAS"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "qnap-qts",
+    "truenas",
+    "acme-sh"
+  ],
+  "limits": "Port 80 must be open on both the NAS and the router for renewal.",
+  "sources": [
+    {
+      "url": "https://www.synology.com/en-us/dsm/7.4/software_spec/signin_protection",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.synology.com/en-us/releaseNote/DSM",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

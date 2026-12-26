@@ -1,0 +1,52 @@
+{
+  "slug": "udm-le",
+  "name": "udm-le",
+  "kind": "client",
+  "summary": "Script for Ubiquiti UniFi OS consoles that runs lego to obtain a certificate through DNS validation and installs it on the device. A systemd timer attempts the renewal every night.",
+  "website": "https://github.com/kchristensen/udm-le",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "kchristensen/udm-le"
+  },
+  "platforms": [
+    "UniFi OS"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "acme-sh",
+    "fritz-tls"
+  ],
+  "wraps": "lego",
+  "goodFor": "UniFi consoles that run UniFi OS 2.x or later but not yet 5.1.",
+  "limits": "The author calls it mostly obsolete, because UniFi OS 5.1 can request Let's Encrypt certificates by itself.",
+  "sources": [
+    {
+      "url": "https://github.com/kchristensen/udm-le/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kchristensen/udm-le/blob/main/udm-le.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kchristensen/udm-le/blob/main/udm-le.env",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/kchristensen/udm-le/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

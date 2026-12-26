@@ -266,8 +266,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "PowerShell module that implements the ACME v2 steps itself; the repository is now called PKISharp/ACME-PS.",
+    "slug": "acme-ps"
   },
   {
     "name": "acme-redirect",
@@ -386,8 +387,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Home Assistant's own Let's Encrypt app, which runs Certbot to issue and renew certificates; the repository is now home-assistant/apps.",
+    "slug": "home-assistant-lets-encrypt"
   },
   {
     "name": "AdGuardHome",
@@ -587,8 +589,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "ACME v2 command-line client that stores certificates in Azure Key Vault; its last release was in January 2025.",
+    "slug": "az-acme"
   },
   {
     "name": "bacme",
@@ -739,8 +742,9 @@
       "acmeclients",
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "ACME v2 client for Windows and IIS with a public repository and current commits.",
+    "slug": "certify-the-web"
   },
   {
     "name": "Certimate",
@@ -808,8 +812,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The vendor lists CertMatica as a legacy product that was retired in summer 2026."
   },
   {
     "name": "certs",
@@ -1174,8 +1178,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "FortiGate operating system with a documented built-in ACME client.",
+    "slug": "fortios"
   },
   {
     "name": "FreeSSL.tech Auto",
@@ -1201,8 +1206,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Obtains certificates with the lego library and installs them on a FRITZ!Box.",
+    "slug": "fritz-tls"
   },
   {
     "name": "Froxlor Server Management Panel",
@@ -1237,8 +1243,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Wrapper around ACME-PS whose purpose is to issue, renew and bind certificates in IIS.",
+    "slug": "getcert2"
   },
   {
     "name": "GetSSL",
@@ -1361,8 +1368,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Domino has a built-in Certificate Manager task that issues and renews certificates over ACME.",
+    "slug": "hcl-domino"
   },
   {
     "name": "headscale",
@@ -1548,8 +1556,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Wrapper around dehydrated that issues and renews certificates on F5 BIG-IP.",
+    "slug": "kojot-acme"
   },
   {
     "name": "kong",
@@ -1617,8 +1626,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Wrapper around acme-tiny that issues and renews the certificate of a VMware ESXi host.",
+    "slug": "letsencrypt-esxi"
   },
   {
     "name": "letsencrypt-helper",
@@ -1795,8 +1805,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Commercial certificate manager with documented ACME issuance and automatic renewal.",
+    "slug": "key-manager-plus"
   },
   {
     "name": "merecat",
@@ -1832,8 +1843,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Router operating system with a documented built-in ACME client.",
+    "slug": "mikrotik-routeros"
   },
   {
     "name": "minica",
@@ -1887,8 +1899,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Management service with documented ACME issuance and renewal based on acme.sh.",
+    "slug": "netscaler-console"
   },
   {
     "name": "nginx-le",
@@ -1976,8 +1989,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Duplicate of the opnsense/plugins candidate, and the linked page is about self-signed certificates."
   },
   {
     "name": "orbien",
@@ -1994,8 +2007,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "listed-inactive",
+    "reason": "Mail server appliance that obtains its certificate with Certbot, but none of its repositories has changed since November 2018 and they have fewer than 100 stars."
   },
   {
     "name": "p1_acme",
@@ -2013,8 +2026,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The acme-common and acme-acmesh packages issue and renew certificates on OpenWrt with acme.sh.",
+    "slug": "openwrt-acme"
   },
   {
     "name": "pangolin",
@@ -2050,8 +2064,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The official ACME package issues and renews certificates on pfSense with acme.sh.",
+    "slug": "pfsense-acme"
   },
   {
     "name": "pingap",
@@ -2123,8 +2138,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The security/acme-client plugin issues and renews certificates on OPNsense with acme.sh.",
+    "slug": "opnsense-acme-client"
   },
   {
     "name": "pocketbase",
@@ -2188,8 +2204,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Virtualisation platform with its own built-in ACME client.",
+    "slug": "proxmox-ve"
   },
   {
     "name": "publishlab/node-acme-client",
@@ -2227,8 +2244,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "QTS has a documented built-in function to obtain Let's Encrypt certificates.",
+    "slug": "qnap-qts"
   },
   {
     "name": "rails-letsencrypt",
@@ -2534,8 +2552,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "DSM has a built-in function to obtain and renew Let's Encrypt certificates, over ACME v2 according to its release notes.",
+    "slug": "synology-dsm"
   },
   {
     "name": "tailscale",
@@ -2543,8 +2562,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The Tailscale client contains an ACME client that issues certificates for machines in a tailnet.",
+    "slug": "tailscale"
   },
   {
     "name": "taxy",
@@ -2561,8 +2581,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The product page states ACME support, but no dated release could be found on the public pages of the vendor."
   },
   {
     "name": "teleport",
@@ -2648,8 +2668,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Storage operating system with built-in ACME issuance and renewal in its open source middleware.",
+    "slug": "truenas"
   },
   {
     "name": "tsdmg",
@@ -2657,8 +2678,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It is mainly a DNS record gateway for Tailscale networks; the companion certificate library works only with that gateway, and its code requests a new certificate every hour instead of when renewal is due."
   },
   {
     "name": "txacme",
@@ -2695,8 +2716,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Wrapper around lego that issues and renews certificates on UniFi OS devices.",
+    "slug": "udm-le"
   },
   {
     "name": "unixcharles/acme-client",
@@ -2883,8 +2905,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "Its documentation only describes installing Certbot separately and importing the certificate; no built-in ACME client was found."
   },
   {
     "name": "zoraxy",

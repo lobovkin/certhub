@@ -78,6 +78,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "acme-ps": {
+    "archived": false,
+    "lastHumanCommit": "2026-06-07",
+    "lastRelease": "2024-01-19",
+    "stars": 122,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "acme-redirect": {
     "archived": false,
     "lastHumanCommit": "2026-12-20",
@@ -286,6 +294,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "az-acme": {
+    "archived": false,
+    "lastHumanCommit": "2025-01-09",
+    "lastRelease": "2025-01-09",
+    "stars": 59,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "bunkerweb": {
     "archived": false,
     "lastHumanCommit": "2026-12-02",
@@ -298,7 +314,7 @@
     "archived": false,
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-11-05",
-    "stars": 80483,
+    "stars": 80484,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -347,6 +363,14 @@
     "lastHumanCommit": "2023-09-28",
     "lastRelease": "2018-03-20",
     "stars": 113,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "certify-the-web": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-23",
+    "lastRelease": null,
+    "stars": 1718,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -478,11 +502,27 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "fritz-tls": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-02",
+    "lastRelease": "2026-11-02",
+    "stars": 46,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "geerlingguy-certbot": {
     "archived": false,
     "lastHumanCommit": "2026-11-20",
     "lastRelease": null,
     "stars": 886,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "getcert2": {
+    "archived": false,
+    "lastHumanCommit": "2026-10-24",
+    "lastRelease": null,
+    "stars": 92,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -542,6 +582,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "home-assistant-lets-encrypt": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-03",
+    "lastRelease": null,
+    "stars": 2302,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "homelab-horizon": {
     "archived": false,
     "lastHumanCommit": "2026-12-17",
@@ -598,6 +646,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "kojot-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-18",
+    "lastRelease": "2026-11-18",
+    "stars": 43,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "kong": {
     "archived": false,
     "lastHumanCommit": "2026-12-25",
@@ -635,6 +691,14 @@
     "lastHumanCommit": "2026-07-06",
     "lastRelease": "2026-07-06",
     "stars": 1768,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "letsencrypt-esxi": {
+    "archived": false,
+    "lastHumanCommit": "2026-09-20",
+    "lastRelease": "2022-12-04",
+    "stars": 149,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -798,6 +862,22 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "openwrt-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-10",
+    "lastRelease": null,
+    "stars": 4699,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "opnsense-acme-client": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-20",
+    "lastRelease": null,
+    "stars": 1230,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "p1-acme": {
     "archived": false,
     "lastHumanCommit": "2026-12-22",
@@ -811,6 +891,14 @@
     "lastHumanCommit": "2025-10-17",
     "lastRelease": "2016-06-13",
     "stars": 66,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "pfsense-acme": {
+    "archived": false,
+    "lastHumanCommit": "2026-02-05",
+    "lastRelease": null,
+    "stars": 542,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -981,6 +1069,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "tailscale": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-13",
+    "lastRelease": "2026-12-16",
+    "stars": 41722,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "telekom-ansible-acme": {
     "archived": false,
     "lastHumanCommit": "2026-12-24",
@@ -1029,6 +1125,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "truenas": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-24",
+    "lastRelease": null,
+    "stars": 2635,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "txacme": {
     "archived": false,
     "lastHumanCommit": "2025-08-05",
@@ -1042,6 +1146,14 @@
     "lastHumanCommit": "2026-12-15",
     "lastRelease": null,
     "stars": 520,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "udm-le": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-25",
+    "lastRelease": "2025-03-03",
+    "stars": 770,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },

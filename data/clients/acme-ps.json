@@ -1,0 +1,61 @@
+{
+  "slug": "acme-ps",
+  "name": "ACME-PS",
+  "kind": "library",
+  "summary": "PowerShell module that exposes each ACME step, such as account, order, challenge and certificate, as its own command. It is meant as a building block for your own scripts, so publishing the challenge response and installing the certificate are left to you.",
+  "website": "https://github.com/PKISharp/ACME-PS",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "PKISharp/ACME-PS"
+  },
+  "packages": [
+    {
+      "label": "PowerShell Gallery",
+      "url": "https://www.powershellgallery.com/packages/ACME-PS/"
+    }
+  ],
+  "platforms": [
+    "PowerShell"
+  ],
+  "language": "PowerShell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "posh-acme",
+    "getcert2",
+    "simple-acme"
+  ],
+  "goodFor": "PowerShell authors who want to script their own certificate workflow; the samples include an Azure runbook.",
+  "sources": [
+    {
+      "url": "https://github.com/PKISharp/ACME-PS/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACME-PS/blob/main/samples/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACME-PS/blob/main/ACME-PS/functions/Account/New-Account.ps1",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACME-PS/blob/main/ACME-PS/functions/Challenge/Initialize-Challenge.ps1",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/PKISharp/ACME-PS/blob/main/ACME-PS/ACME-PS.psd1",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

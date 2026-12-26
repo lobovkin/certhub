@@ -1,0 +1,52 @@
+{
+  "slug": "mikrotik-routeros",
+  "name": "MikroTik RouterOS",
+  "kind": "server",
+  "summary": "Router operating system with an ACME client in its certificate menu. Own domain names are validated over HTTP on port 80, while the IP Cloud name that MikroTik gives each router is validated through DNS without opening a port.",
+  "website": "https://mikrotik.com/software",
+  "manual": {
+    "lastActivity": "2026-12-07",
+    "evidence": "https://download.mikrotik.com/routeros/7.25.3/CHANGELOG",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://manual.mikrotik.com/docs/7.25/authentication-authorization-accounting/certificates/",
+  "platforms": [
+    "MikroTik RouterOS"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "openwrt-acme",
+    "opnsense-acme-client",
+    "fortios"
+  ],
+  "limits": "DNS validation, and with it a wildcard, is available only for the IP Cloud name of the router.",
+  "sources": [
+    {
+      "url": "https://manual.mikrotik.com/docs/7.25/authentication-authorization-accounting/certificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://manual.mikrotik.com/docs/7.25/cli-reference/certificate/add-acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://manual.mikrotik.com/docs/authentication-authorization-accounting/certificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://download.mikrotik.com/routeros/7.25.3/CHANGELOG",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

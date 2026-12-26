@@ -1,0 +1,54 @@
+{
+  "slug": "opnsense-acme-client",
+  "name": "OPNsense ACME client",
+  "kind": "plugin",
+  "summary": "Plugin that adds certificate issuance to the OPNsense firewall and manages acme.sh from the web interface. Automations can then restart local services or copy the certificate to other systems.",
+  "website": "https://github.com/opnsense/plugins/tree/master/security/acme-client",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "opnsense/plugins"
+  },
+  "activityPath": "security/acme-client",
+  "platforms": [
+    "OPNsense"
+  ],
+  "language": "PHP",
+  "license": "BSD-2-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "pfsense-acme",
+    "acme-sh",
+    "openwrt-acme"
+  ],
+  "wraps": "acme.sh",
+  "limits": "The changelog marks HTTP-01 support as deprecated, without a removal date.",
+  "sources": [
+    {
+      "url": "https://github.com/opnsense/plugins/blob/master/security/acme-client/pkg-descr",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/opnsense/plugins/blob/master/security/acme-client/Makefile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/opnsense/plugins/blob/master/security/acme-client/src/opnsense/mvc/app/models/OPNsense/AcmeClient/AcmeClient.xml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/opnsense/plugins/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

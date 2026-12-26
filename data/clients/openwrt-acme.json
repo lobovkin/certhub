@@ -1,0 +1,58 @@
+{
+  "slug": "openwrt-acme",
+  "name": "OpenWrt ACME packages",
+  "kind": "plugin",
+  "summary": "Packages that connect acme.sh to the configuration system of OpenWrt routers. Certificates are described in the file /etc/config/acme, renewed by a nightly job and stored under /etc/ssl/acme.",
+  "website": "https://github.com/openwrt/packages/tree/master/net/acme-acmesh",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "openwrt/packages"
+  },
+  "activityPath": "net/acme-acmesh",
+  "platforms": [
+    "OpenWrt"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "uacme",
+    "acme-sh",
+    "opnsense-acme-client"
+  ],
+  "wraps": "acme.sh",
+  "limits": "DNS validation needs the separate acme-acmesh-dnsapi package.",
+  "sources": [
+    {
+      "url": "https://github.com/openwrt/packages/blob/master/net/acme-acmesh/Makefile",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openwrt/packages/blob/master/net/acme-acmesh/files/hook.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openwrt/packages/blob/master/net/acme-common/files/acme.config",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openwrt/packages/blob/master/net/acme-common/files/acme.init",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/openwrt/packages/blob/master/net/acme-common/Makefile",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

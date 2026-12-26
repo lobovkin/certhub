@@ -1,0 +1,51 @@
+{
+  "slug": "hcl-domino",
+  "name": "HCL Domino",
+  "kind": "server",
+  "summary": "Collaboration and mail server whose Certificate Manager task requests and renews certificates from Let's Encrypt. Keys and certificates are kept in a Domino database, certstore.nsf.",
+  "website": "https://www.hcl-software.com/domino",
+  "manual": {
+    "lastActivity": "2026-07-16",
+    "evidence": "https://developer.ds.hcl-software.com/t/hcl-notes-domino-14-5-1-fp1-is-now-live/172656",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://help.hcl-software.com/domino/14.5.1/admin/secu_le_using_certificate_manager.html",
+  "platforms": [
+    "HCL Domino"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certbot",
+    "caddy",
+    "certify-the-web"
+  ],
+  "sources": [
+    {
+      "url": "https://help.hcl-software.com/domino/14.5.1/admin/secu_le_managing-certs_from_LE.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://help.hcl-software.com/domino/14.5.1/admin/secu_le_challenge_options.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://help.hcl-software.com/domino/14.5.1/admin/secu_le_requesting_a_certificate_2.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://developer.ds.hcl-software.com/t/hcl-notes-domino-14-5-1-fp1-is-now-live/172656",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

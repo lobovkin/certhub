@@ -1,0 +1,57 @@
+{
+  "slug": "tailscale",
+  "name": "Tailscale",
+  "kind": "server",
+  "summary": "Private network software whose client requests Let's Encrypt certificates for the ts.net name of each machine. Tailscale creates the DNS record for the challenge, so the machine does not have to be reachable from the internet.",
+  "website": "https://tailscale.com",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tailscale/tailscale"
+  },
+  "activityPath": "feature/acme",
+  "docs": "https://tailscale.com/docs/how-to/set-up-https-certificates",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD"
+  ],
+  "language": "Go",
+  "license": "BSD-3-Clause",
+  "challenges": [
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "lego"
+  ],
+  "goodFor": "Internal services that are used only inside a Tailscale network.",
+  "limits": "Certificate files written by the tailscale cert command are not renewed automatically, and wildcards must be enabled for the node.",
+  "sources": [
+    {
+      "url": "https://tailscale.com/docs/how-to/set-up-https-certificates",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tailscale/tailscale/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tailscale/tailscale/blob/main/feature/acme/cert.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tailscale/tailscale/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

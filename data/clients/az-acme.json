@@ -1,0 +1,60 @@
+{
+  "slug": "az-acme",
+  "name": "AZ ACME",
+  "kind": "client",
+  "summary": "Command-line client for Azure that keeps both the ACME account key and the issued certificates in Azure Key Vault. It validates domains through Azure DNS or Cloudflare and is meant to be run on a schedule from a pipeline such as GitHub Actions.",
+  "website": "https://azacme.dev",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "az-acme/az-acme-cli"
+  },
+  "docs": "https://azacme.dev/docs/introduction",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "azure"
+  ],
+  "alternatives": [
+    "posh-acme",
+    "lego",
+    "certify-the-web"
+  ],
+  "goodFor": "Teams whose Azure services already read their certificates from Key Vault.",
+  "limits": "Only DNS validation is supported, with Azure DNS and Cloudflare as the available providers.",
+  "sources": [
+    {
+      "url": "https://github.com/az-acme/az-acme-cli/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://azacme.dev/docs/introduction",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/az-acme/az-acme-cli/blob/main/src/AzAcme.Cli/Commands/Options/DnsProviders.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/az-acme/az-acme-cli/blob/main/src/AzAcme.Cli/Commands/Options/OrderOptions.cs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/az-acme/az-acme-cli/releases",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

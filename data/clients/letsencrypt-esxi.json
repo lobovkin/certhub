@@ -1,0 +1,52 @@
+{
+  "slug": "letsencrypt-esxi",
+  "name": "w2c-letsencrypt-esxi",
+  "kind": "client",
+  "summary": "Installable package for standalone VMware ESXi hosts that obtains a certificate for the hostname of the server and renews it from a weekly cron job. It uses the acme-tiny script and serves the HTTP challenge from the host itself.",
+  "website": "https://github.com/w2c/letsencrypt-esxi",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "w2c/letsencrypt-esxi"
+  },
+  "platforms": [
+    "VMware ESXi"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-only",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-sh",
+    "proxmox-ve",
+    "getssl"
+  ],
+  "wraps": "acme-tiny",
+  "goodFor": "Single ESXi hosts that are reachable from the internet under a public hostname.",
+  "limits": "The host must be publicly reachable, and installing the package replaces any certificate that was not issued by Let's Encrypt.",
+  "sources": [
+    {
+      "url": "https://github.com/w2c/letsencrypt-esxi/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/w2c/letsencrypt-esxi/blob/master/renew.sh",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/w2c/letsencrypt-esxi/blob/master/acme_tiny.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/w2c/letsencrypt-esxi/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

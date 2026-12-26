@@ -1,0 +1,50 @@
+{
+  "slug": "home-assistant-lets-encrypt",
+  "name": "Home Assistant Let's Encrypt app",
+  "kind": "plugin",
+  "summary": "Installable app (formerly called an add-on) for Home Assistant that runs Certbot and places the certificate in the shared ssl folder, where Home Assistant and its other apps can read it. DNS providers are handled through a lego-based Certbot plugin.",
+  "website": "https://github.com/home-assistant/apps/tree/master/letsencrypt",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "home-assistant/apps"
+  },
+  "activityPath": "letsencrypt",
+  "docs": "https://github.com/home-assistant/apps/blob/master/letsencrypt/DOCS.md",
+  "platforms": [
+    "Home Assistant"
+  ],
+  "language": "Shell",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certbot",
+    "lego",
+    "acme-sh"
+  ],
+  "wraps": "Certbot",
+  "limits": "It stops after each run and renews only when it is started again, so renewal has to be scheduled.",
+  "sources": [
+    {
+      "url": "https://github.com/home-assistant/apps/blob/master/letsencrypt/DOCS.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/home-assistant/apps/blob/master/letsencrypt/CHANGELOG.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/home-assistant/apps/blob/master/letsencrypt/config.yaml",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

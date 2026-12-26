@@ -1,0 +1,47 @@
+{
+  "slug": "getcert2",
+  "name": "GetCert2",
+  "kind": "client",
+  "summary": "Windows program that drives the ACME-PS PowerShell module to fetch a certificate, store it in the Windows certificate store and bind it to port 443 in IIS. It can also replace the certificate of an ADFS server farm.",
+  "website": "https://github.com/GeorgeSchiro/GetCert2",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "GeorgeSchiro/GetCert2"
+  },
+  "platforms": [
+    "Windows"
+  ],
+  "language": "C#",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "windows-iis"
+  ],
+  "alternatives": [
+    "win-acme",
+    "simple-acme",
+    "certify-the-web"
+  ],
+  "wraps": "ACME-PS",
+  "goodFor": "IIS servers that also need the new certificate in ADFS or in application configuration files.",
+  "limits": "Wildcard certificates are deliberately not supported.",
+  "sources": [
+    {
+      "url": "https://github.com/GeorgeSchiro/GetCert2/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/GeorgeSchiro/GetCert2/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

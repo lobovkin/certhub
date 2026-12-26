@@ -1,0 +1,50 @@
+{
+  "slug": "kojot-acme",
+  "name": "Kojot-ACME",
+  "kind": "client",
+  "summary": "Set of shell scripts that run the dehydrated client directly on an F5 BIG-IP and install the results there. Domains are listed in a BIG-IP data group, and each one can use its own certificate authority.",
+  "website": "https://github.com/f5devcentral/kojot-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "f5devcentral/kojot-acme"
+  },
+  "platforms": [
+    "F5 BIG-IP"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "dehydrated",
+    "acme-sh",
+    "getssl"
+  ],
+  "wraps": "dehydrated",
+  "goodFor": "BIG-IP administrators who need renewals that keep the existing private key, for example with an HSM.",
+  "limits": "Validation with tls-alpn-01 needs an additional virtual server in front of the application.",
+  "sources": [
+    {
+      "url": "https://github.com/f5devcentral/kojot-acme/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/f5devcentral/kojot-acme/blob/main/bin/dehydrated",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/f5devcentral/kojot-acme/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

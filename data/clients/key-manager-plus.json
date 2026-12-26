@@ -1,0 +1,53 @@
+{
+  "slug": "key-manager-plus",
+  "name": "ManageEngine Key Manager Plus",
+  "kind": "service",
+  "summary": "Commercial key and certificate management software that you install on your own Windows or Linux server. It orders certificates from several ACME authorities, deploys them to other servers and renews them from a central web interface.",
+  "website": "https://www.manageengine.com/key-manager/",
+  "manual": {
+    "lastActivity": "2026-12-01",
+    "evidence": "https://www.manageengine.com/key-manager/release-notes.html",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://www.manageengine.com/key-manager/help/lets-encrypt-integration.html",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "certify-the-web",
+    "netscaler-console",
+    "cert-manager"
+  ],
+  "limits": "Automatic DNS validation is limited to a fixed list of DNS providers.",
+  "sources": [
+    {
+      "url": "https://www.manageengine.com/key-manager/help/lets-encrypt-integration.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.manageengine.com/key-manager/help/zerossl-integration.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.manageengine.com/key-manager/system-requirements.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.manageengine.com/key-manager/release-notes.html",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
