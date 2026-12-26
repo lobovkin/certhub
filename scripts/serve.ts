@@ -1,12 +1,12 @@
 /**
- * Serves dist/ with the headers from dist/_headers: node scripts/serve.ts
- * PORT and HOST come from the environment; by default only this computer can connect.
+ * Serves the built site with the headers from its _headers file: node scripts/serve.ts
+ * DIR (dist), PORT (8080) and HOST come from the environment; by default only this computer can connect.
  */
 import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { extname, join, normalize } from 'node:path'
 
-const DIR = 'dist'
+const DIR = process.env.DIR ?? 'dist'
 const TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.woff2': 'font/woff2',
