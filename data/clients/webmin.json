@@ -1,0 +1,58 @@
+{
+  "slug": "webmin",
+  "name": "Webmin",
+  "kind": "server",
+  "summary": "Web interface for administering Unix-like servers. It requests certificates through Certbot, or through a bundled script when Certbot is missing, and a scheduled job can renew the certificate of Webmin itself.",
+  "website": "https://webmin.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "webmin/webmin"
+  },
+  "docs": "https://webmin.com/docs/modules/webmin-configuration/",
+  "platforms": [
+    "Linux",
+    "BSD"
+  ],
+  "language": "Perl",
+  "license": "BSD-3-Clause",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "virtualmin",
+    "hestiacp",
+    "ispconfig"
+  ],
+  "limits": "DNS validation, wildcard names and external account binding all require Certbot.",
+  "activityPath": "webmin/letsencrypt-lib.pl",
+  "sources": [
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/webmin/letsencrypt-lib.pl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/webmin/letsencrypt.cgi",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/acme/module.info",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/LICENCE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

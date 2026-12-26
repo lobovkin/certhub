@@ -1,0 +1,47 @@
+{
+  "slug": "fritz-os",
+  "name": "FRITZ!OS",
+  "kind": "server",
+  "summary": "Firmware of FRITZ!Box home routers. It can obtain a Let's Encrypt certificate for the MyFRITZ! address of the router and renews it by itself after two thirds of the certificate's lifetime.",
+  "website": "https://fritz.com/",
+  "manual": {
+    "lastActivity": "2026-12-17",
+    "evidence": "https://download.avm.de/fritzbox/fritzbox-7590/other/fritz.os/info_en.txt",
+    "checkedAt": "2026-12-26"
+  },
+  "platforms": [
+    "FRITZ!Box"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "fritz-tls",
+    "mikrotik-routeros",
+    "openwrt-acme"
+  ],
+  "goodFor": "Reaching the router's own web interface from the internet without a browser warning.",
+  "limits": "The certificate covers only the MyFRITZ! address, not a domain of your own.",
+  "sources": [
+    {
+      "url": "https://download.avm.de/fritzbox/fritzbox-7590/other/fritz.os/info_en.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://download.avm.de/fritzbox/fritzbox-7590/deutschland/fritz.os/info_de.txt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.mobiflip.de/avm-lets-encrypt-fritzbox/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

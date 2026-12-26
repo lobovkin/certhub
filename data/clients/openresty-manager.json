@@ -1,0 +1,59 @@
+{
+  "slug": "openresty-manager",
+  "name": "OpenResty Manager",
+  "kind": "server",
+  "summary": "Web panel for OpenResty that manages reverse proxy sites, containers and an app store, and can control several nodes from one place. It calls the lego program to request certificates and requests them again in their last month.",
+  "website": "https://om.uusec.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Safe3/openresty-manager"
+  },
+  "docs": "https://github.com/Safe3/openresty-manager#readme",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [
+    "nginx"
+  ],
+  "alternatives": [
+    "nginx-ui",
+    "nginx-proxy-manager",
+    "uusec-waf"
+  ],
+  "wraps": "lego",
+  "sources": [
+    {
+      "url": "https://github.com/Safe3/openresty-manager/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/openresty-manager/blob/main/pkg/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/openresty-manager/blob/main/pkg/web/certs.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/openresty-manager/blob/main/pkg/task/task.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Safe3/openresty-manager/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "sophos-firewall",
+  "name": "Sophos Firewall",
+  "kind": "server",
+  "summary": "Network firewall whose operating system, SFOS, registers with Let's Encrypt and requests certificates in its web interface. It opens a temporary web server rule for each validation and renews certificates with less than 30 days left.",
+  "website": "https://www.sophos.com/en-us/products/next-gen-firewall",
+  "manual": {
+    "lastActivity": "2026-12-21",
+    "evidence": "https://docs.sophos.com/releasenotes/output/en-us/nsg/sf_220_rn.html",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://docs.sophos.com/nsg/sophos-firewall/22.0/help/en-us/webhelp/onlinehelp/AdministratorHelp/Certificates/LetsEncrypt/",
+  "platforms": [
+    "Sophos Firewall"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "fortios",
+    "opnsense-acme-client",
+    "pfsense-acme"
+  ],
+  "limits": "These certificates work only over IPv4 and cannot be used for remote access or site-to-site VPN.",
+  "sources": [
+    {
+      "url": "https://docs.sophos.com/nsg/sophos-firewall/22.0/help/en-us/webhelp/onlinehelp/AdministratorHelp/Certificates/LetsEncrypt/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.sophos.com/nsg/sophos-firewall/22.0/help/en-us/webhelp/onlinehelp/AdministratorHelp/Certificates/Certificates/CertificateCSRAdd/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.sophos.com/releasenotes/output/en-us/nsg/sf_220_rn.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.sophos.com/en-us/products/next-gen-firewall",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

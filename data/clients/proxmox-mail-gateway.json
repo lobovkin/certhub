@@ -1,0 +1,56 @@
+{
+  "slug": "proxmox-mail-gateway",
+  "name": "Proxmox Mail Gateway",
+  "kind": "server",
+  "summary": "Mail filter that sits in front of a mail server, with a built-in ACME client. It keeps separate certificates for the web interface and for SMTP, and uses the acme.sh provider plugins for DNS validation.",
+  "website": "https://www.proxmox.com/en/products/proxmox-mail-gateway/overview",
+  "manual": {
+    "lastActivity": "2026-12-17",
+    "evidence": "https://github.com/proxmox/pmg-api/blob/master/debian/changelog",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.html",
+  "platforms": [
+    "Proxmox Mail Gateway"
+  ],
+  "language": "Perl",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "proxmox-ve",
+    "proxmox-backup-server",
+    "acme-sh"
+  ],
+  "limits": "Wildcard certificates are possible only with DNS validation.",
+  "sources": [
+    {
+      "url": "https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pmg-api/blob/master/src/bin/pmg-daily",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pmg-api/blob/master/src/PMG/CLI/pmgconfig.pm",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pmg-api/blob/master/debian/changelog",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/pmg-api/blob/master/debian/copyright",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

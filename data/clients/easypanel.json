@@ -1,0 +1,50 @@
+{
+  "slug": "easypanel",
+  "name": "Easypanel",
+  "kind": "server",
+  "summary": "Self-hosted panel that deploys apps and databases as Docker containers on an Ubuntu server. It sets up Traefik as the reverse proxy, and Traefik obtains the Let's Encrypt certificates for the domains you add.",
+  "website": "https://easypanel.io/",
+  "manual": {
+    "lastActivity": "2026-12-17",
+    "evidence": "https://easypanel.io/changelog",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://easypanel.io/docs",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": null,
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "coolify",
+    "dokploy",
+    "caprover"
+  ],
+  "limits": "A wildcard certificate needs a Traefik resolver with DNS validation, set through environment variables.",
+  "sources": [
+    {
+      "url": "https://easypanel.io/docs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://easypanel.io/docs/guides/wildcard-domain",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://easypanel.io/changelog",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://easypanel.io/pricing",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

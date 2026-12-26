@@ -1,0 +1,59 @@
+{
+  "slug": "wordops",
+  "name": "WordOps",
+  "kind": "server",
+  "summary": "Command-line tool that installs nginx, PHP and MariaDB on a server and creates WordPress sites on them. A flag on the site command requests a certificate through acme.sh, by web root or DNS API validation.",
+  "website": "https://wordops.net/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "WordOps/WordOps"
+  },
+  "docs": "https://docs.wordops.net/guides/manage-ssl-certificates/",
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/wordops/"
+    }
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "easyengine",
+    "webinoly",
+    "slickstack"
+  ],
+  "wraps": "acme.sh",
+  "goodFor": "WordPress sites on a Debian or Ubuntu server that is managed from the command line.",
+  "sources": [
+    {
+      "url": "https://github.com/WordOps/WordOps/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.wordops.net/guides/manage-ssl-certificates/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/WordOps/WordOps/blob/master/wo/core/acme.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/WordOps/WordOps/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

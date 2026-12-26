@@ -1,0 +1,63 @@
+{
+  "slug": "npmplus",
+  "name": "NPMplus",
+  "kind": "server",
+  "summary": "Fork of Nginx Proxy Manager with HTTP/3, CrowdSec support and stricter TLS defaults. It requests and renews certificates through Certbot, asks Let's Encrypt for short-lived ones by default, and can be pointed at another certificate authority.",
+  "website": "https://github.com/ZoeyVid/NPMplus",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "ZoeyVid/NPMplus"
+  },
+  "docs": "https://github.com/ZoeyVid/NPMplus#readme",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/zoeyvid/npmplus"
+    }
+  ],
+  "platforms": [
+    "Docker"
+  ],
+  "language": "JavaScript",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [
+    "nginx",
+    "docker"
+  ],
+  "alternatives": [
+    "nginx-proxy-manager",
+    "nginx-ui",
+    "swag"
+  ],
+  "wraps": "Certbot",
+  "goodFor": "Nginx Proxy Manager users who want HTTP/3 or a certificate authority that needs external account binding.",
+  "limits": "Route 53 is not supported as a DNS validation provider.",
+  "sources": [
+    {
+      "url": "https://github.com/ZoeyVid/NPMplus/blob/develop/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ZoeyVid/NPMplus/blob/develop/compose.yaml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ZoeyVid/NPMplus/blob/develop/backend/internal/certificate.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ZoeyVid/NPMplus/blob/develop/backend/schema/common.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

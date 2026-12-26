@@ -1,0 +1,43 @@
+{
+  "slug": "keyhelp",
+  "name": "KeyHelp",
+  "kind": "server",
+  "summary": "Hosting control panel by the German provider Keyweb for Debian and Ubuntu servers, free of charge with a paid Pro edition. Its own ACME code requests Let's Encrypt certificates and renews them 21 days before they expire.",
+  "website": "https://www.keyweb.de/en/keyhelp/keyhelp/",
+  "manual": {
+    "lastActivity": "2026-12-11",
+    "evidence": "https://changelog.keyhelp.de/",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://kb.keyhelp.de/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "liveconfig",
+    "froxlor",
+    "ispconfig"
+  ],
+  "limits": "The panel does not request Let's Encrypt certificates for wildcard domains.",
+  "sources": [
+    {
+      "url": "https://changelog.keyhelp.de/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.keyweb.de/en/keyhelp/keyhelp/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "leproxy",
+  "name": "leproxy",
+  "kind": "server",
+  "summary": "Small HTTPS reverse proxy in Go, configured with one text file that maps hostnames to backends. Backends can be URLs, TCP ports, Unix sockets or directories, and certificates come from Go's autocert package.",
+  "website": "https://github.com/artyom/leproxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "artyom/leproxy"
+  },
+  "docs": "https://github.com/artyom/leproxy#readme",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "ssl-proxy",
+    "letsproxy"
+  ],
+  "limits": "Every hostname must be listed in the mapping file, and there is no option for another certificate authority.",
+  "sources": [
+    {
+      "url": "https://github.com/artyom/leproxy/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/artyom/leproxy/blob/master/main.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/artyom/leproxy/blob/master/LICENSE.txt",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

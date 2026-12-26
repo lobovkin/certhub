@@ -1,0 +1,52 @@
+{
+  "slug": "proxmox-backup-server",
+  "name": "Proxmox Backup Server",
+  "kind": "server",
+  "summary": "Backup server for virtual machines, containers and hosts, with an ACME client for the certificate of its own web interface and API. DNS validation reuses the provider plugins of acme.sh, and renewal is automatic.",
+  "website": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+  "manual": {
+    "lastActivity": "2026-12-21",
+    "evidence": "https://git.proxmox.com/?p=proxmox-backup.git;a=blob_plain;f=debian/changelog;hb=HEAD",
+    "checkedAt": "2026-12-26"
+  },
+  "docs": "https://pbs.proxmox.com/docs/sysadmin.html#certificate-management",
+  "platforms": [
+    "Proxmox Backup Server"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "proxmox-ve",
+    "proxmox-mail-gateway",
+    "truenas"
+  ],
+  "limits": "HTTP validation needs port 80 reachable from the internet and not used by another program.",
+  "sources": [
+    {
+      "url": "https://pbs.proxmox.com/docs/sysadmin.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.proxmox.com/?p=proxmox-backup.git;a=blob_plain;f=src/api2/config/acme.rs;hb=HEAD",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.proxmox.com/?p=proxmox-backup.git;a=blob_plain;f=debian/changelog;hb=HEAD",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/proxmox/proxmox-backup/blob/master/debian/copyright",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

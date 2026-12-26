@@ -1148,6 +1148,26 @@
     "slug": "dumbproxy"
   },
   {
+    "name": "EasyEngine",
+    "url": "https://github.com/EasyEngine/easyengine",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It issues and renews certificates with its own ACME code in the site command.",
+    "slug": "easyengine"
+  },
+  {
+    "name": "Easypanel",
+    "url": "https://easypanel.io/",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The platform issues certificates automatically through the Traefik proxy that it manages.",
+    "slug": "easypanel"
+  },
+  {
     "name": "echo",
     "url": "https://github.com/labstack/echo",
     "from": [
@@ -1250,6 +1270,16 @@
     ],
     "decision": "exclude",
     "reason": "Its code and instructions use only ACME v1 calls and the ACME v1 address of Let's Encrypt."
+  },
+  {
+    "name": "FRITZ!OS",
+    "url": "https://fritz.com",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The router firmware obtains and renews a Let's Encrypt certificate for its MyFRITZ! address.",
+    "slug": "fritz-os"
   },
   {
     "name": "fritz-tls",
@@ -1400,6 +1430,15 @@
     "slug": "haproxy"
   },
   {
+    "name": "HAProxy Data Plane API",
+    "url": "https://github.com/haproxytech/dataplaneapi",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "HAProxy itself requests the certificates; this API only edits the ACME configuration, solves the DNS challenge and saves the result to disk."
+  },
+  {
     "name": "haproxy-ingress",
     "url": "https://github.com/jcmoraisjr/haproxy-ingress",
     "from": [
@@ -1408,6 +1447,16 @@
     "decision": "include",
     "reason": "The ingress controller has its own ACME v2 client that issues and renews certificates.",
     "slug": "n42-gateway"
+  },
+  {
+    "name": "haproxy-lua-acme",
+    "url": "https://github.com/haproxytech/haproxy-lua-acme",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It is an ACME v2 client for HAProxy; it is archived but has more than 100 stars.",
+    "slug": "haproxy-lua-acme"
   },
   {
     "name": "haproxy-manager",
@@ -1617,6 +1666,16 @@
     "slug": "kelunik-acme-client"
   },
   {
+    "name": "KeyHelp",
+    "url": "https://www.keyhelp.de/",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The panel has its own ACME v2 code that issues and renews certificates.",
+    "slug": "keyhelp"
+  },
+  {
     "name": "Key Vault Acmebot",
     "url": "https://github.com/shibayan/keyvault-acmebot",
     "from": [
@@ -1714,6 +1773,16 @@
     "decision": "include",
     "reason": "It is an archived certificate manager with more than 100 stars whose ACME plugin orders certificates over ACME v2.",
     "slug": "lemur"
+  },
+  {
+    "name": "leproxy",
+    "url": "https://github.com/artyom/leproxy",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The proxy obtains certificates itself through the autocert package.",
+    "slug": "leproxy"
   },
   {
     "name": "lets-encrypt-acme-client",
@@ -2078,6 +2147,16 @@
     "slug": "njs-acme"
   },
   {
+    "name": "NPMplus",
+    "url": "https://github.com/ZoeyVid/NPMplus",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It is a separate fork of Nginx Proxy Manager that issues and renews certificates through Certbot.",
+    "slug": "npmplus"
+  },
+  {
     "name": "openbao",
     "url": "https://github.com/openbao/openbao",
     "from": [
@@ -2096,6 +2175,16 @@
     "decision": "include",
     "reason": "It is the ACME v2 client of the OpenBSD base system.",
     "slug": "openbsd-acme-client"
+  },
+  {
+    "name": "OpenResty Manager",
+    "url": "https://github.com/Safe3/openresty-manager",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The panel issues and renews certificates itself by running lego.",
+    "slug": "openresty-manager"
   },
   {
     "name": "openshift-acme",
@@ -2331,6 +2420,26 @@
     "slug": "posh-acme"
   },
   {
+    "name": "Proxmox Backup Server",
+    "url": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It has a documented built-in ACME client with automatic renewal.",
+    "slug": "proxmox-backup-server"
+  },
+  {
+    "name": "Proxmox Mail Gateway",
+    "url": "https://www.proxmox.com/en/products/proxmox-mail-gateway/overview",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It has a documented built-in ACME client with automatic renewal.",
+    "slug": "proxmox-mail-gateway"
+  },
+  {
     "name": "Proxmox Virtual Environment",
     "url": "https://pve.proxmox.com/wiki/Certificate_Management#sysadmin_certs_get_trusted_acme_cert",
     "from": [
@@ -2419,6 +2528,16 @@
     "decision": "include",
     "reason": "The proxy issues certificates over ACME with the CertMagic library.",
     "slug": "reproxy"
+  },
+  {
+    "name": "Roxy-WI",
+    "url": "https://github.com/roxy-wi/roxy-wi",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It issues, deploys and renews certificates through Certbot.",
+    "slug": "roxy-wi"
   },
   {
     "name": "RunCloud",
@@ -2636,6 +2755,16 @@
     "decision": "include",
     "reason": "Node.js module whose stated purpose is to provision and renew certificates, using Auto Encrypt inside.",
     "slug": "small-tech-https"
+  },
+  {
+    "name": "Sophos Firewall",
+    "url": "https://www.sophos.com",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The firewall requests and renews Let's Encrypt certificates by itself.",
+    "slug": "sophos-firewall"
   },
   {
     "name": "sozu",
@@ -2914,6 +3043,15 @@
     "slug": "udm-le"
   },
   {
+    "name": "UniFi OS",
+    "url": "https://ui.com",
+    "from": [
+      "manual"
+    ],
+    "decision": "exclude",
+    "reason": "Built-in ACME is confirmed only by third-party forum posts, not by an official document"
+  },
+  {
     "name": "unixcharles/acme-client",
     "url": "https://github.com/unixcharles/acme-client",
     "from": [
@@ -3012,6 +3150,16 @@
     "slug": "webinoly"
   },
   {
+    "name": "Webmin",
+    "url": "https://github.com/webmin/webmin",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "It requests and renews certificates through Certbot or a bundled ACME script.",
+    "slug": "webmin"
+  },
+  {
     "name": "WildFly Application Server",
     "url": "https://wildfly-security.github.io/wildfly-elytron/blog/obtaining-certificates-from-lets-encrypt-using-the-wildfly-cli",
     "from": [
@@ -3040,6 +3188,16 @@
     "decision": "include",
     "reason": "Windows command-line client that issues and renews certificates over ACME v2; inactive but it has over 100 stars.",
     "slug": "wincertes"
+  },
+  {
+    "name": "WordOps",
+    "url": "https://github.com/WordOps/WordOps",
+    "from": [
+      "manual"
+    ],
+    "decision": "include",
+    "reason": "The tool issues and renews certificates for its sites through acme.sh.",
+    "slug": "wordops"
   },
   {
     "name": "x509",

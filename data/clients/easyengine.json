@@ -1,0 +1,56 @@
+{
+  "slug": "easyengine",
+  "name": "EasyEngine",
+  "kind": "server",
+  "summary": "Command-line tool that runs WordPress, PHP and static sites in Docker containers behind a shared nginx proxy. It requests Let's Encrypt certificates in its own PHP code, which builds on the acmephp library.",
+  "website": "https://easyengine.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "EasyEngine/easyengine"
+  },
+  "docs": "https://easyengine.io/cli/handbook/internal/ssl/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "wordops",
+    "webinoly",
+    "slickstack"
+  ],
+  "limits": "Wildcard certificates renew automatically only when a Cloudflare API key is configured.",
+  "sources": [
+    {
+      "url": "https://github.com/EasyEngine/easyengine/blob/develop/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://easyengine.io/cli/handbook/internal/ssl/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/EasyEngine/site-command/blob/master/src/helper/Site_Letsencrypt.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/EasyEngine/site-command/blob/master/src/Site_Command.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/EasyEngine/easyengine/blob/develop/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

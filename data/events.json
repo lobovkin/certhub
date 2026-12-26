@@ -1238,5 +1238,75 @@
     "date": "2026-12-26",
     "slug": "small-tech-https",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "easyengine",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "easypanel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "fritz-os",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "haproxy-lua-acme",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "keyhelp",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "leproxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "npmplus",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "openresty-manager",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "proxmox-backup-server",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "proxmox-mail-gateway",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "roxy-wi",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sophos-firewall",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "webmin",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "wordops",
+    "type": "added"
   }
 ]

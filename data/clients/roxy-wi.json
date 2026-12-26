@@ -1,0 +1,62 @@
+{
+  "slug": "roxy-wi",
+  "name": "Roxy-WI",
+  "kind": "server",
+  "summary": "Web interface for groups of HAProxy, NGINX, Apache and Keepalived servers. It issues certificates with Certbot, deploys them to HAProxy, and checks every 12 hours whether a renewal is due.",
+  "website": "https://roxy-wi.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "roxy-wi/roxy-wi"
+  },
+  "docs": "https://roxy-wi.org/description/letsencrypt",
+  "platforms": [
+    "Linux",
+    "Docker",
+    "Kubernetes"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [
+    "haproxy"
+  ],
+  "alternatives": [
+    "haproxy-openmanager",
+    "haproxy-manager",
+    "haproxy"
+  ],
+  "wraps": "Certbot",
+  "limits": "DNS validation is limited to Cloudflare, DigitalOcean, Linode and Route 53.",
+  "activityPath": "app/modules/service/le",
+  "sources": [
+    {
+      "url": "https://roxy-wi.org/description/letsencrypt",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/roxy-wi/roxy-wi/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/roxy-wi/roxy-wi/blob/master/app/modules/service/le/le_certbot.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/roxy-wi/roxy-wi/blob/master/app/modules/roxywi/class_models.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/roxy-wi/roxy-wi/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
