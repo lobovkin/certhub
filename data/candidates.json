@@ -5,8 +5,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel requests and renews certificates over ACME through the lego library.",
+    "slug": "1panel"
   },
   {
     "name": "aaPanel",
@@ -14,8 +15,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel ships its own ACME v2 client code for issuing and renewing site certificates.",
+    "slug": "aapanel"
   },
   {
     "name": "acertmgr",
@@ -504,8 +506,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel implements ACME v2 itself and issues certificates for the server and its sites.",
+    "slug": "apiscp"
   },
   {
     "name": "apisix",
@@ -657,8 +660,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The platform runs Certbot in a container to issue and renew certificates for deployed apps.",
+    "slug": "caprover"
   },
   {
     "name": "CentminMod LEMP Stack",
@@ -891,8 +895,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The listed address returns 404, and the documentation at cloudfleet.ai only shows how to install cert-manager on the managed Kubernetes cluster yourself."
   },
   {
     "name": "CloudPanel",
@@ -900,8 +904,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel issues and installs Let's Encrypt certificates from its interface and command line.",
+    "slug": "cloudpanel"
   },
   {
     "name": "Cloudron",
@@ -909,8 +914,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The platform contains its own ACME v2 client and manages certificates for every installed app.",
+    "slug": "cloudron"
   },
   {
     "name": "coolify",
@@ -918,8 +924,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The platform sets up a managed Traefik or Caddy proxy that obtains certificates for deployed apps.",
+    "slug": "coolify"
   },
   {
     "name": "corvus",
@@ -937,8 +944,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The server's reverse proxy obtains certificates through the lego library.",
+    "slug": "cosmos-server"
   },
   {
     "name": "cPanel",
@@ -946,8 +954,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "AutoSSL, a part of the product, issues and renews certificates with Let's Encrypt as its default provider.",
+    "slug": "cpanel"
   },
   {
     "name": "Crypt::LE",
@@ -965,8 +974,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel has its own ACME v2 code and uses acme.sh as a fallback.",
+    "slug": "cyberpanel"
   },
   {
     "name": "CycloneACME",
@@ -1004,8 +1014,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel issues and renews certificates for user domains over ACME.",
+    "slug": "directadmin"
   },
   {
     "name": "dnet",
@@ -1090,8 +1101,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The platform sets up Traefik with a Let's Encrypt resolver to secure the domains of deployed apps.",
+    "slug": "dokploy"
   },
   {
     "name": "Domain Admin",
@@ -1222,8 +1234,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel installs acme.sh and runs it from its own scheduled job to issue and renew certificates.",
+    "slug": "froxlor"
   },
   {
     "name": "frp",
@@ -1281,8 +1294,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The Git server's built-in web server obtains its own certificate through the CertMagic library.",
+    "slug": "gitea"
   },
   {
     "name": "GitLab",
@@ -1290,8 +1304,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The GitLab Linux package requests and renews certificates for the instance over ACME.",
+    "slug": "gitlab"
   },
   {
     "name": "godoxy",
@@ -1396,8 +1411,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel includes its own ACME v2 shell scripts for issuing and renewing certificates.",
+    "slug": "hestiacp"
   },
   {
     "name": "homelab-horizon",
@@ -1454,8 +1470,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel drives acme.sh or Certbot to issue and renew certificates for its sites.",
+    "slug": "ispconfig"
   },
   {
     "name": "itr-acme-client PHP library",
@@ -1520,8 +1537,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The proxy obtains and renews certificates itself with Go's autocert package.",
+    "slug": "kamal-proxy"
   },
   {
     "name": "KCert",
@@ -1716,8 +1734,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel orders and renews certificates over ACME, as its changelog describes.",
+    "slug": "liveconfig"
   },
   {
     "name": "livekit",
@@ -1754,8 +1773,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The tool has an ACME module that issues and renews certificates, as its release notes describe.",
+    "slug": "lucky"
   },
   {
     "name": "maddy",
@@ -1904,8 +1924,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Each cluster node runs Traefik, which obtains and renews certificates set up in the admin interface.",
+    "slug": "nethserver"
   },
   {
     "name": "NetScaler Console",
@@ -2051,8 +2072,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The self-hosted installation sets up Traefik to obtain certificates for the published resources.",
+    "slug": "pangolin"
   },
   {
     "name": "Payara",
@@ -2147,8 +2169,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "Plesk's own extensions issue and renew certificates from Let's Encrypt and other ACME authorities.",
+    "slug": "plesk"
   },
   {
     "name": "plugins",
@@ -2194,8 +2217,8 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "The project calls itself abandoned, and its bundled autocert copy predates ACME v2, using the retired tls-sni challenges."
   },
   {
     "name": "portainer",
@@ -2313,8 +2336,8 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "exclude",
+    "reason": "It issues Let's Encrypt certificates, but no dated release could be found: the changelog page shows no entries without scripts and there is no public repository."
   },
   {
     "name": "rustls-acme",
@@ -2800,8 +2823,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel includes its own ACME v2 shell scripts for issuing and renewing certificates.",
+    "slug": "vestacp"
   },
   {
     "name": "Virtualmin Web Hosting Control Panel",
@@ -2809,8 +2833,9 @@
     "from": [
       "letsencrypt"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The panel requests and renews certificates over ACME from its interface and command line.",
+    "slug": "virtualmin"
   },
   {
     "name": "VKProxy",
@@ -2915,8 +2940,9 @@
     "from": [
       "manual"
     ],
-    "decision": null,
-    "reason": ""
+    "decision": "include",
+    "reason": "The system issues and renews certificates itself with a bundled copy of acme-tiny.",
+    "slug": "yunohost"
   },
   {
     "name": "Zappa",

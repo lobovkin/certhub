@@ -1,0 +1,57 @@
+{
+  "slug": "coolify",
+  "name": "Coolify",
+  "kind": "server",
+  "summary": "Self-hosted platform that deploys apps, databases and Docker Compose stacks to your own servers. Each server gets a managed proxy, Traefik by default or Caddy, and that proxy takes care of the certificates.",
+  "website": "https://coolify.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "coollabsio/coolify"
+  },
+  "docs": "https://coolify.io/docs/core/networking/proxy/overview",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "PHP",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "dokploy",
+    "caprover",
+    "traefik"
+  ],
+  "limits": "DNS validation and wildcard certificates require editing the Traefik configuration by hand.",
+  "sources": [
+    {
+      "url": "https://coolify.io/docs/core/networking/proxy/overview",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://coolify.io/docs/core/networking/proxy/traefik/dns-challenge",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://coolify.io/docs/core/networking/proxy/traefik/wildcard-certs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/coollabsio/coolify/blob/main/bootstrap/helpers/proxy.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/coollabsio/coolify/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "aapanel",
+  "name": "aaPanel",
+  "kind": "server",
+  "summary": "Hosting control panel for Linux servers that manages websites, databases and mail from a browser. It carries its own ACME v2 code in Python and can fall back from HTTP to DNS validation when a renewal fails.",
+  "website": "https://www.aapanel.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "aaPanel/aaPanel"
+  },
+  "docs": "https://www.aapanel.com/docs/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "1panel",
+    "cyberpanel",
+    "hestiacp"
+  ],
+  "limits": "The source is public, but its own licence forbids publishing modified versions.",
+  "sources": [
+    {
+      "url": "https://www.aapanel.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aaPanel/aaPanel/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aaPanel/aaPanel/blob/master/class/acme_v2.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/aaPanel/aaPanel/blob/master/license.txt",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

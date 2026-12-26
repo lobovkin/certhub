@@ -1,0 +1,52 @@
+{
+  "slug": "cpanel",
+  "name": "cPanel & WHM",
+  "kind": "server",
+  "summary": "Commercial hosting control panel for Linux servers. Its AutoSSL feature secures the domains of all accounts, uses Let's Encrypt as the default provider and can replace many subdomains with one wildcard name.",
+  "website": "https://cpanel.net/",
+  "docs": "https://docs.cpanel.net/whm/ssl-tls/manage-autossl/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "plesk",
+    "directadmin",
+    "apiscp"
+  ],
+  "limits": "Wildcard certificates need DNS hosted on the cPanel server itself, not at an outside provider.",
+  "manual": {
+    "lastActivity": "2026-12-15",
+    "evidence": "https://docs.cpanel.net/release-notes/release-notes/",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://docs.cpanel.net/knowledge-base/third-party/the-lets-encrypt-plugin/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.cpanel.net/whm/ssl-tls/manage-autossl/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.cpanel.net/installation-guide/system-requirements/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.cpanel.net/release-notes/release-notes/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

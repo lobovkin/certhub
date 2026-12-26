@@ -1,0 +1,55 @@
+{
+  "slug": "gitea",
+  "name": "Gitea",
+  "kind": "server",
+  "summary": "Self-hosted Git service that can serve HTTPS without a separate web server. Its built-in server gets and renews the certificate for its own hostname over ACME, from Let's Encrypt or a private authority.",
+  "website": "https://about.gitea.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "go-gitea/gitea"
+  },
+  "docs": "https://docs.gitea.com/administration/https-setup/",
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "gitlab",
+    "caddy"
+  ],
+  "limits": "It secures only the Gitea instance itself, not other sites on the same machine.",
+  "activityPath": "cmd/web_acme.go",
+  "sources": [
+    {
+      "url": "https://docs.gitea.com/administration/https-setup/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/go-gitea/gitea/blob/main/cmd/web_acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/go-gitea/gitea/blob/main/custom/conf/app.example.ini",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/go-gitea/gitea/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

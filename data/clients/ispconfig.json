@@ -1,0 +1,46 @@
+{
+  "slug": "ispconfig",
+  "name": "ISPConfig",
+  "kind": "server",
+  "summary": "Open source hosting control panel that can manage several Linux servers from one interface. It runs acme.sh or Certbot in the background to get Let's Encrypt certificates, with RSA or ECC keys, for the sites it hosts.",
+  "website": "https://www.ispconfig.org/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "BSD-3-Clause",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "hestiacp",
+    "froxlor",
+    "virtualmin"
+  ],
+  "limits": "Wildcard names are removed from certificate requests because it validates over HTTP.",
+  "manual": {
+    "lastActivity": "2026-12-23",
+    "evidence": "https://www.ispconfig.org/ispconfig/download/",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.ispconfig.org/ispconfig/features/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.ispconfig.org/ispconfig/download/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.ispconfig.org/downloads/ISPConfig-3.4.1.tar.gz",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

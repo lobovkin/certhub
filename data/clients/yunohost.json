@@ -1,0 +1,51 @@
+{
+  "slug": "yunohost",
+  "name": "YunoHost",
+  "kind": "server",
+  "summary": "Server operating system based on Debian for people who want to host their own apps and mail. A bundled copy of acme-tiny requests a certificate per domain from the admin page or the command line, and a timer renews it.",
+  "website": "https://yunohost.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "YunoHost/yunohost"
+  },
+  "docs": "https://doc.yunohost.org/admin/domains/certificate/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cloudron",
+    "cosmos-server",
+    "nethserver"
+  ],
+  "activityPath": "src/certificate.py",
+  "sources": [
+    {
+      "url": "https://doc.yunohost.org/admin/domains/certificate/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/YunoHost/yunohost/blob/dev/src/certificate.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/YunoHost/yunohost/blob/dev/src/vendor/acme_tiny/acme_tiny.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://doc.yunohost.org/admin/what_is_yunohost/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

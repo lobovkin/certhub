@@ -1,0 +1,55 @@
+{
+  "slug": "directadmin",
+  "name": "DirectAdmin",
+  "kind": "server",
+  "summary": "Commercial hosting control panel for Linux. Certificates for user domains are issued and renewed automatically over ACME, and resellers can set their own ACME provider for a whole user package.",
+  "website": "https://www.directadmin.com/",
+  "docs": "https://docs.directadmin.com/webservices/ssl/ssl-and-letsencrypt-for-domains.html",
+  "platforms": [
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cpanel",
+    "plesk",
+    "apiscp"
+  ],
+  "manual": {
+    "lastActivity": "2026-12-23",
+    "evidence": "https://docs.directadmin.com/changelog/version-1.718.html",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://docs.directadmin.com/webservices/ssl/ssl-and-letsencrypt-for-domains.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.directadmin.com/webservices/ssl/troubleshooting-letsencrypt.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.directadmin.com/changelog/version-1.712.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.directadmin.com/changelog/version-1.718.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.directadmin.com/getting-started/installation/system-requirements.html",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

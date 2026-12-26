@@ -1,0 +1,54 @@
+{
+  "slug": "vestacp",
+  "name": "Vesta Control Panel",
+  "kind": "server",
+  "summary": "Open source hosting panel for Linux and the origin of Hestia. Its shell scripts request certificates directly from Let's Encrypt, using DNS validation for wildcard names when the panel hosts the domain's DNS zone.",
+  "website": "https://vestacp.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "outroll/vesta"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "hestiacp",
+    "ispconfig",
+    "cyberpanel"
+  ],
+  "sources": [
+    {
+      "url": "https://vestacp.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://vestacp.com/features/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/outroll/vesta/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/outroll/vesta/blob/master/bin/v-add-letsencrypt-domain",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/outroll/vesta/blob/master/bin/v-update-letsencrypt-ssl",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "apiscp",
+  "name": "ApisCP",
+  "kind": "server",
+  "summary": "Commercial self-hosted hosting platform for Red Hat style Linux servers. Its ACME v2 support covers the server name and customer sites, and sites with managed DNS get their subdomains combined into wildcard certificates.",
+  "website": "https://apiscp.com/",
+  "repo": {
+    "host": "gitlab",
+    "origin": "https://gitlab.com",
+    "path": "apisnetworks/apnscp"
+  },
+  "docs": "https://docs.apiscp.com/admin/SSL.html",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "directadmin",
+    "cpanel",
+    "plesk"
+  ],
+  "limits": "It runs on Rocky Linux, AlmaLinux and RHEL, not on Debian or Ubuntu.",
+  "activityPath": "lib/Opcenter/Crypto/Letsencrypt",
+  "sources": [
+    {
+      "url": "https://docs.apiscp.com/admin/SSL.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://apiscp.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.com/apisnetworks/apnscp/-/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.com/apisnetworks/apnscp/-/blob/master/lib/modules/letsencrypt.php",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

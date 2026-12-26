@@ -1,0 +1,57 @@
+{
+  "slug": "virtualmin",
+  "name": "Virtualmin",
+  "kind": "server",
+  "summary": "Hosting control panel that runs as a module of Webmin and manages domains, mail and databases. Certificates can be requested with web or DNS validation, from the interface or from a command-line program.",
+  "website": "https://www.virtualmin.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "virtualmin/virtualmin-gpl"
+  },
+  "docs": "https://www.virtualmin.com/docs/server-components/how-to-add-an-ssl-certificate/",
+  "platforms": [
+    "Linux",
+    "BSD"
+  ],
+  "language": "Perl",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "hestiacp",
+    "ispconfig",
+    "froxlor"
+  ],
+  "limits": "Only the paid Pro version supports ACME providers other than Let's Encrypt.",
+  "sources": [
+    {
+      "url": "https://www.virtualmin.com/docs/server-components/how-to-add-an-ssl-certificate/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/virtualmin/virtualmin-gpl/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/virtualmin/virtualmin-gpl/blob/master/generate-acme-cert.pl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/virtualmin/virtualmin-gpl/blob/master/help/acmes.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/webmin/webmin/blob/master/webmin/letsencrypt-lib.pl",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

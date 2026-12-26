@@ -1,0 +1,56 @@
+{
+  "slug": "1panel",
+  "name": "1Panel",
+  "kind": "server",
+  "summary": "Web panel for running a Linux server, including its websites and containers. Certificates come through the built-in lego library, with several certificate authorities to choose from and automatic renewal as a per-certificate option.",
+  "website": "https://1panel.pro/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "1Panel-dev/1Panel"
+  },
+  "docs": "https://1panel.pro/docs/v2/user_manual/websites/certificate_create/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Go",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "aapanel",
+    "cosmos-server",
+    "hestiacp"
+  ],
+  "activityPath": "agent/utils/ssl",
+  "sources": [
+    {
+      "url": "https://github.com/1Panel-dev/1Panel/blob/dev-v2/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://1panel.pro/docs/v2/user_manual/websites/certificate_create/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/1Panel-dev/1Panel/blob/dev-v2/agent/utils/ssl/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/1Panel-dev/1Panel/blob/dev-v2/agent/utils/ssl/client.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/1Panel-dev/1Panel/blob/dev-v2/agent/app/service/website_ssl.go",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "kamal-proxy",
+  "name": "kamal-proxy",
+  "kind": "server",
+  "summary": "Small HTTP proxy written in Go that the Kamal deployment tool puts in front of app containers. It switches traffic between versions without downtime and gets certificates itself for services deployed with TLS turned on.",
+  "website": "https://github.com/basecamp/kamal-proxy",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "basecamp/kamal-proxy"
+  },
+  "docs": "https://kamal-deploy.org/docs/configuration/proxy/",
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "caprover"
+  ],
+  "limits": "With Kamal, automatic certificates require that the app is deployed to a single server.",
+  "sources": [
+    {
+      "url": "https://github.com/basecamp/kamal-proxy/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/basecamp/kamal-proxy/blob/main/internal/server/service.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/basecamp/kamal-proxy/blob/main/internal/server/server.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://kamal-deploy.org/docs/configuration/proxy/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

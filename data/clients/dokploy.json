@@ -1,0 +1,56 @@
+{
+  "slug": "dokploy",
+  "name": "Dokploy",
+  "kind": "server",
+  "summary": "Self-hosted platform for deploying apps and databases with Docker and Docker Swarm. It installs and configures Traefik, and each domain can use a Let's Encrypt certificate, an uploaded one or a custom Traefik resolver.",
+  "website": "https://dokploy.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "Dokploy/dokploy"
+  },
+  "docs": "https://docs.dokploy.com/docs/core/domains",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "coolify",
+    "caprover",
+    "traefik"
+  ],
+  "limits": "The ready-made Let's Encrypt resolver uses HTTP validation only.",
+  "sources": [
+    {
+      "url": "https://docs.dokploy.com/docs/core/domains",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.dokploy.com/docs/core/installation",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Dokploy/dokploy/blob/canary/packages/server/src/setup/traefik-setup.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Dokploy/dokploy/blob/canary/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

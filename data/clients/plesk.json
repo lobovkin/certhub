@@ -1,0 +1,53 @@
+{
+  "slug": "plesk",
+  "name": "Plesk",
+  "kind": "server",
+  "summary": "Commercial hosting control panel for both Linux and Windows servers. A Let's Encrypt extension is installed by default, and a separate free extension adds any other certificate authority that speaks ACME.",
+  "website": "https://www.plesk.com/",
+  "docs": "https://docs.plesk.com/en/administrator-documentation/account-administration/plesk-administration/securing-plesk/securing-websites-with-ssltls-certificates-automatically-using-acme-protocol/",
+  "platforms": [
+    "Linux",
+    "Windows"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cpanel",
+    "directadmin",
+    "liveconfig"
+  ],
+  "limits": "Authorities other than Let's Encrypt need the ACME SSL extension together with the SSL It! extension.",
+  "manual": {
+    "lastActivity": "2026-12-22",
+    "evidence": "https://docs.plesk.com/en/release-notes/",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://docs.plesk.com/en/administrator-documentation/account-administration/plesk-administration/securing-plesk/securing-websites-with-ssltls-certificates-automatically-using-acme-protocol/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.plesk.com/extensions/acme/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.plesk.com/extensions/letsencrypt/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.plesk.com/en/release-notes/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

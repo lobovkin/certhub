@@ -1,0 +1,47 @@
+{
+  "slug": "gitlab",
+  "name": "GitLab",
+  "kind": "server",
+  "summary": "DevOps platform whose Linux package can secure the instance by itself. With an HTTPS address and no other certificate set, it requests one from Let's Encrypt or another ACME server and schedules the renewal.",
+  "website": "https://about.gitlab.com/",
+  "repo": {
+    "host": "gitlab",
+    "origin": "https://gitlab.com",
+    "path": "gitlab-org/omnibus-gitlab"
+  },
+  "docs": "https://docs.gitlab.com/omnibus/settings/ssl/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Ruby",
+  "license": null,
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "gitea",
+    "caddy"
+  ],
+  "limits": "Ports 80 and 443 must be reachable from the validation servers, and non-standard ports do not work.",
+  "activityPath": "files/gitlab-cookbooks/letsencrypt",
+  "sources": [
+    {
+      "url": "https://docs.gitlab.com/omnibus/settings/ssl/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.gitlab.com/user/project/pages/custom_domains_ssl_tls_certification/lets_encrypt_integration/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://gitlab.com/gitlab-org/omnibus-gitlab/-/blob/master/files/gitlab-cookbooks/letsencrypt/resources/certificate.rb",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

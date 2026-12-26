@@ -1,0 +1,52 @@
+{
+  "slug": "nethserver",
+  "name": "NethServer",
+  "kind": "server",
+  "summary": "Linux server platform that runs applications as containers on one or more nodes. Every node has a Traefik proxy that obtains certificates, and the ACME server and challenge type can be set per node in the admin interface.",
+  "website": "https://www.nethserver.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "NethServer/ns8-core"
+  },
+  "docs": "https://docs.nethserver.org/docs/administrator-manual/configuration/certificates",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "yunohost",
+    "cloudron",
+    "traefik"
+  ],
+  "limits": "Certificates are not shared between the nodes of a cluster.",
+  "sources": [
+    {
+      "url": "https://docs.nethserver.org/docs/administrator-manual/configuration/certificates",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.nethserver.org/docs/administrator-manual/configuration/proxy",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NethServer/ns8-core/blob/main/docs/core/proxy_certificates.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NethServer/ns8-traefik/blob/main/imageroot/actions/set-acme-server/20writeconfig",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

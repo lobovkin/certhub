@@ -1,0 +1,48 @@
+{
+  "slug": "liveconfig",
+  "name": "LiveConfig",
+  "kind": "server",
+  "summary": "Commercial hosting control panel from Germany for Linux servers. It orders certificates over ACME from Let's Encrypt or from authorities that need external account binding, such as HARICA.",
+  "website": "https://www.liveconfig.com/en/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": null,
+  "license": "Proprietary",
+  "challenges": null,
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "plesk",
+    "froxlor",
+    "directadmin"
+  ],
+  "limits": "The Basic edition does not include Let's Encrypt.",
+  "manual": {
+    "lastActivity": "2026-11-10",
+    "evidence": "https://www.liveconfig.com/en/changelog/",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.liveconfig.com/en/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.liveconfig.com/en/changelog/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.liveconfig.com/en/requirements/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.liveconfig.com/en/imprint/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

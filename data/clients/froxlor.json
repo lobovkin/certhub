@@ -1,0 +1,55 @@
+{
+  "slug": "froxlor",
+  "name": "Froxlor",
+  "kind": "server",
+  "summary": "Open source hosting panel for managing customers, domains and mail on Debian and Ubuntu servers. A scheduled job drives acme.sh, which the panel downloads itself if it is missing, and domains opt in with one setting.",
+  "website": "https://www.froxlor.org/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "froxlor/froxlor"
+  },
+  "docs": "https://docs.froxlor.org/latest/admin-guide/resources/domains/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "PHP",
+  "license": "GPL-2.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "ispconfig",
+    "hestiacp",
+    "virtualmin"
+  ],
+  "limits": "Domains with a wildcard alias are left out of Let's Encrypt requests.",
+  "sources": [
+    {
+      "url": "https://docs.froxlor.org/latest/admin-guide/resources/domains/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.froxlor.org/latest/user-guide/domains/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/froxlor/froxlor/blob/v2/lib/Froxlor/Cron/Http/LetsEncrypt/AcmeSh.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/froxlor/froxlor/blob/v2/composer.json",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.froxlor.org/latest/general/installation/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

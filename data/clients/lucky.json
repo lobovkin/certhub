@@ -1,0 +1,53 @@
+{
+  "slug": "lucky",
+  "name": "Lucky",
+  "kind": "server",
+  "summary": "Network tool for home servers, NAS devices and routers, managed from a web interface. It combines dynamic DNS, a reverse proxy and port forwarding with a module that requests and renews certificates.",
+  "website": "https://github.com/gdy666/lucky",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "gdy666/lucky"
+  },
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cosmos-server",
+    "caddy"
+  ],
+  "limits": "Only the source code up to version 1.4.10 is public.",
+  "sources": [
+    {
+      "url": "https://github.com/gdy666/lucky/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gdy666/lucky/blob/master/README.zh-CN.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gdy666/lucky/releases/tag/v2.24.0",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/gdy666/lucky/releases/tag/v2.17.8",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

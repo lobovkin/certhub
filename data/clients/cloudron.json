@@ -1,0 +1,57 @@
+{
+  "slug": "cloudron",
+  "name": "Cloudron",
+  "kind": "server",
+  "summary": "Subscription platform that installs and updates self-hosted web apps on an Ubuntu server. It requests wildcard certificates by default when it has API access to the DNS provider, and individual ones over HTTP otherwise.",
+  "website": "https://www.cloudron.io/",
+  "repo": {
+    "host": "gitlab",
+    "origin": "https://git.cloudron.io",
+    "path": "platform/box"
+  },
+  "docs": "https://docs.cloudron.io/domains/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "JavaScript",
+  "license": "Proprietary",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "yunohost",
+    "cosmos-server",
+    "caprover"
+  ],
+  "limits": "Wildcard certificates require one of the DNS providers that Cloudron can control through an API.",
+  "activityPath": "src/acme2.js",
+  "sources": [
+    {
+      "url": "https://docs.cloudron.io/domains/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.cloudron.io/installation/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.cloudron.io/platform/box/-/blob/master/src/acme2.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.cloudron.io/platform/box/-/blob/master/src/reverseproxy.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://git.cloudron.io/platform/box/-/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

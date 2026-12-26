@@ -1,0 +1,56 @@
+{
+  "slug": "hestiacp",
+  "name": "Hestia Control Panel",
+  "kind": "server",
+  "summary": "Open source hosting panel for Debian and Ubuntu, derived from VestaCP. Its own shell scripts speak ACME v2 to Let's Encrypt, and wildcard certificates work when the panel also hosts the domain's DNS zone.",
+  "website": "https://hestiacp.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "hestiacp/hestiacp"
+  },
+  "docs": "https://hestiacp.com/docs/server-administration/ssl-certificates",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Shell",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "vestacp",
+    "ispconfig",
+    "virtualmin"
+  ],
+  "activityPath": "bin/v-add-letsencrypt-domain",
+  "sources": [
+    {
+      "url": "https://hestiacp.com/docs/server-administration/ssl-certificates",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hestiacp/hestiacp/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hestiacp/hestiacp/blob/main/bin/v-add-letsencrypt-domain",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hestiacp/hestiacp/blob/main/bin/v-update-letsencrypt-ssl",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/hestiacp/hestiacp/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

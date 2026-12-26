@@ -1,0 +1,48 @@
+{
+  "slug": "cloudpanel",
+  "name": "CloudPanel",
+  "kind": "server",
+  "summary": "Server control panel built around nginx for hosting PHP, Node.js, Python and static sites. Let's Encrypt certificates can be issued and installed in the web interface or with the clpctl command-line tool.",
+  "website": "https://www.cloudpanel.io/",
+  "docs": "https://www.cloudpanel.io/docs/v2/frontend-area/tls/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": null,
+  "license": null,
+  "challenges": null,
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "hestiacp",
+    "cyberpanel",
+    "aapanel"
+  ],
+  "manual": {
+    "lastActivity": "2026-07-01",
+    "evidence": "https://www.cloudpanel.io/docs/v2/changelog/",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.cloudpanel.io/docs/v2/frontend-area/tls/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.cloudpanel.io/docs/v2/cloudpanel-cli/root-user-commands/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.cloudpanel.io/docs/v2/technology-stack/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.cloudpanel.io/docs/v2/changelog/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

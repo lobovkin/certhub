@@ -1,0 +1,54 @@
+{
+  "slug": "cosmos-server",
+  "name": "Cosmos",
+  "kind": "server",
+  "summary": "Home server platform that combines a container manager, an app store and a reverse proxy with sign-in. Each domain can have its own certificate method, and with a DNS provider set it can use one wildcard certificate.",
+  "website": "https://cosmos-cloud.io/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "azukaar/Cosmos-Server"
+  },
+  "docs": "https://cosmos-cloud.io/docs/domains/",
+  "platforms": [
+    "Docker"
+  ],
+  "language": "Go",
+  "license": null,
+  "challenges": [
+    "http-01",
+    "dns-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cloudron",
+    "yunohost",
+    "caddy"
+  ],
+  "limits": "The licence is Apache 2.0 with the Commons Clause and an anti-tampering clause added.",
+  "activityPath": "src/utils/certificates.go",
+  "sources": [
+    {
+      "url": "https://cosmos-cloud.io/docs/domains/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://cosmos-cloud.io/docs/setup/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/azukaar/Cosmos-Server/blob/master/src/utils/certificates.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/azukaar/Cosmos-Server/blob/master/LICENCE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

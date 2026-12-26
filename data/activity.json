@@ -1,4 +1,20 @@
 {
+  "1panel": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-23",
+    "lastRelease": "2026-12-25",
+    "stars": 37703,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "aapanel": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-02",
+    "lastRelease": "2026-01-22",
+    "stars": 3100,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "acertmgr": {
     "archived": false,
     "lastHumanCommit": "2026-03-16",
@@ -270,6 +286,13 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "apiscp": {
+    "lastHumanCommit": "2026-10-02",
+    "lastRelease": null,
+    "stars": 54,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "appservice-acmebot": {
     "archived": false,
     "lastHumanCommit": "2026-12-23",
@@ -323,6 +346,14 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-11-05",
     "stars": 80484,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "caprover": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-30",
+    "lastRelease": "2026-12-12",
+    "stars": 15224,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -438,6 +469,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "coolify": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-24",
+    "lastRelease": "2026-12-19",
+    "stars": 68697,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "corvus": {
     "archived": false,
     "lastHumanCommit": "2026-12-22",
@@ -446,11 +485,27 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "cosmos-server": {
+    "archived": false,
+    "lastHumanCommit": "2026-10-06",
+    "lastRelease": "2026-12-14",
+    "stars": 6216,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "crypt-le": {
     "archived": false,
     "lastHumanCommit": "2024-06-01",
     "lastRelease": "2023-03-12",
     "stars": 383,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "cyberpanel": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-13",
+    "lastRelease": "2019-10-15",
+    "stars": 2044,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -518,6 +573,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "dokploy": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-25",
+    "lastRelease": "2026-12-24",
+    "stars": 39211,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "domain-admin": {
     "archived": false,
     "lastHumanCommit": "2026-11-22",
@@ -555,6 +618,14 @@
     "lastHumanCommit": "2026-11-02",
     "lastRelease": "2026-11-02",
     "stars": 46,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "froxlor": {
+    "archived": false,
+    "lastHumanCommit": "2026-11-29",
+    "lastRelease": "2026-12-16",
+    "stars": 1756,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -606,6 +677,21 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "gitea": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-03",
+    "lastRelease": "2026-12-17",
+    "stars": 59856,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "gitlab": {
+    "lastHumanCommit": "2026-12-09",
+    "lastRelease": "2019-04-15",
+    "stars": 694,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "go-crypto-acme": {
     "archived": false,
     "lastHumanCommit": "2026-11-11",
@@ -651,6 +737,14 @@
     "lastHumanCommit": "2026-11-17",
     "lastRelease": "2026-11-17",
     "stars": 244,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "hestiacp": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-21",
+    "lastRelease": "2026-12-17",
+    "stars": 4634,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -715,6 +809,14 @@
     "lastHumanCommit": "2025-03-17",
     "lastRelease": "2024-11-21",
     "stars": 187,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "kamal-proxy": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-18",
+    "lastRelease": null,
+    "stars": 1126,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -854,6 +956,14 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "lucky": {
+    "archived": false,
+    "lastHumanCommit": "2026-10-29",
+    "lastRelease": "2026-10-29",
+    "stars": 8498,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "mako-server": {
     "archived": false,
     "lastHumanCommit": "2026-12-21",
@@ -899,6 +1009,14 @@
     "lastHumanCommit": "2026-04-23",
     "lastRelease": null,
     "stars": 3,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "nethserver": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-23",
+    "lastRelease": "2026-12-18",
+    "stars": 53,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -1003,6 +1121,14 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": null,
     "stars": 14,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "pangolin": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-18",
+    "lastRelease": "2026-12-19",
+    "stars": 24411,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
@@ -1389,6 +1515,22 @@
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },
+  "vestacp": {
+    "archived": false,
+    "lastHumanCommit": "2026-10-22",
+    "lastRelease": "2026-10-22",
+    "stars": 3086,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "virtualmin": {
+    "archived": false,
+    "lastHumanCommit": "2026-12-25",
+    "lastRelease": "2026-09-29",
+    "stars": 429,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
   "vkproxy": {
     "archived": false,
     "lastHumanCommit": "2026-01-08",
@@ -1434,6 +1576,14 @@
     "lastHumanCommit": "2026-11-29",
     "lastRelease": "2026-11-29",
     "stars": 238,
+    "checkedAt": "2026-12-26",
+    "notFoundStreak": 0
+  },
+  "yunohost": {
+    "archived": false,
+    "lastHumanCommit": "2026-02-12",
+    "lastRelease": "2026-12-17",
+    "stars": 3017,
     "checkedAt": "2026-12-26",
     "notFoundStreak": 0
   },

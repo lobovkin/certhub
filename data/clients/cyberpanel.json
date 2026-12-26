@@ -1,0 +1,51 @@
+{
+  "slug": "cyberpanel",
+  "name": "CyberPanel",
+  "kind": "server",
+  "summary": "Hosting control panel built around the OpenLiteSpeed web server. Its own ACME code tries Let's Encrypt first and ZeroSSL second, and the panel falls back to acme.sh if both attempts fail.",
+  "website": "https://cyberpanel.net/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "usmannasir/cyberpanel"
+  },
+  "docs": "https://cyberpanel.net/KnowledgeBase/home/1-issuing-ssl-for-website/",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": true,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "hestiacp",
+    "aapanel",
+    "cloudpanel"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/usmannasir/cyberpanel/blob/v3.0.5-dev/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/usmannasir/cyberpanel/blob/v3.0.5-dev/plogical/customACME.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/usmannasir/cyberpanel/blob/v3.0.5-dev/plogical/sslUtilities.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://cyberpanel.net/KnowledgeBase/home/1-issuing-ssl-for-website/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

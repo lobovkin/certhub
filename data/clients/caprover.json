@@ -1,0 +1,58 @@
+{
+  "slug": "caprover",
+  "name": "CapRover",
+  "kind": "server",
+  "summary": "Self-hosted platform for deploying apps with Docker Swarm behind nginx. HTTPS is switched on per app, and the platform runs Certbot in a service container of its own to request and renew the certificates.",
+  "website": "https://caprover.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "caprover/caprover"
+  },
+  "docs": "https://caprover.com/docs/domains/advanced-certbot",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "coolify",
+    "dokploy",
+    "kamal-proxy"
+  ],
+  "limits": "DNS validation needs a replacement Certbot image and a custom command in a configuration file.",
+  "activityPath": "src/user/system/CertbotManager.ts",
+  "sources": [
+    {
+      "url": "https://caprover.com/docs/domains/advanced-certbot",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://caprover.com/docs/get-started.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caprover/caprover/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caprover/caprover/blob/master/src/user/system/CertbotManager.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/caprover/caprover/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

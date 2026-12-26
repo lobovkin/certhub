@@ -968,5 +968,130 @@
     "date": "2026-12-26",
     "slug": "zoraxy",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "1panel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "aapanel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "apiscp",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "caprover",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cloudpanel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "coolify",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cosmos-server",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cpanel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "cyberpanel",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "directadmin",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "dokploy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "froxlor",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gitea",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gitlab",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "hestiacp",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ispconfig",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kamal-proxy",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "liveconfig",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lucky",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nethserver",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "pangolin",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "plesk",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "vestacp",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "virtualmin",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "yunohost",
+    "type": "added"
   }
 ]

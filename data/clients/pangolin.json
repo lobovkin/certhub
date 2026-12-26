@@ -1,0 +1,57 @@
+{
+  "slug": "pangolin",
+  "name": "Pangolin",
+  "kind": "server",
+  "summary": "Reverse proxy and remote access system that publishes private apps through WireGuard tunnels, with sign-in in front of them. The self-hosted version installs Traefik, which obtains the certificates for each published address.",
+  "website": "https://pangolin.net/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "fosrl/pangolin"
+  },
+  "docs": "https://docs.pangolin.net/self-host/advanced/wild-card-domains",
+  "platforms": [
+    "Linux",
+    "Docker"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "traefik",
+    "caddy",
+    "cosmos-server"
+  ],
+  "limits": "Wildcard certificates need a DNS validation resolver added to the Traefik configuration.",
+  "sources": [
+    {
+      "url": "https://docs.pangolin.net/self-host/advanced/wild-card-domains",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fosrl/pangolin/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fosrl/pangolin/blob/main/install/config/traefik/traefik_config.yml",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/fosrl/pangolin/blob/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.pangolin.net/self-host/quick-install",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
