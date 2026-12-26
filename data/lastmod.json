@@ -1,10 +1,10 @@
 {
  "/": {
-  "hash": "d6e3d49904476e26",
+  "hash": "da8810b5cf03744a",
   "lastmod": "2026-12-26"
  },
  "/about/": {
-  "hash": "24c8ab73dca5a17d",
+  "hash": "c289eee5873b09fe",
   "lastmod": "2026-12-26"
  },
  "/certificate-authorities/": {
@@ -276,7 +276,7 @@
   "lastmod": "2026-12-26"
  },
  "/clients/coolify/": {
-  "hash": "26d50d6b384831ad",
+  "hash": "9665cf81d052a9f1",
   "lastmod": "2026-12-26"
  },
  "/clients/corvus/": {
@@ -556,7 +556,7 @@
   "lastmod": "2026-12-26"
  },
  "/clients/lego/": {
-  "hash": "4b21b6490e5237b7",
+  "hash": "c6f1beb3e14e3049",
   "lastmod": "2026-12-26"
  },
  "/clients/lemur/": {
@@ -1092,7 +1092,7 @@
   "lastmod": "2026-12-26"
  },
  "/methodology/": {
-  "hash": "5304bbb826e20e47",
+  "hash": "3b03fc17a4ad1296",
   "lastmod": "2026-12-26"
  }
 }
