@@ -41,7 +41,9 @@ function breadcrumbs(crumbs: Crumb[], c: SiteConfig): Html {
 `
 }
 
-export function renderPage(p: Page, c: SiteConfig): string {
+/** `versions` holds a content hash for each script and style file: browsers keep these files for hours. */
+export function renderPage(p: Page, c: SiteConfig, versions: Record<string, string> = {}): string {
+  const asset = (path: string) => versions[path] ? `${path}?v=${versions[path]}` : path
   const url = c.siteUrl + p.path
   return '<!doctype html>\n' + html`<html lang="en">
 <head>
@@ -56,8 +58,8 @@ ${p.index && c.indexable ? null : html`<meta name="robots" content="noindex">`}
 <meta property="og:url" content="${url}">
 <meta name="color-scheme" content="light dark">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css">
-${p.script ? html`<script src="${p.script}" type="module"></script>
+<link rel="stylesheet" href="${asset('/assets/styles.css')}">
+${p.script ? html`<script src="${asset(p.script)}" type="module"></script>
 ` : null}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

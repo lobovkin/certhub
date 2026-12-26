@@ -3,6 +3,7 @@
  * SITE_URL, INDEXABLE, BUILD_DATE and REPO_URL come from the environment.
  * --save-lastmod keeps the page dates in data/lastmod.json; only the daily job uses it.
  */
+import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -44,16 +45,17 @@ export async function buildSite(out: string, c: SiteConfig, d: Dataset, past: Hi
 
   rmSync(out, { recursive: true, force: true })
   mkdirSync(join(out, 'assets'), { recursive: true })
-  for (const page of [...pages, notFoundPage]) {
-    const file = join(out, page.path.endsWith('/') ? page.path + 'index.html' : page.path)
-    mkdirSync(dirname(file), { recursive: true })
-    writeFileSync(file, renderPage(page, c))
-  }
-  const files = { 'clients.json': clientsJson(rows, c), 'feed.xml': feed(past.events, d.entries, c), 'robots.txt': robots(c), _headers: headersFile(c), ...(c.indexable ? { 'sitemap.xml': sitemap(pages, lastmod, c) } : {}) }
-  for (const [name, text] of Object.entries(files)) writeFileSync(join(out, name), text)
   await build({ entryPoints: ['src/site/styles.css'], outfile: join(out, 'assets/styles.css'), bundle: true, minify: true, external: ['/assets/*'], logLevel: 'warning' })
   await build({ entryPoints: ['src/client/filter.ts'], outfile: join(out, 'assets/filter.js'), bundle: true, minify: true, format: 'esm', target: 'es2022', logLevel: 'warning' })
   copyFileSync(fileURLToPath(import.meta.resolve(FONT)), join(out, 'assets/archivo.woff2'))
+  const versions = Object.fromEntries(['/assets/styles.css', '/assets/filter.js'].map(path => [path, createHash('sha256').update(readFileSync(join(out, path))).digest('hex').slice(0, 10)]))
+  for (const page of [...pages, notFoundPage]) {
+    const file = join(out, page.path.endsWith('/') ? page.path + 'index.html' : page.path)
+    mkdirSync(dirname(file), { recursive: true })
+    writeFileSync(file, renderPage(page, c, versions))
+  }
+  const files = { 'clients.json': clientsJson(rows, c), 'feed.xml': feed(past.events, d.entries, c), 'robots.txt': robots(c), _headers: headersFile(c), ...(c.indexable ? { 'sitemap.xml': sitemap(pages, lastmod, c) } : {}) }
+  for (const [name, text] of Object.entries(files)) writeFileSync(join(out, name), text)
   return { pages, lastmod }
 }
 

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -52,6 +53,12 @@ describe('the built site', () => {
   test('many projects without data stop the build: the activity file is damaged', async () => {
     const lost = Array.from({ length: 11 }, (_, i) => entry({ slug: `lost${i}` }))
     await expect(buildSite(join(dir, 'damaged'), config, { ...data, entries: [...entries, ...lost] })).rejects.toThrow(/11 projects have no activity data/)
+  })
+  test('script and style addresses change with their content, so no browser mixes old and new files', () => {
+    const page = read('index.html')
+    for (const file of ['assets/filter.js', 'assets/styles.css']) {
+      expect(page).toContain(`"/${file}?v=${createHash('sha256').update(read(file)).digest('hex').slice(0, 10)}"`)
+    }
   })
   test('has no broken internal links', () => expect(brokenLinks(open)).toEqual([]))
   test('names our own product as ours on its page and in the lists', () => {
