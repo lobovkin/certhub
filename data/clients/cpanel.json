@@ -25,7 +25,7 @@
     "directadmin",
     "apiscp"
   ],
-  "limits": "Wildcard certificates need DNS hosted on the cPanel server itself, not at an outside provider.",
+  "limits": "Wildcard certificates need DNS hosted on the cPanel server or in its DNS cluster, not at an outside provider.",
   "manual": {
     "lastActivity": "2026-12-15",
     "evidence": "https://docs.cpanel.net/release-notes/release-notes/",

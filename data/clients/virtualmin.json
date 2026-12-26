@@ -31,7 +31,7 @@
     "ispconfig",
     "froxlor"
   ],
-  "limits": "Only the paid Pro version supports ACME providers other than Let's Encrypt.",
+  "limits": "Only the paid Pro version supports ACME providers other than Let's Encrypt, and with them external account binding. Wildcard certificates need DNS managed by Virtualmin.",
   "sources": [
     {
       "url": "https://www.virtualmin.com/docs/server-components/how-to-add-an-ssl-certificate/",

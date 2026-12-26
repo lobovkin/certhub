@@ -23,16 +23,16 @@
     "tls-alpn-01"
   ],
   "features": {
-    "wildcard": null,
-    "eab": true,
-    "ari": null
+    "wildcard": false,
+    "eab": false,
+    "ari": true
   },
   "topics": [],
   "alternatives": [
     "gitlab",
     "caddy"
   ],
-  "limits": "It secures only the Gitea instance itself, not other sites on the same machine.",
+  "limits": "It secures only the Gitea instance itself, not other sites on the same machine. External account binding is in the development branch, but not in release 28.5.0.",
   "activityPath": "cmd/web_acme.go",
   "sources": [
     {
@@ -49,6 +49,14 @@
     },
     {
       "url": "https://github.com/go-gitea/gitea/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/go-gitea/gitea/pull/39511",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/go-gitea/gitea/blob/v28.5.0/cmd/web_acme.go",
       "checkedAt": "2026-12-26"
     }
   ]

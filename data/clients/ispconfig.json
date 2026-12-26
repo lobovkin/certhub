@@ -29,6 +29,7 @@
     "evidence": "https://www.ispconfig.org/ispconfig/download/",
     "checkedAt": "2026-12-26"
   },
+  "wraps": "acme.sh or Certbot",
   "sources": [
     {
       "url": "https://www.ispconfig.org/ispconfig/features/",

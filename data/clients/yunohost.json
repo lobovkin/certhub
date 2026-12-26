@@ -19,8 +19,8 @@
     "http-01"
   ],
   "features": {
-    "wildcard": null,
-    "eab": null,
+    "wildcard": false,
+    "eab": false,
     "ari": null
   },
   "topics": [],
@@ -30,6 +30,7 @@
     "nethserver"
   ],
   "activityPath": "src/certificate.py",
+  "wraps": "acme-tiny",
   "sources": [
     {
       "url": "https://doc.yunohost.org/admin/domains/certificate/",

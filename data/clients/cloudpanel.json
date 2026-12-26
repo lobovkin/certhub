@@ -9,7 +9,7 @@
     "Linux"
   ],
   "language": null,
-  "license": null,
+  "license": "Proprietary",
   "challenges": null,
   "features": {
     "wildcard": null,
@@ -42,6 +42,10 @@
     },
     {
       "url": "https://www.cloudpanel.io/docs/v2/changelog/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.cloudpanel.io/license-terms/",
       "checkedAt": "2026-12-26"
     }
   ]

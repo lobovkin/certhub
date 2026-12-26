@@ -21,7 +21,7 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
+    "eab": false,
     "ari": null
   },
   "topics": [],

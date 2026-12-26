@@ -20,7 +20,7 @@
     "tls-alpn-01"
   ],
   "features": {
-    "wildcard": null,
+    "wildcard": false,
     "eab": null,
     "ari": null
   },

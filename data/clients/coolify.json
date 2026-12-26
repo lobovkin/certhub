@@ -31,7 +31,7 @@
     "caprover",
     "traefik"
   ],
-  "limits": "DNS validation and wildcard certificates require editing the Traefik configuration by hand.",
+  "limits": "DNS validation and wildcard certificates require editing the proxy configuration by hand; with Caddy they also need a custom image.",
   "sources": [
     {
       "url": "https://coolify.io/docs/core/networking/proxy/overview",
@@ -51,6 +51,10 @@
     },
     {
       "url": "https://github.com/coollabsio/coolify/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://coolify.io/docs/core/networking/proxy/caddy/dns-challenge",
       "checkedAt": "2026-12-26"
     }
   ]

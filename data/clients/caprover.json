@@ -21,8 +21,8 @@
     "dns-01"
   ],
   "features": {
-    "wildcard": null,
-    "eab": null,
+    "wildcard": true,
+    "eab": true,
     "ari": null
   },
   "topics": [],
@@ -31,8 +31,9 @@
     "dokploy",
     "kamal-proxy"
   ],
-  "limits": "DNS validation needs a replacement Certbot image and a custom command in a configuration file.",
+  "limits": "DNS validation and wildcard certificates need a replacement Certbot image and a custom command; external account binding needs a hand-written Certbot configuration file.",
   "activityPath": "src/user/system/CertbotManager.ts",
+  "wraps": "Certbot",
   "sources": [
     {
       "url": "https://caprover.com/docs/domains/advanced-certbot",

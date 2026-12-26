@@ -3,7 +3,7 @@
   "name": "Lucky",
   "kind": "server",
   "summary": "Network tool for home servers, NAS devices and routers, managed from a web interface. It combines dynamic DNS, a reverse proxy and port forwarding with a module that requests and renews certificates.",
-  "website": "https://github.com/gdy666/lucky",
+  "website": "https://lucky666.cn/",
   "repo": {
     "host": "github",
     "origin": "https://github.com",
@@ -22,7 +22,7 @@
     "dns-01"
   ],
   "features": {
-    "wildcard": null,
+    "wildcard": true,
     "eab": true,
     "ari": null
   },

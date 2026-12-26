@@ -31,7 +31,7 @@
     "caddy",
     "cosmos-server"
   ],
-  "limits": "Wildcard certificates need a DNS validation resolver added to the Traefik configuration.",
+  "limits": "Wildcard certificates need a DNS validation resolver added to the Traefik configuration. Parts of the repository are under the Fossorial Commercial License.",
   "sources": [
     {
       "url": "https://docs.pangolin.net/self-host/advanced/wild-card-domains",

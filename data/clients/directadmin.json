@@ -30,6 +30,7 @@
     "evidence": "https://docs.directadmin.com/changelog/version-1.718.html",
     "checkedAt": "2026-12-26"
   },
+  "wraps": "lego",
   "sources": [
     {
       "url": "https://docs.directadmin.com/webservices/ssl/ssl-and-letsencrypt-for-domains.html",
@@ -49,6 +50,10 @@
     },
     {
       "url": "https://docs.directadmin.com/getting-started/installation/system-requirements.html",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://files.directadmin.com/services/all/letsencrypt/letsencrypt.sh",
       "checkedAt": "2026-12-26"
     }
   ]

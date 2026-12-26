@@ -27,8 +27,8 @@
   ],
   "limits": "Wildcard certificates require one of the DNS providers that Cloudron can control through an API.",
   "manual": {
-    "lastActivity": "2026-10-26",
-    "evidence": "https://blog.cloudron.io/cloudron-10-1/",
+    "lastActivity": "2026-12-16",
+    "evidence": "https://git.cloudron.io/platform/box/-/tags",
     "checkedAt": "2026-12-26"
   },
   "sources": [

@@ -11,6 +11,7 @@
   },
   "docs": "https://cosmos-cloud.io/docs/domains/",
   "platforms": [
+    "Linux",
     "Docker"
   ],
   "language": "Go",
@@ -22,7 +23,7 @@
   ],
   "features": {
     "wildcard": true,
-    "eab": null,
+    "eab": false,
     "ari": null
   },
   "topics": [],
@@ -48,6 +49,10 @@
     },
     {
       "url": "https://github.com/azukaar/Cosmos-Server/blob/master/LICENCE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://cosmos-cloud.io/docs/index/",
       "checkedAt": "2026-12-26"
     }
   ]
