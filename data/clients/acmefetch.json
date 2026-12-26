@@ -1,0 +1,50 @@
+{
+  "slug": "acmefetch",
+  "name": "AcmeFetch",
+  "kind": "client",
+  "summary": "Perl client driven by one JSON file that lists every certificate with its names, output files and web roots. Each run renews what is missing, incomplete or within 30 days of expiry, and a check-only mode reports the same without changes.",
+  "website": "https://github.com/oposs/AcmeFetch",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "oposs/AcmeFetch"
+  },
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Perl",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "crypt-le",
+    "acme-tiny",
+    "dehydrated"
+  ],
+  "limits": "It works only with Let's Encrypt and does not reload the web server after a renewal.",
+  "sources": [
+    {
+      "url": "https://github.com/oposs/AcmeFetch/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/oposs/AcmeFetch/blob/main/bin/acmefetch",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/oposs/AcmeFetch/blob/main/CHANGES.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/oposs/AcmeFetch/blob/main/COPYRIGHT",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

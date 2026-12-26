@@ -1,0 +1,51 @@
+{
+  "slug": "auto-install-free-ssl",
+  "name": "Auto-Install Free SSL",
+  "kind": "plugin",
+  "summary": "WordPress plugin that requests Let's Encrypt certificates from the site's admin dashboard. The free edition leaves domain validation, installation and renewal to the user and sends reminders; a paid edition automates these steps.",
+  "website": "https://wordpress.org/plugins/auto-install-free-ssl/",
+  "platforms": [
+    "WordPress"
+  ],
+  "language": "PHP",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "certsage",
+    "acmephp",
+    "kelunik-acme-client"
+  ],
+  "limits": "Wildcard certificates and automatic renewal are only in the paid edition.",
+  "manual": {
+    "lastActivity": "2026-12-17",
+    "evidence": "https://api.wordpress.org/plugins/info/1.0/auto-install-free-ssl.json",
+    "checkedAt": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://wordpress.org/plugins/auto-install-free-ssl/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://plugins.svn.wordpress.org/auto-install-free-ssl/trunk/FreeSSLAuto/src/Acme/AcmeV2.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://plugins.svn.wordpress.org/auto-install-free-ssl/trunk/auto-install-free-ssl.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://api.wordpress.org/plugins/info/1.0/auto-install-free-ssl.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

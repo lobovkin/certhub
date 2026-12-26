@@ -1,0 +1,67 @@
+{
+  "slug": "ferron",
+  "name": "Ferron",
+  "kind": "server",
+  "summary": "Web server and reverse proxy written in Rust that turns on ACME by default for public host names. It can fall back to further certificate authorities, and can also wait to request a certificate until the first TLS handshake for a name.",
+  "website": "https://ferron.sh/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "ferronweb/ferron"
+  },
+  "docs": "https://ferron.sh/docs/configuration/security/acme",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/ferronserver/ferron"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": true,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "caddy",
+    "traefik",
+    "angie"
+  ],
+  "activityPath": "modules/tls-acme",
+  "sources": [
+    {
+      "url": "https://ferron.sh/docs/configuration/security/acme",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://ferron.sh/docs/installation/manual-installation",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ferronweb/ferron/blob/develop-3.x/modules/tls-acme/src/provision/validity.rs",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ferronweb/ferron/blob/develop-3.x/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://hub.docker.com/r/ferronserver/ferron",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "small-tech-https",
+  "name": "@small-tech/https",
+  "kind": "library",
+  "summary": "Replacement for the Node.js https module that picks the certificate source from the host name. Public domains get Let's Encrypt certificates through Auto Encrypt, while localhost gets certificates from a local authority the module creates.",
+  "website": "https://codeberg.org/small-tech/https",
+  "repo": {
+    "host": "gitea",
+    "origin": "https://codeberg.org",
+    "path": "small-tech/https"
+  },
+  "platforms": [
+    "Node.js"
+  ],
+  "language": "JavaScript",
+  "license": "AGPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "auto-encrypt",
+    "fishball-acme",
+    "node-acme-client"
+  ],
+  "wraps": "Auto Encrypt",
+  "goodFor": "Node.js projects that want the same HTTPS code in development and in production.",
+  "limits": "Only one server can run per Node.js process, and Windows is not supported.",
+  "sources": [
+    {
+      "url": "https://codeberg.org/small-tech/https/src/branch/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/https/src/branch/main/index.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/https/src/branch/main/LICENSE",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/auto-encrypt/src/branch/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

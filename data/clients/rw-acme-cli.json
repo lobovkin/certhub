@@ -1,0 +1,57 @@
+{
+  "slug": "rw-acme-cli",
+  "name": "RW ACME CLI",
+  "kind": "client",
+  "summary": "Interactive PHP command-line front end to the RW ACME client library by the same author. It prints the challenge file or DNS record to publish, waits for confirmation, and saves the resulting key and certificate as PEM files.",
+  "website": "https://github.com/RogierW/rw-acme-cli",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "RogierW/rw-acme-cli"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/rogierw/rw-acme-cli"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": null,
+    "eab": null,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "kelunik-acme-client",
+    "acmephp",
+    "rw-acme-client"
+  ],
+  "limits": "The challenge file or DNS record has to be put in place by hand.",
+  "sources": [
+    {
+      "url": "https://github.com/RogierW/rw-acme-cli/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-cli/blob/main/src/Commands/AbstractOrderCertificateCommand.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-cli/blob/main/src/Commands/RenewCertificateCommand.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RogierW/rw-acme-cli/blob/main/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

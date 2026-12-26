@@ -1,0 +1,56 @@
+{
+  "slug": "simp-le",
+  "name": "simp_le",
+  "kind": "client",
+  "summary": "Python command-line client that handles only http-01 through an existing web root. Whether a certificate was created or was still valid is reported by the exit code, and the files are written to the current directory for other scripts to use.",
+  "website": "https://github.com/zenhack/simp_le",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "zenhack/simp_le"
+  },
+  "packages": [
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/simp_le-client/"
+    }
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Python",
+  "license": "GPL-3.0-or-later",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-tiny",
+    "dehydrated",
+    "certbot"
+  ],
+  "limits": "The maintainer describes the repository as mostly unmaintained.",
+  "sources": [
+    {
+      "url": "https://github.com/zenhack/simp_le/blob/master/README.rst",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/zenhack/simp_le/blob/master/simp_le.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/zenhack/simp_le/blob/master/setup.py",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://pypi.org/project/simp_le-client/",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

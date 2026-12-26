@@ -1,0 +1,56 @@
+{
+  "slug": "kitten",
+  "name": "Kitten",
+  "kind": "server",
+  "summary": "Development kit and server for small personal web apps written in HTML, CSS and JavaScript. When it serves a public domain it gets and renews a Let's Encrypt certificate by itself, and at localhost it uses a locally trusted one.",
+  "website": "https://kitten.small-web.org/",
+  "repo": {
+    "host": "gitea",
+    "origin": "https://codeberg.org",
+    "path": "kitten/app"
+  },
+  "docs": "https://kitten.small-web.org/reference/deployment/",
+  "platforms": [
+    "Linux",
+    "macOS"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": true
+  },
+  "topics": [],
+  "alternatives": [
+    "server-ssl-js",
+    "mako-server",
+    "caddy"
+  ],
+  "limits": "Production servers require systemd.",
+  "sources": [
+    {
+      "url": "https://kitten.small-web.org/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://kitten.small-web.org/reference/deployment/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/kitten/app/src/branch/main/src/Server.ts",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/kitten/app/src/branch/main/package.json",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://codeberg.org/small-tech/auto-encrypt/src/branch/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

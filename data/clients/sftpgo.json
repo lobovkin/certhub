@@ -1,0 +1,66 @@
+{
+  "slug": "sftpgo",
+  "name": "SFTPGo",
+  "kind": "server",
+  "summary": "File transfer server for SFTP, FTPS, WebDAV and HTTPS with local or cloud storage behind it. An ACME client built on the lego library obtains and renews the certificate that its web, FTPS and WebDAV services use.",
+  "website": "https://sftpgo.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "drakkan/sftpgo"
+  },
+  "docs": "https://docs.sftpgo.com/latest/tutorials/lets-encrypt-certificate/",
+  "packages": [
+    {
+      "label": "Docker Hub",
+      "url": "https://hub.docker.com/r/drakkan/sftpgo"
+    }
+  ],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "BSD",
+    "Docker"
+  ],
+  "language": "Go",
+  "license": "AGPL-3.0-only",
+  "challenges": [
+    "http-01",
+    "tls-alpn-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": false,
+    "ari": false
+  },
+  "topics": [],
+  "alternatives": [
+    "lego",
+    "caddy"
+  ],
+  "limits": "The built-in ACME client does not support dns-01.",
+  "activityPath": "internal/acme",
+  "sources": [
+    {
+      "url": "https://docs.sftpgo.com/latest/config-file/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.sftpgo.com/latest/tutorials/lets-encrypt-certificate/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://docs.sftpgo.com/latest/installation/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/drakkan/sftpgo/blob/main/internal/acme/acme.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/drakkan/sftpgo/blob/main/README.md",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

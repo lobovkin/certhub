@@ -1178,5 +1178,65 @@
     "date": "2026-12-26",
     "slug": "teleport",
     "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "acmefetch",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "auto-install-free-ssl",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "ferron",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gethttpsforfree",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "kitten",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "leclient",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "openshift-acme",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rw-acme-cli",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sftpgo",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "sharktrustx",
+    "type": "added"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "simp-le",
+    "type": "inactive"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "small-tech-https",
+    "type": "added"
   }
 ]

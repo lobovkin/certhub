@@ -1,0 +1,57 @@
+{
+  "slug": "leclient",
+  "name": "LEClient",
+  "kind": "library",
+  "summary": "PHP library for requesting and revoking Let's Encrypt certificates. It stores account keys and orders on disk, and checks the http-01 file or the DNS record itself before asking the certificate authority to validate.",
+  "website": "https://github.com/yourivw/LEClient",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "yourivw/LEClient"
+  },
+  "packages": [
+    {
+      "label": "Packagist",
+      "url": "https://packagist.org/packages/yourivw/leclient"
+    }
+  ],
+  "platforms": [
+    "PHP"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "rw-acme-client",
+    "acmecert",
+    "yaac"
+  ],
+  "limits": "The repository is archived, and the calling application must publish the challenge file or DNS record.",
+  "sources": [
+    {
+      "url": "https://github.com/yourivw/LEClient/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yourivw/LEClient/blob/master/src/LEOrder.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yourivw/LEClient/blob/master/src/LEAccount.php",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/yourivw/LEClient/blob/master/composer.json",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

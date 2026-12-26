@@ -1,0 +1,51 @@
+{
+  "slug": "openshift-acme",
+  "name": "openshift-acme",
+  "kind": "client",
+  "summary": "Controller that watches OpenShift Routes carrying the kubernetes.io/tls-acme annotation, then obtains and renews their certificates. It defines no custom resources, so a regular user can run it for a single namespace.",
+  "website": "https://github.com/tnozicka/openshift-acme",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "tnozicka/openshift-acme"
+  },
+  "docs": "https://github.com/tnozicka/openshift-acme/blob/master/deploy/README.md",
+  "platforms": [
+    "OpenShift"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "challenges": [
+    "http-01"
+  ],
+  "features": {
+    "wildcard": false,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "cert-manager",
+    "kcert",
+    "certman-operator"
+  ],
+  "limits": "The repository is archived, and Ingress and DNS validation support stayed on the roadmap.",
+  "sources": [
+    {
+      "url": "https://github.com/tnozicka/openshift-acme/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tnozicka/openshift-acme/blob/master/deploy/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tnozicka/openshift-acme/blob/master/pkg/controller/route/route.go",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/tnozicka/openshift-acme/blob/master/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

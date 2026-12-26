@@ -9,7 +9,9 @@
     "origin": "https://github.com",
     "path": "bruncsak/ght-acme.sh"
   },
-  "platforms": [],
+  "platforms": [
+    "Linux"
+  ],
   "language": "Shell",
   "license": "GPL-2.0-or-later",
   "challenges": [
@@ -39,6 +41,10 @@
     },
     {
       "url": "https://github.com/bruncsak/ght-acme.sh/blob/master/doc/verification.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/bruncsak/ght-acme.sh/issues/7",
       "checkedAt": "2026-12-26"
     }
   ]

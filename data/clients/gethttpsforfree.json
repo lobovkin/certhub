@@ -1,0 +1,51 @@
+{
+  "slug": "gethttpsforfree",
+  "name": "Get HTTPS for free",
+  "kind": "client",
+  "summary": "Web page that requests a certificate from Let's Encrypt directly from the browser. It shows OpenSSL commands to run in your own terminal and asks for the signatures, so the private keys are never entered into the page.",
+  "website": "https://gethttpsforfree.com/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "diafygi/gethttpsforfree"
+  },
+  "platforms": [
+    "Web browser"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": false,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "acme-html-client",
+    "certsage",
+    "certbot"
+  ],
+  "limits": "Renewal means repeating all the steps by hand.",
+  "sources": [
+    {
+      "url": "https://gethttpsforfree.com/",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/diafygi/gethttpsforfree/blob/gh-pages/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/diafygi/gethttpsforfree/blob/gh-pages/js/index.js",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/diafygi/gethttpsforfree/blob/gh-pages/LICENSE",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}

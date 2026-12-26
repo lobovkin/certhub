@@ -1,0 +1,52 @@
+{
+  "slug": "sharktrustx",
+  "name": "SharkTrustX",
+  "kind": "server",
+  "summary": "Self-hosted portal that gives web servers inside private networks public DNS names, trusted certificates and remote access. It manages a BIND name server, which it uses to answer dns-01 for its zones and for enrolled devices.",
+  "website": "https://realtimelogic.com/products/SharkTrustX/",
+  "repo": {
+    "host": "github",
+    "origin": "https://github.com",
+    "path": "RealTimeLogic/SharkTrustX"
+  },
+  "docs": "https://realtimelogic.com/articles/Installing-the-SharkTrustX-Portal",
+  "platforms": [
+    "Linux"
+  ],
+  "language": "Lua",
+  "license": "MIT",
+  "challenges": [
+    "http-01",
+    "dns-01"
+  ],
+  "features": {
+    "wildcard": true,
+    "eab": null,
+    "ari": null
+  },
+  "topics": [],
+  "alternatives": [
+    "mako-server",
+    "cert-warden"
+  ],
+  "goodFor": "Makers of devices built on the Barracuda App Server that need trusted HTTPS on intranets.",
+  "limits": "It runs on the separately licensed Mako Server and serves only products based on the Barracuda App Server.",
+  "sources": [
+    {
+      "url": "https://github.com/RealTimeLogic/SharkTrustX/blob/master/README.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RealTimeLogic/SharkTrustX/blob/master/doc/architecture.md",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/RealTimeLogic/SharkTrustX/blob/master/www/.lua/CertUpdater.lua",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "url": "https://realtimelogic.com/articles/Installing-the-SharkTrustX-Portal",
+      "checkedAt": "2026-12-26"
+    }
+  ]
+}
