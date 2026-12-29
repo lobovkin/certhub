@@ -3,16 +3,16 @@
     "archived": false,
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-25",
-    "stars": 37711,
-    "checkedAt": "2026-12-28",
+    "stars": 37712,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "aapanel": {
     "archived": false,
     "lastHumanCommit": "2026-12-02",
     "lastRelease": "2026-01-22",
-    "stars": 3102,
-    "checkedAt": "2026-12-28",
+    "stars": 3103,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acertmgr": {
@@ -20,7 +20,7 @@
     "lastHumanCommit": "2026-03-16",
     "lastRelease": "2026-03-16",
     "stars": 27,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-cert-tool": {
@@ -28,30 +28,30 @@
     "lastHumanCommit": "2026-10-05",
     "lastRelease": null,
     "stars": 20,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-companion": {
     "archived": false,
-    "lastHumanCommit": "2026-12-22",
-    "lastRelease": "2026-11-27",
-    "stars": 7733,
-    "checkedAt": "2026-12-28",
+    "lastHumanCommit": "2026-12-29",
+    "lastRelease": "2026-12-28",
+    "stars": 7734,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-dns-tiny": {
     "lastHumanCommit": "2026-12-08",
     "lastRelease": "2026-12-08",
     "stars": 1,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-html-client": {
     "archived": false,
     "lastHumanCommit": "2026-07-05",
     "lastRelease": "2026-07-05",
-    "stars": 569,
-    "checkedAt": "2026-12-28",
+    "stars": 570,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-lib": {
@@ -59,7 +59,7 @@
     "lastHumanCommit": "2025-11-27",
     "lastRelease": null,
     "stars": 84,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-lw": {
@@ -67,7 +67,7 @@
     "lastHumanCommit": "2026-12-05",
     "lastRelease": null,
     "stars": 44,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-lw-d": {
@@ -75,7 +75,7 @@
     "lastHumanCommit": "2025-10-05",
     "lastRelease": null,
     "stars": 12,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-micro": {
@@ -83,7 +83,7 @@
     "lastHumanCommit": "2026-04-28",
     "lastRelease": null,
     "stars": 20,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-nginx": {
@@ -91,7 +91,7 @@
     "lastHumanCommit": "2025-05-28",
     "lastRelease": "2025-05-28",
     "stars": 326,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-ps": {
@@ -99,7 +99,7 @@
     "lastHumanCommit": "2026-06-07",
     "lastRelease": "2024-01-19",
     "stars": 122,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-redirect": {
@@ -107,15 +107,15 @@
     "lastHumanCommit": "2026-12-20",
     "lastRelease": "2026-11-08",
     "stars": 99,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-sh": {
     "archived": false,
     "lastHumanCommit": "2026-12-19",
     "lastRelease": "2026-12-10",
-    "stars": 48102,
-    "checkedAt": "2026-12-28",
+    "stars": 48110,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-tiny": {
@@ -123,7 +123,7 @@
     "lastHumanCommit": "2026-04-27",
     "lastRelease": null,
     "stars": 4766,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme-yg": {
@@ -131,7 +131,7 @@
     "lastHumanCommit": "2026-12-08",
     "lastRelease": null,
     "stars": 157,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acme4j": {
@@ -139,15 +139,15 @@
     "lastHumanCommit": "2026-08-03",
     "lastRelease": "2026-04-06",
     "stars": 593,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmebot-azure": {
     "archived": false,
     "lastHumanCommit": "2026-12-27",
     "lastRelease": "2026-11-11",
-    "stars": 1179,
-    "checkedAt": "2026-12-28",
+    "stars": 1180,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmebot-python": {
@@ -155,7 +155,7 @@
     "lastHumanCommit": "2026-11-30",
     "lastRelease": "2021-08-24",
     "stars": 117,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmecert": {
@@ -163,7 +163,7 @@
     "lastHumanCommit": "2026-12-09",
     "lastRelease": "2026-12-09",
     "stars": 138,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmed": {
@@ -171,7 +171,7 @@
     "lastHumanCommit": "2025-08-23",
     "lastRelease": "2025-03-17",
     "stars": 203,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmefetch": {
@@ -179,7 +179,7 @@
     "lastHumanCommit": "2026-11-17",
     "lastRelease": "2026-11-17",
     "stars": 12,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmephp": {
@@ -187,7 +187,7 @@
     "lastHumanCommit": "2024-11-21",
     "lastRelease": "2022-06-07",
     "stars": 648,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmesharpcore": {
@@ -195,7 +195,7 @@
     "lastHumanCommit": "2022-05-23",
     "lastRelease": null,
     "stars": 348,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmesmith": {
@@ -203,7 +203,7 @@
     "lastHumanCommit": "2026-05-06",
     "lastRelease": "2026-03-14",
     "stars": 121,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmeswift": {
@@ -211,15 +211,15 @@
     "lastHumanCommit": "2026-09-06",
     "lastRelease": "2026-04-11",
     "stars": 45,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmetk": {
     "archived": false,
-    "lastHumanCommit": "2026-10-27",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": null,
     "stars": 24,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmetool": {
@@ -227,7 +227,7 @@
     "lastHumanCommit": "2023-01-08",
     "lastRelease": "2018-02-12",
     "stars": 2093,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmex": {
@@ -235,7 +235,7 @@
     "lastHumanCommit": "2026-01-14",
     "lastRelease": "2026-01-14",
     "stars": 27,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "acmez": {
@@ -243,7 +243,7 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": "2026-12-22",
     "stars": 357,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "agnos": {
@@ -251,7 +251,7 @@
     "lastHumanCommit": "2026-12-10",
     "lastRelease": "2026-12-04",
     "stars": 361,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "allinssl": {
@@ -259,15 +259,15 @@
     "lastHumanCommit": "2026-12-25",
     "lastRelease": "2026-12-21",
     "stars": 3649,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "angie": {
     "archived": false,
     "lastHumanCommit": "2026-09-04",
     "lastRelease": "2026-12-16",
-    "stars": 2654,
-    "checkedAt": "2026-12-28",
+    "stars": 2653,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ansible-acme-certificate": {
@@ -275,7 +275,7 @@
     "lastHumanCommit": "2026-12-15",
     "lastRelease": "2026-12-16",
     "stars": 127,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ansible-acme-sh": {
@@ -283,7 +283,7 @@
     "lastHumanCommit": "2026-03-11",
     "lastRelease": null,
     "stars": 84,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "apache-httpd": {
@@ -291,14 +291,14 @@
     "lastHumanCommit": "2026-12-26",
     "lastRelease": null,
     "stars": 4056,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "apiscp": {
     "lastHumanCommit": "2026-10-02",
     "lastRelease": null,
     "stars": 54,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "appservice-acmebot": {
@@ -306,7 +306,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2025-11-27",
     "stars": 416,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "auto-encrypt": {
@@ -314,7 +314,7 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": null,
     "stars": 7,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "automatoes": {
@@ -322,7 +322,7 @@
     "lastHumanCommit": "2026-09-10",
     "lastRelease": "2026-09-10",
     "stars": 21,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "az-acme": {
@@ -330,7 +330,7 @@
     "lastHumanCommit": "2025-01-09",
     "lastRelease": "2025-01-09",
     "stars": 59,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "boringproxy": {
@@ -338,23 +338,23 @@
     "lastHumanCommit": "2023-05-17",
     "lastRelease": "2023-01-04",
     "stars": 1387,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "bunkerweb": {
     "archived": false,
     "lastHumanCommit": "2026-12-02",
     "lastRelease": "2026-12-10",
-    "stars": 11540,
-    "checkedAt": "2026-12-28",
+    "stars": 11556,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "caddy": {
     "archived": false,
-    "lastHumanCommit": "2026-12-24",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-11-05",
-    "stars": 80556,
-    "checkedAt": "2026-12-28",
+    "stars": 80596,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "caprover": {
@@ -362,7 +362,7 @@
     "lastHumanCommit": "2026-11-30",
     "lastRelease": "2026-12-12",
     "stars": 15225,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "centmin-mod": {
@@ -370,39 +370,39 @@
     "lastHumanCommit": "2026-05-31",
     "lastRelease": null,
     "stars": 665,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "cert-manager": {
     "archived": false,
     "lastHumanCommit": "2026-12-22",
     "lastRelease": "2026-12-17",
-    "stars": 14230,
-    "checkedAt": "2026-12-28",
+    "stars": 14231,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "cert-warden": {
     "archived": false,
     "lastHumanCommit": "2026-12-14",
     "lastRelease": "2026-12-14",
-    "stars": 643,
-    "checkedAt": "2026-12-28",
+    "stars": 644,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certbot": {
     "archived": false,
     "lastHumanCommit": "2026-12-22",
     "lastRelease": "2026-12-17",
-    "stars": 33396,
-    "checkedAt": "2026-12-28",
+    "stars": 33397,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certd": {
     "archived": false,
     "lastHumanCommit": "2026-12-27",
     "lastRelease": "2026-12-17",
-    "stars": 5189,
-    "checkedAt": "2026-12-28",
+    "stars": 5192,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certes": {
@@ -410,7 +410,7 @@
     "lastHumanCommit": "2026-10-04",
     "lastRelease": "2026-09-29",
     "stars": 578,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certificaat": {
@@ -418,23 +418,23 @@
     "lastHumanCommit": "2023-09-28",
     "lastRelease": "2018-03-20",
     "stars": 113,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certify-the-web": {
     "archived": false,
     "lastHumanCommit": "2026-12-23",
     "lastRelease": null,
-    "stars": 1718,
-    "checkedAt": "2026-12-28",
+    "stars": 1719,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certimate": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-28",
-    "stars": 9553,
-    "checkedAt": "2026-12-28",
+    "stars": 9559,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certmagic": {
@@ -442,7 +442,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-09-30",
     "stars": 5636,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certman-operator": {
@@ -450,15 +450,15 @@
     "lastHumanCommit": "2026-11-02",
     "lastRelease": "2019-10-24",
     "stars": 58,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certmate": {
     "archived": false,
-    "lastHumanCommit": "2026-12-24",
+    "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-24",
-    "stars": 1524,
-    "checkedAt": "2026-12-28",
+    "stars": 1523,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "certsage": {
@@ -466,7 +466,7 @@
     "lastHumanCommit": "2026-12-05",
     "lastRelease": "2026-12-05",
     "stars": 61,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ceryx": {
@@ -474,7 +474,7 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-12-24",
     "stars": 816,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "chef-acme": {
@@ -482,39 +482,39 @@
     "lastHumanCommit": "2026-01-05",
     "lastRelease": null,
     "stars": 110,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "chisel": {
     "archived": false,
     "lastHumanCommit": "2026-12-19",
     "lastRelease": "2026-12-19",
-    "stars": 16942,
-    "checkedAt": "2026-12-28",
+    "stars": 16945,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "coolify": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-19",
-    "stars": 68789,
-    "checkedAt": "2026-12-28",
+    "stars": 68821,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "corvus": {
     "archived": false,
     "lastHumanCommit": "2026-12-27",
     "lastRelease": "2026-12-28",
-    "stars": 527,
-    "checkedAt": "2026-12-28",
+    "stars": 548,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "cosmos-server": {
     "archived": false,
     "lastHumanCommit": "2026-10-06",
     "lastRelease": "2026-12-14",
-    "stars": 6219,
-    "checkedAt": "2026-12-28",
+    "stars": 6218,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "crypt-le": {
@@ -522,15 +522,15 @@
     "lastHumanCommit": "2024-06-01",
     "lastRelease": "2023-03-12",
     "stars": 384,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "cyberpanel": {
     "archived": false,
     "lastHumanCommit": "2026-11-13",
     "lastRelease": "2019-10-15",
-    "stars": 2043,
-    "checkedAt": "2026-12-28",
+    "stars": 2044,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "cycloneacme": {
@@ -538,15 +538,15 @@
     "lastHumanCommit": "2026-11-26",
     "lastRelease": null,
     "stars": 0,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dehydrated": {
     "archived": false,
     "lastHumanCommit": "2026-04-30",
     "lastRelease": "2025-05-17",
-    "stars": 6266,
-    "checkedAt": "2026-12-28",
+    "stars": 6267,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "delphiacme": {
@@ -554,7 +554,7 @@
     "lastHumanCommit": "2025-12-21",
     "lastRelease": null,
     "stars": 74,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dnet": {
@@ -562,7 +562,7 @@
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-11-13",
     "stars": 193,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dnsrobocert": {
@@ -570,7 +570,7 @@
     "lastHumanCommit": "2026-11-16",
     "lastRelease": "2026-11-01",
     "stars": 566,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "docker-nginx-acme": {
@@ -578,15 +578,15 @@
     "lastHumanCommit": "2025-11-13",
     "lastRelease": "2022-06-29",
     "stars": 24,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "docker-nginx-certbot": {
     "archived": false,
     "lastHumanCommit": "2026-12-13",
     "lastRelease": "2026-04-02",
-    "stars": 1211,
-    "checkedAt": "2026-12-28",
+    "stars": 1210,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dokku-letsencrypt": {
@@ -594,15 +594,15 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-08-28",
     "stars": 1118,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dokploy": {
     "archived": false,
-    "lastHumanCommit": "2026-12-28",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-28",
-    "stars": 39249,
-    "checkedAt": "2026-12-28",
+    "stars": 39277,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "domain-admin": {
@@ -610,15 +610,15 @@
     "lastHumanCommit": "2026-11-22",
     "lastRelease": null,
     "stars": 106,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "dumbproxy": {
     "archived": false,
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-23",
-    "stars": 962,
-    "checkedAt": "2026-12-28",
+    "stars": 963,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "easyengine": {
@@ -626,7 +626,7 @@
     "lastHumanCommit": "2026-12-25",
     "lastRelease": "2026-12-25",
     "stars": 2180,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "eggsampler-acme": {
@@ -634,23 +634,23 @@
     "lastHumanCommit": "2026-12-14",
     "lastRelease": "2026-12-15",
     "stars": 99,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ejabberd": {
     "archived": false,
     "lastHumanCommit": "2026-07-30",
     "lastRelease": "2026-12-22",
-    "stars": 6769,
-    "checkedAt": "2026-12-28",
+    "stars": 6770,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ferron": {
     "archived": false,
     "lastHumanCommit": "2026-11-23",
     "lastRelease": "2026-11-08",
-    "stars": 2274,
-    "checkedAt": "2026-12-28",
+    "stars": 2279,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "fishball-acme": {
@@ -658,7 +658,7 @@
     "lastHumanCommit": "2026-07-14",
     "lastRelease": null,
     "stars": 39,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "fritz-tls": {
@@ -666,15 +666,15 @@
     "lastHumanCommit": "2026-11-02",
     "lastRelease": "2026-11-02",
     "stars": 46,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "froxlor": {
     "archived": false,
     "lastHumanCommit": "2026-11-29",
     "lastRelease": "2026-12-16",
-    "stars": 1756,
-    "checkedAt": "2026-12-28",
+    "stars": 1757,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "gately": {
@@ -682,7 +682,7 @@
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-26",
     "stars": 1001,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "geerlingguy-certbot": {
@@ -690,7 +690,7 @@
     "lastHumanCommit": "2026-11-20",
     "lastRelease": null,
     "stars": 886,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "getcert2": {
@@ -698,7 +698,7 @@
     "lastHumanCommit": "2026-10-24",
     "lastRelease": null,
     "stars": 92,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "gethttpsforfree": {
@@ -706,7 +706,7 @@
     "lastHumanCommit": "2025-06-17",
     "lastRelease": null,
     "stars": 2208,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "getssl": {
@@ -714,7 +714,7 @@
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-18",
     "stars": 2238,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ght-acme-sh": {
@@ -722,7 +722,7 @@
     "lastHumanCommit": "2025-12-01",
     "lastRelease": null,
     "stars": 46,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "gin-autotls": {
@@ -730,22 +730,22 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-11-08",
     "stars": 408,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "gitea": {
     "archived": false,
     "lastHumanCommit": "2026-12-03",
-    "lastRelease": "2026-12-17",
-    "stars": 59897,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 59910,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "gitlab": {
     "lastHumanCommit": "2026-12-09",
     "lastRelease": "2019-04-15",
     "stars": 695,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "go-crypto-acme": {
@@ -753,15 +753,15 @@
     "lastHumanCommit": "2026-11-11",
     "lastRelease": null,
     "stars": 3366,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "godoxy": {
     "archived": false,
     "lastHumanCommit": "2026-12-27",
     "lastRelease": "2026-12-27",
-    "stars": 4229,
-    "checkedAt": "2026-12-28",
+    "stars": 4231,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "goma-gateway": {
@@ -769,7 +769,7 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-12-26",
     "stars": 188,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "haproxy": {
@@ -777,7 +777,7 @@
     "lastHumanCommit": "2026-11-24",
     "lastRelease": null,
     "stars": 7088,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "haproxy-lua-acme": {
@@ -785,7 +785,7 @@
     "lastHumanCommit": "2024-06-18",
     "lastRelease": null,
     "stars": 104,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "haproxy-manager": {
@@ -793,31 +793,31 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-17",
     "stars": 115,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "haproxy-openmanager": {
     "archived": false,
     "lastHumanCommit": "2026-11-17",
     "lastRelease": "2026-11-17",
-    "stars": 244,
-    "checkedAt": "2026-12-28",
+    "stars": 245,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "headscale": {
     "archived": false,
-    "lastHumanCommit": "2026-12-22",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-22",
-    "stars": 47472,
-    "checkedAt": "2026-12-28",
+    "stars": 47512,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "hestiacp": {
     "archived": false,
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-12-17",
-    "stars": 4634,
-    "checkedAt": "2026-12-28",
+    "stars": 4635,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "home-assistant-lets-encrypt": {
@@ -825,39 +825,39 @@
     "lastHumanCommit": "2026-11-03",
     "lastRelease": null,
     "stars": 2304,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "homelab-horizon": {
     "archived": false,
-    "lastHumanCommit": "2026-12-17",
+    "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-11-15",
     "stars": 41,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "hysteria": {
     "archived": false,
-    "lastHumanCommit": "2026-12-24",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-16",
-    "stars": 23466,
-    "checkedAt": "2026-12-28",
+    "stars": 23472,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "infisical": {
     "archived": false,
     "lastHumanCommit": "2026-12-18",
-    "lastRelease": "2026-12-22",
-    "stars": 34537,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 34562,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "instant-acme": {
     "archived": false,
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-12-03",
-    "stars": 243,
-    "checkedAt": "2026-12-28",
+    "stars": 244,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "intercert": {
@@ -865,7 +865,7 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-12-18",
     "stars": 72,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "j8a": {
@@ -873,7 +873,7 @@
     "lastHumanCommit": "2025-04-29",
     "lastRelease": "2025-04-22",
     "stars": 93,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "janusec": {
@@ -881,7 +881,7 @@
     "lastHumanCommit": "2026-07-18",
     "lastRelease": "2026-07-18",
     "stars": 1200,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "jauth": {
@@ -889,7 +889,7 @@
     "lastHumanCommit": "2025-03-17",
     "lastRelease": "2024-11-21",
     "stars": 187,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kamal-proxy": {
@@ -897,7 +897,7 @@
     "lastHumanCommit": "2026-12-18",
     "lastRelease": null,
     "stars": 1126,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kcert": {
@@ -905,7 +905,7 @@
     "lastHumanCommit": "2026-07-09",
     "lastRelease": "2022-11-14",
     "stars": 182,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kelunik-acme": {
@@ -913,7 +913,7 @@
     "lastHumanCommit": "2026-05-09",
     "lastRelease": "2026-05-09",
     "stars": 118,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kelunik-acme-client": {
@@ -921,15 +921,15 @@
     "lastHumanCommit": "2025-08-09",
     "lastRelease": "2025-08-01",
     "stars": 396,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kitten": {
     "archived": false,
-    "lastHumanCommit": "2026-12-27",
+    "lastHumanCommit": "2026-12-28",
     "lastRelease": null,
     "stars": 254,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kojot-acme": {
@@ -937,15 +937,15 @@
     "lastHumanCommit": "2026-11-18",
     "lastRelease": "2026-11-18",
     "stars": 43,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "kong": {
     "archived": false,
     "lastHumanCommit": "2026-12-25",
     "lastRelease": "2026-11-19",
-    "stars": 44567,
-    "checkedAt": "2026-12-28",
+    "stars": 44576,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "laravel-lets-encrypt": {
@@ -953,7 +953,7 @@
     "lastHumanCommit": "2026-03-18",
     "lastRelease": "2026-11-24",
     "stars": 231,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "le-acme2-php": {
@@ -961,7 +961,7 @@
     "lastHumanCommit": "2026-12-15",
     "lastRelease": null,
     "stars": 32,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "leclient": {
@@ -969,15 +969,15 @@
     "lastHumanCommit": "2021-06-20",
     "lastRelease": "2021-06-20",
     "stars": 203,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lego": {
     "archived": false,
-    "lastHumanCommit": "2026-12-26",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-14",
-    "stars": 10138,
-    "checkedAt": "2026-12-28",
+    "stars": 10141,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lemur": {
@@ -985,7 +985,7 @@
     "lastHumanCommit": "2026-07-06",
     "lastRelease": "2026-07-06",
     "stars": 1768,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "leproxy": {
@@ -993,7 +993,7 @@
     "lastHumanCommit": "2026-07-15",
     "lastRelease": "2019-10-14",
     "stars": 101,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lets-proxy2": {
@@ -1001,7 +1001,7 @@
     "lastHumanCommit": "2024-04-01",
     "lastRelease": "2024-03-07",
     "stars": 102,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "letsencrypt-esxi": {
@@ -1009,7 +1009,7 @@
     "lastHumanCommit": "2026-09-20",
     "lastRelease": "2022-12-04",
     "stars": 149,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "letsencrypt-helper": {
@@ -1017,7 +1017,7 @@
     "lastHumanCommit": "2025-03-24",
     "lastRelease": "2025-03-30",
     "stars": 50,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "letsencrypt-rails-heroku": {
@@ -1025,15 +1025,15 @@
     "lastHumanCommit": "2020-10-08",
     "lastRelease": null,
     "stars": 220,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "letsproxy": {
     "archived": false,
     "lastHumanCommit": "2026-12-17",
     "lastRelease": null,
-    "stars": 165,
-    "checkedAt": "2026-12-28",
+    "stars": 166,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lettuceencrypt": {
@@ -1041,7 +1041,7 @@
     "lastHumanCommit": "2024-06-23",
     "lastRelease": "2024-05-20",
     "stars": 1680,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lua-resty-acme": {
@@ -1049,7 +1049,7 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": null,
     "stars": 203,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lua-resty-auto-ssl": {
@@ -1057,7 +1057,7 @@
     "lastHumanCommit": "2026-01-21",
     "lastRelease": "2019-10-01",
     "stars": 1983,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "lucky": {
@@ -1065,39 +1065,39 @@
     "lastHumanCommit": "2026-10-29",
     "lastRelease": "2026-10-29",
     "stars": 8502,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "maddy": {
     "archived": false,
-    "lastHumanCommit": "2026-12-26",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-11-19",
     "stars": 6152,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "mailcow": {
     "archived": false,
-    "lastHumanCommit": "2026-12-16",
-    "lastRelease": "2026-12-17",
-    "stars": 13993,
-    "checkedAt": "2026-12-28",
+    "lastHumanCommit": "2026-12-23",
+    "lastRelease": "2026-12-28",
+    "stars": 14001,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "mailinabox": {
     "archived": false,
     "lastHumanCommit": "2026-12-25",
     "lastRelease": "2026-09-26",
-    "stars": 15495,
-    "checkedAt": "2026-12-28",
+    "stars": 15496,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "mailu": {
     "archived": false,
     "lastHumanCommit": "2026-12-05",
-    "lastRelease": "2026-12-20",
-    "stars": 7707,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 7710,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "mako-server": {
@@ -1105,7 +1105,7 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": null,
     "stars": 8,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "math-nao-certs": {
@@ -1113,7 +1113,7 @@
     "lastHumanCommit": "2025-09-22",
     "lastRelease": null,
     "stars": 139,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "micronaut-acme": {
@@ -1121,15 +1121,15 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-07-15",
     "stars": 18,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "miniflux": {
     "archived": false,
-    "lastHumanCommit": "2026-12-27",
+    "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-24",
-    "stars": 10094,
-    "checkedAt": "2026-12-28",
+    "stars": 10095,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "mox": {
@@ -1137,15 +1137,15 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-12-23",
     "stars": 6023,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "n42-gateway": {
     "archived": false,
     "lastHumanCommit": "2026-09-12",
     "lastRelease": "2026-12-27",
-    "stars": 1184,
-    "checkedAt": "2026-12-28",
+    "stars": 1183,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "narrowlink": {
@@ -1153,7 +1153,7 @@
     "lastHumanCommit": "2026-11-08",
     "lastRelease": "2026-11-05",
     "stars": 664,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "net-acme2": {
@@ -1161,7 +1161,7 @@
     "lastHumanCommit": "2026-04-23",
     "lastRelease": null,
     "stars": 3,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nethserver": {
@@ -1169,7 +1169,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-18",
     "stars": 53,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nginx-acme": {
@@ -1177,7 +1177,7 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-11-09",
     "stars": 463,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nginx-le": {
@@ -1185,7 +1185,7 @@
     "lastHumanCommit": "2026-11-18",
     "lastRelease": "2026-11-18",
     "stars": 686,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nginx-proxy-automation": {
@@ -1193,23 +1193,23 @@
     "lastHumanCommit": "2025-04-30",
     "lastRelease": "2025-04-19",
     "stars": 2871,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nginx-proxy-manager": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-11-19",
-    "stars": 35119,
-    "checkedAt": "2026-12-28",
+    "stars": 35129,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "nginx-ui": {
     "archived": false,
-    "lastHumanCommit": "2026-12-28",
-    "lastRelease": "2026-12-24",
-    "stars": 11998,
-    "checkedAt": "2026-12-28",
+    "lastHumanCommit": "2026-12-29",
+    "lastRelease": "2026-12-29",
+    "stars": 12005,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "njs-acme": {
@@ -1217,7 +1217,7 @@
     "lastHumanCommit": "2026-04-07",
     "lastRelease": "2024-03-26",
     "stars": 95,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "node-acme-client": {
@@ -1225,23 +1225,23 @@
     "lastHumanCommit": "2024-07-16",
     "lastRelease": null,
     "stars": 295,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "npmplus": {
     "archived": false,
-    "lastHumanCommit": "2026-12-27",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-19",
-    "stars": 2550,
-    "checkedAt": "2026-12-28",
+    "stars": 2553,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "openbao": {
     "archived": false,
     "lastHumanCommit": "2026-09-01",
     "lastRelease": "2026-12-17",
-    "stars": 9875,
-    "checkedAt": "2026-12-28",
+    "stars": 9898,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "openbsd-acme-client": {
@@ -1249,7 +1249,7 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": null,
     "stars": 3985,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "openresty-manager": {
@@ -1257,7 +1257,7 @@
     "lastHumanCommit": "2026-12-01",
     "lastRelease": "2026-12-01",
     "stars": 1481,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "openshift-acme": {
@@ -1265,15 +1265,15 @@
     "lastHumanCommit": "2021-04-12",
     "lastRelease": null,
     "stars": 314,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "openwrt-acme": {
     "archived": false,
     "lastHumanCommit": "2026-12-10",
     "lastRelease": null,
-    "stars": 4699,
-    "checkedAt": "2026-12-28",
+    "stars": 4700,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "opnsense-acme-client": {
@@ -1281,7 +1281,7 @@
     "lastHumanCommit": "2026-12-20",
     "lastRelease": null,
     "stars": 1235,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "orbien": {
@@ -1289,7 +1289,7 @@
     "lastHumanCommit": "2026-12-01",
     "lastRelease": "2026-10-28",
     "stars": 253,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "p1-acme": {
@@ -1297,15 +1297,15 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": null,
     "stars": 14,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pangolin": {
     "archived": false,
-    "lastHumanCommit": "2026-12-18",
-    "lastRelease": "2026-12-19",
-    "stars": 24430,
-    "checkedAt": "2026-12-28",
+    "lastHumanCommit": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 24443,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "peter-sslers": {
@@ -1313,7 +1313,7 @@
     "lastHumanCommit": "2025-10-17",
     "lastRelease": "2016-06-13",
     "stars": 66,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pfsense-acme": {
@@ -1321,15 +1321,15 @@
     "lastHumanCommit": "2026-02-05",
     "lastRelease": null,
     "stars": 541,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pingap": {
     "archived": false,
     "lastHumanCommit": "2026-12-20",
-    "lastRelease": "2026-12-27",
-    "stars": 1509,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-04",
+    "stars": 1512,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pingclair": {
@@ -1337,15 +1337,15 @@
     "lastHumanCommit": "2026-12-26",
     "lastRelease": "2026-12-25",
     "stars": 124,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pingwaf": {
     "archived": false,
     "lastHumanCommit": "2026-12-04",
-    "lastRelease": "2026-12-24",
-    "stars": 97,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 110,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pjac": {
@@ -1353,15 +1353,15 @@
     "lastHumanCommit": "2024-01-09",
     "lastRelease": "2019-08-02",
     "stars": 124,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pomerium": {
     "archived": false,
     "lastHumanCommit": "2026-09-21",
     "lastRelease": "2026-12-15",
-    "stars": 5153,
-    "checkedAt": "2026-12-28",
+    "stars": 5155,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "posh-acme": {
@@ -1369,7 +1369,7 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": "2026-12-19",
     "stars": 943,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "pulumi-acme": {
@@ -1377,7 +1377,7 @@
     "lastHumanCommit": "2026-12-19",
     "lastRelease": "2026-12-19",
     "stars": 8,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "puppet-letsencrypt": {
@@ -1385,7 +1385,7 @@
     "lastHumanCommit": "2026-12-03",
     "lastRelease": "2026-11-11",
     "stars": 91,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rails-letsencrypt": {
@@ -1393,15 +1393,15 @@
     "lastHumanCommit": "2025-06-05",
     "lastRelease": "2025-05-16",
     "stars": 131,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rancher": {
     "archived": false,
-    "lastHumanCommit": "2026-12-22",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-17",
-    "stars": 26505,
-    "checkedAt": "2026-12-28",
+    "stars": 26507,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "renewc": {
@@ -1409,7 +1409,7 @@
     "lastHumanCommit": "2026-10-25",
     "lastRelease": "2024-12-23",
     "stars": 24,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "reproxy": {
@@ -1417,7 +1417,7 @@
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-27",
     "stars": 1320,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "roxy-wi": {
@@ -1425,7 +1425,7 @@
     "lastHumanCommit": "2026-11-14",
     "lastRelease": "2026-12-15",
     "stars": 1838,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rpxy": {
@@ -1433,7 +1433,7 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-11-20",
     "stars": 798,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rustls-acme": {
@@ -1441,7 +1441,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": null,
     "stars": 193,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rw-acme-cli": {
@@ -1449,7 +1449,7 @@
     "lastHumanCommit": "2025-06-11",
     "lastRelease": "2025-06-11",
     "stars": 1,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "rw-acme-client": {
@@ -1457,7 +1457,7 @@
     "lastHumanCommit": "2026-06-02",
     "lastRelease": "2026-06-02",
     "stars": 58,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "s3www": {
@@ -1465,15 +1465,15 @@
     "lastHumanCommit": "2026-11-28",
     "lastRelease": "2025-07-06",
     "stars": 177,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "safeline": {
     "archived": false,
     "lastHumanCommit": "2026-10-22",
     "lastRelease": "2026-12-28",
-    "stars": 23745,
-    "checkedAt": "2026-12-28",
+    "stars": 23755,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "server-ssl-js": {
@@ -1481,7 +1481,7 @@
     "lastHumanCommit": "2024-12-28",
     "lastRelease": "2024-12-28",
     "stars": 4,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sewer": {
@@ -1489,15 +1489,15 @@
     "lastHumanCommit": "2024-11-24",
     "lastRelease": null,
     "stars": 144,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sftpgo": {
     "archived": false,
     "lastHumanCommit": "2026-12-13",
     "lastRelease": "2026-12-08",
-    "stars": 12996,
-    "checkedAt": "2026-12-28",
+    "stars": 13005,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sharktrustx": {
@@ -1505,7 +1505,7 @@
     "lastHumanCommit": "2026-12-21",
     "lastRelease": null,
     "stars": 8,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "simp-le": {
@@ -1513,15 +1513,15 @@
     "lastHumanCommit": "2023-04-17",
     "lastRelease": null,
     "stars": 225,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "simple-acme": {
     "archived": false,
     "lastHumanCommit": "2026-12-27",
     "lastRelease": "2026-12-25",
-    "stars": 728,
-    "checkedAt": "2026-12-28",
+    "stars": 731,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "simple-acme-dns": {
@@ -1529,15 +1529,15 @@
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-28",
     "stars": 36,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sing-box": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
-    "lastRelease": "2026-12-24",
-    "stars": 41392,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-28",
+    "stars": 41418,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sish": {
@@ -1545,7 +1545,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-23",
     "stars": 4834,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "site-encrypt": {
@@ -1553,7 +1553,7 @@
     "lastHumanCommit": "2026-12-15",
     "lastRelease": null,
     "stars": 495,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "slickstack": {
@@ -1561,7 +1561,7 @@
     "lastHumanCommit": "2026-12-05",
     "lastRelease": null,
     "stars": 702,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "small-tech-https": {
@@ -1569,7 +1569,7 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": null,
     "stars": 2,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "ssl-proxy": {
@@ -1577,7 +1577,7 @@
     "lastHumanCommit": "2025-03-20",
     "lastRelease": "2024-09-25",
     "stars": 774,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "sslmgr": {
@@ -1585,54 +1585,54 @@
     "lastHumanCommit": "2025-06-02",
     "lastRelease": "2024-08-05",
     "stars": 33,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "stalwart": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-28",
-    "stars": 17318,
-    "checkedAt": "2026-12-28",
+    "stars": 17346,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "stdx-acme": {
     "archived": false,
     "lastHumanCommit": "2026-11-24",
     "lastRelease": null,
-    "stars": 387,
-    "checkedAt": "2026-12-28",
+    "stars": 388,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "step-cli": {
     "archived": false,
-    "lastHumanCommit": "2026-12-23",
+    "lastHumanCommit": "2026-12-28",
     "lastRelease": "2026-12-16",
-    "stars": 4401,
-    "checkedAt": "2026-12-28",
+    "stars": 4402,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "swag": {
     "archived": false,
     "lastHumanCommit": "2026-10-20",
-    "lastRelease": "2026-12-26",
+    "lastRelease": "2026-12-29",
     "stars": 3776,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "synchronet": {
     "lastHumanCommit": "2026-12-22",
     "lastRelease": "2026-03-17",
     "stars": 24,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "tailscale": {
     "archived": false,
     "lastHumanCommit": "2026-12-13",
     "lastRelease": "2026-12-16",
-    "stars": 41861,
-    "checkedAt": "2026-12-28",
+    "stars": 41971,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "taxy": {
@@ -1640,7 +1640,7 @@
     "lastHumanCommit": "2025-04-06",
     "lastRelease": "2025-04-06",
     "stars": 204,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "telekom-ansible-acme": {
@@ -1648,15 +1648,15 @@
     "lastHumanCommit": "2026-12-24",
     "lastRelease": "2026-03-28",
     "stars": 63,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "teleport": {
     "archived": false,
     "lastHumanCommit": "2026-08-25",
     "lastRelease": "2026-11-16",
-    "stars": 21233,
-    "checkedAt": "2026-12-28",
+    "stars": 21241,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "terraform-acme": {
@@ -1664,7 +1664,7 @@
     "lastHumanCommit": "2026-12-23",
     "lastRelease": "2026-12-18",
     "stars": 259,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "tipi": {
@@ -1672,7 +1672,7 @@
     "lastHumanCommit": "2025-10-21",
     "lastRelease": null,
     "stars": 245,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "tlsproxy": {
@@ -1680,15 +1680,15 @@
     "lastHumanCommit": "2026-12-22",
     "lastRelease": "2026-12-15",
     "stars": 110,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "tokentimer": {
     "archived": false,
-    "lastHumanCommit": "2026-12-28",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-21",
-    "stars": 88,
-    "checkedAt": "2026-12-28",
+    "stars": 89,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "tokio-rustls-acme": {
@@ -1696,7 +1696,7 @@
     "lastHumanCommit": "2026-12-16",
     "lastRelease": "2026-11-26",
     "stars": 50,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "torii": {
@@ -1704,23 +1704,23 @@
     "lastHumanCommit": "2026-05-18",
     "lastRelease": "2026-05-15",
     "stars": 58,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "traefik": {
     "archived": false,
     "lastHumanCommit": "2026-12-15",
     "lastRelease": "2026-12-17",
-    "stars": 66223,
-    "checkedAt": "2026-12-28",
+    "stars": 66244,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "truenas": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
     "lastRelease": null,
-    "stars": 2637,
-    "checkedAt": "2026-12-28",
+    "stars": 2638,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "txacme": {
@@ -1728,7 +1728,7 @@
     "lastHumanCommit": "2025-08-05",
     "lastRelease": null,
     "stars": 45,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "uacme": {
@@ -1736,7 +1736,7 @@
     "lastHumanCommit": "2026-12-15",
     "lastRelease": null,
     "stars": 520,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "udm-le": {
@@ -1744,7 +1744,7 @@
     "lastHumanCommit": "2026-11-25",
     "lastRelease": "2025-03-03",
     "stars": 770,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "unixcharles-acme-client": {
@@ -1752,23 +1752,23 @@
     "lastHumanCommit": "2026-11-12",
     "lastRelease": null,
     "stars": 500,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "uusec-waf": {
     "archived": false,
-    "lastHumanCommit": "2026-12-27",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-12-15",
     "stars": 1730,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "uwas": {
     "archived": false,
     "lastHumanCommit": "2026-12-28",
-    "lastRelease": "2026-12-27",
-    "stars": 148,
-    "checkedAt": "2026-12-28",
+    "lastRelease": "2026-12-29",
+    "stars": 147,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "vestacp": {
@@ -1776,15 +1776,15 @@
     "lastHumanCommit": "2026-10-22",
     "lastRelease": "2026-10-22",
     "stars": 3086,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "virtualmin": {
     "archived": false,
-    "lastHumanCommit": "2026-12-25",
+    "lastHumanCommit": "2026-12-29",
     "lastRelease": "2026-09-29",
     "stars": 429,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "vkproxy": {
@@ -1792,7 +1792,7 @@
     "lastHumanCommit": "2026-01-08",
     "lastRelease": "2025-12-17",
     "stars": 39,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "webinoly": {
@@ -1800,15 +1800,15 @@
     "lastHumanCommit": "2026-12-18",
     "lastRelease": "2026-12-18",
     "stars": 519,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "webmin": {
     "archived": false,
     "lastHumanCommit": "2026-12-20",
     "lastRelease": "2026-12-26",
-    "stars": 6222,
-    "checkedAt": "2026-12-28",
+    "stars": 6224,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "wildfly": {
@@ -1816,7 +1816,7 @@
     "lastHumanCommit": "2026-12-26",
     "lastRelease": "2026-12-17",
     "stars": 3209,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "win-acme": {
@@ -1824,7 +1824,7 @@
     "lastHumanCommit": "2026-06-09",
     "lastRelease": "2026-12-25",
     "stars": 5857,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "wincertes": {
@@ -1832,7 +1832,7 @@
     "lastHumanCommit": "2023-11-13",
     "lastRelease": "2022-03-21",
     "stars": 122,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "wordops": {
@@ -1840,7 +1840,7 @@
     "lastHumanCommit": "2026-12-12",
     "lastRelease": "2026-08-07",
     "stars": 1580,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "yaac": {
@@ -1848,23 +1848,23 @@
     "lastHumanCommit": "2026-11-29",
     "lastRelease": "2026-11-29",
     "stars": 238,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "yunohost": {
     "archived": false,
     "lastHumanCommit": "2026-02-12",
-    "lastRelease": "2026-12-27",
+    "lastRelease": "2026-12-28",
     "stars": 3016,
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   },
   "zoraxy": {
     "archived": false,
     "lastHumanCommit": "2026-11-22",
     "lastRelease": "2026-12-12",
-    "stars": 5632,
-    "checkedAt": "2026-12-28",
+    "stars": 5635,
+    "checkedAt": "2026-12-29",
     "notFoundStreak": 0
   }
 }
