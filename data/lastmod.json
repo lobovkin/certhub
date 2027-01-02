@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "5efef0a3f32f5a09",
-  "lastmod": "2027-01-01"
+  "hash": "865e7be3b206d57a",
+  "lastmod": "2027-01-02"
  },
  "/about/": {
   "hash": "6b33d6c8b5628ece",
@@ -28,8 +28,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/acme-companion/": {
-  "hash": "1f964ccafc925ec3",
-  "lastmod": "2026-12-30"
+  "hash": "4a2ecfca095194c4",
+  "lastmod": "2027-01-02"
  },
  "/clients/acme-dns-tiny/": {
   "hash": "39437097065eb087",
@@ -48,8 +48,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/acme-lw/": {
-  "hash": "0891aef8ffdcb45d",
-  "lastmod": "2026-12-26"
+  "hash": "9807235d92510466",
+  "lastmod": "2027-01-02"
  },
  "/clients/acme-micro/": {
   "hash": "55791d40e67bb739",
@@ -68,8 +68,8 @@
   "lastmod": "2026-12-31"
  },
  "/clients/acme-sh/": {
-  "hash": "b59ce406e0916611",
-  "lastmod": "2026-12-26"
+  "hash": "85799798cbc9b79d",
+  "lastmod": "2027-01-02"
  },
  "/clients/acme-tiny/": {
   "hash": "f4315de8763a35c7",
@@ -88,8 +88,8 @@
   "lastmod": "2027-01-01"
  },
  "/clients/acmebot-python/": {
-  "hash": "26f3d32ec4ab9e08",
-  "lastmod": "2026-12-26"
+  "hash": "1ec62c81f1dd9a59",
+  "lastmod": "2027-01-02"
  },
  "/clients/acmecert/": {
   "hash": "a18a67238da03a8e",
@@ -192,8 +192,8 @@
   "lastmod": "2026-12-30"
  },
  "/clients/caddy/": {
-  "hash": "5bdc2ab8c89775f2",
-  "lastmod": "2027-01-01"
+  "hash": "2a2cd7ab6da00769",
+  "lastmod": "2027-01-02"
  },
  "/clients/caprover/": {
   "hash": "6500a23b0504ee9a",
@@ -216,8 +216,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/certd/": {
-  "hash": "d4508e4eb3e6d6c4",
-  "lastmod": "2027-01-01"
+  "hash": "3e0794c662bced56",
+  "lastmod": "2027-01-02"
  },
  "/clients/certes/": {
   "hash": "c876cdd17081b682",
@@ -248,8 +248,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/certmate/": {
-  "hash": "514266fcaa73e185",
-  "lastmod": "2026-12-29"
+  "hash": "3449ae6ad67bddc9",
+  "lastmod": "2027-01-02"
  },
  "/clients/certment/": {
   "hash": "0e6f2fc1b3959a0e",
@@ -280,8 +280,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/coolify/": {
-  "hash": "1040c3157a9708e1",
-  "lastmod": "2027-01-01"
+  "hash": "2e4aa58b9e17458d",
+  "lastmod": "2027-01-02"
  },
  "/clients/corvus/": {
   "hash": "889d8dfe78e3e735",
@@ -340,8 +340,8 @@
   "lastmod": "2026-12-30"
  },
  "/clients/dokploy/": {
-  "hash": "fdcb3c0d5d00acc3",
-  "lastmod": "2027-01-01"
+  "hash": "937d7ac92591d48c",
+  "lastmod": "2027-01-02"
  },
  "/clients/domain-admin/": {
   "hash": "8ba5111482806063",
@@ -388,20 +388,20 @@
   "lastmod": "2026-12-26"
  },
  "/clients/fritz-tls/": {
-  "hash": "c7043c4dcfc4d236",
-  "lastmod": "2026-12-26"
+  "hash": "1497416316fa6a7d",
+  "lastmod": "2027-01-02"
  },
  "/clients/froxlor/": {
   "hash": "bace37bfba91ed3d",
   "lastmod": "2026-12-26"
  },
  "/clients/gately/": {
-  "hash": "3e2c9d838fcd5069",
-  "lastmod": "2027-01-01"
+  "hash": "604cebc9a3561d77",
+  "lastmod": "2027-01-02"
  },
  "/clients/geerlingguy-certbot/": {
-  "hash": "133464ec3909aa36",
-  "lastmod": "2026-12-26"
+  "hash": "c1523ad8173a5c0f",
+  "lastmod": "2027-01-02"
  },
  "/clients/getcert2/": {
   "hash": "139c532757126e53",
@@ -412,8 +412,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/getssl/": {
-  "hash": "bd5e998e6e92d7dc",
-  "lastmod": "2026-12-30"
+  "hash": "8eeeeafd69026ed3",
+  "lastmod": "2027-01-02"
  },
  "/clients/ght-acme-sh/": {
   "hash": "056b6f1410a9cdcb",
@@ -480,8 +480,8 @@
   "lastmod": "2027-01-01"
  },
  "/clients/hysteria/": {
-  "hash": "a59e7fd8b786a3e7",
-  "lastmod": "2026-12-29"
+  "hash": "fe10d480833b506d",
+  "lastmod": "2027-01-02"
  },
  "/clients/infisical/": {
   "hash": "47fa7b99f141a599",
@@ -560,8 +560,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/lego/": {
-  "hash": "12dcb720a1d9e098",
-  "lastmod": "2026-12-31"
+  "hash": "b48179aaa9c1066a",
+  "lastmod": "2027-01-02"
  },
  "/clients/lemur/": {
   "hash": "2099369479f40f47",
@@ -684,8 +684,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/nginx-proxy-manager/": {
-  "hash": "d6621926a26d052c",
-  "lastmod": "2026-12-30"
+  "hash": "b550caa62c7f7b54",
+  "lastmod": "2027-01-02"
  },
  "/clients/nginx-ui/": {
   "hash": "aea87dba1174cba2",
@@ -700,8 +700,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/npmplus/": {
-  "hash": "80ce7ca10203598b",
-  "lastmod": "2026-12-31"
+  "hash": "5a9ee4b769cca259",
+  "lastmod": "2027-01-02"
  },
  "/clients/openbao/": {
   "hash": "8796ac3e734bfb3d",
@@ -748,12 +748,12 @@
   "lastmod": "2026-12-26"
  },
  "/clients/pingap/": {
-  "hash": "a86ebfee527d5cb9",
-  "lastmod": "2027-01-01"
+  "hash": "b7016c361d5e9771",
+  "lastmod": "2027-01-02"
  },
  "/clients/pingclair/": {
-  "hash": "e3d7e513bcef1f23",
-  "lastmod": "2027-01-01"
+  "hash": "8793c228dac860b8",
+  "lastmod": "2027-01-02"
  },
  "/clients/pingwaf/": {
   "hash": "5f7b66bc1bbcf3ca",
@@ -872,12 +872,12 @@
   "lastmod": "2026-12-26"
  },
  "/clients/simple-acme-dns/": {
-  "hash": "83ef757c21e60a86",
-  "lastmod": "2026-12-28"
+  "hash": "67c89f5bddff8dd0",
+  "lastmod": "2027-01-02"
  },
  "/clients/simple-acme/": {
-  "hash": "ba67795a5d47c11f",
-  "lastmod": "2026-12-31"
+  "hash": "66794d5e7a1c8891",
+  "lastmod": "2027-01-02"
  },
  "/clients/sing-box/": {
   "hash": "7021b6e18f7c68d8",
@@ -924,8 +924,8 @@
   "lastmod": "2026-12-29"
  },
  "/clients/swag/": {
-  "hash": "ded486717991762a",
-  "lastmod": "2026-12-29"
+  "hash": "f98208ee2543f8ce",
+  "lastmod": "2027-01-02"
  },
  "/clients/synchronet/": {
   "hash": "e43039ce387615cb",
@@ -964,8 +964,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/tokentimer/": {
-  "hash": "2191e663ee267941",
-  "lastmod": "2026-12-31"
+  "hash": "c615d33bde7b654b",
+  "lastmod": "2027-01-02"
  },
  "/clients/tokio-rustls-acme/": {
   "hash": "acb8fd42fbb6a5e5",
@@ -980,8 +980,8 @@
   "lastmod": "2026-12-26"
  },
  "/clients/truenas/": {
-  "hash": "6168706af87edaac",
-  "lastmod": "2027-01-01"
+  "hash": "7f7b581ca3ffd21c",
+  "lastmod": "2027-01-02"
  },
  "/clients/txacme/": {
   "hash": "b8f1d36505b7da56",
@@ -1004,16 +1004,16 @@
   "lastmod": "2026-12-29"
  },
  "/clients/uwas/": {
-  "hash": "844ad6c2b2fc30ba",
-  "lastmod": "2027-01-01"
+  "hash": "37d2bea61e6da720",
+  "lastmod": "2027-01-02"
  },
  "/clients/vestacp/": {
   "hash": "d8fd856a034cdcb9",
   "lastmod": "2026-12-26"
  },
  "/clients/virtualmin/": {
-  "hash": "19bc6d2cb82461c9",
-  "lastmod": "2027-01-01"
+  "hash": "c59c4bd0a70445c4",
+  "lastmod": "2027-01-02"
  },
  "/clients/vkproxy/": {
   "hash": "502c673252604073",
@@ -1056,44 +1056,44 @@
   "lastmod": "2027-01-01"
  },
  "/for/ansible-terraform/": {
-  "hash": "22e86163d92e266b",
-  "lastmod": "2026-12-30"
+  "hash": "8a430458d1c27418",
+  "lastmod": "2027-01-02"
  },
  "/for/apache/": {
-  "hash": "6c87c14342f95c07",
-  "lastmod": "2026-12-27"
+  "hash": "ba60c20a6481e562",
+  "lastmod": "2027-01-02"
  },
  "/for/azure/": {
   "hash": "7ab14a98e00542b8",
   "lastmod": "2027-01-01"
  },
  "/for/docker/": {
-  "hash": "5a19585a8a8dfe6d",
-  "lastmod": "2027-01-01"
+  "hash": "4233d317fe9a51ca",
+  "lastmod": "2027-01-02"
  },
  "/for/haproxy/": {
-  "hash": "85a978608a3e6df8",
-  "lastmod": "2026-12-27"
+  "hash": "a0c791cdbfe82a47",
+  "lastmod": "2027-01-02"
  },
  "/for/kubernetes/": {
   "hash": "ba739dbd8dbd2cea",
   "lastmod": "2026-12-31"
  },
  "/for/nginx/": {
-  "hash": "9c3d9e62eafeb7df",
-  "lastmod": "2027-01-01"
+  "hash": "cad8c7c624e6705d",
+  "lastmod": "2027-01-02"
  },
  "/for/windows-iis/": {
-  "hash": "4cf25b96d8dd1ff2",
-  "lastmod": "2026-12-31"
+  "hash": "88b2a7f7f9e7ad91",
+  "lastmod": "2027-01-02"
  },
  "/inactive/": {
   "hash": "32f8f0fac0f67476",
   "lastmod": "2026-12-29"
  },
  "/libraries/": {
-  "hash": "04f460b371365c60",
-  "lastmod": "2026-12-31"
+  "hash": "35f01c70e4346a1a",
+  "lastmod": "2027-01-02"
  },
  "/methodology/": {
   "hash": "98a7802efe70a1ee",
